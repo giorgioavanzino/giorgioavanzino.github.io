@@ -5227,4 +5227,36 @@ window.INCIDENTS_DATA = [
     "approssimato": true,
     "precisione": "coordinate indicative al centro della Valpolcevera (area di Bolzaneto), stimate manualmente senza geocoder: la fonte indica solo la zona, senza via né quartiere. Fatto avvenuto in ambito domestico, incluso per l'intervento delle forze dell'ordine con denuncia. Genova24 letta solo nel testo di anteprima del feed (articolo non raggiungibile in accesso diretto)"
   },
+  {
+    id: "rapallo-lungomare-vittorio-veneto-furto-portafoglio-panchina-arrestato-16enne",
+    comune: "Rapallo (GE) — lungomare Vittorio Veneto",
+    data: "27 novembre 2026, pomeriggio",
+    dataISO: "2026-11-27",
+    categoria: "altro",
+    titolo: "Rapallo: fa da diversivo mentre il complice sfila il portafoglio a una donna seduta su una panchina del lungomare, arrestato un 16enne",
+    descrizione: "Nel pomeriggio del 27 novembre, sul lungomare Vittorio Veneto a Rapallo, una donna seduta su una panchina si è vista sfilare il portafoglio dalla borsa, con circa 120 euro in contanti. Secondo la ricostruzione, un ragazzo di 16 anni si sarebbe fermato davanti alla panchina per distrarla mentre un complice prendeva il portafoglio e fuggiva. Le grida di aiuto della vittima, che ha inseguito il ladro, sono state sentite dagli agenti del Commissariato di Polizia di Stato in servizio a piedi nella vicina via Venezia, che hanno bloccato il 16enne; il complice non è stato ancora identificato. Il minorenne è stato arrestato per furto con destrezza in concorso e resistenza a pubblico ufficiale, e denunciato anche per false dichiarazioni sull'identità e procurato allarme; giudicato per direttissima il 28 novembre. Vale la presunzione di innocenza.",
+    fonti: [
+      { nome: "GenovaQuotidiana", url: "https://genovaquotidiana.com/2026/11/28/fa-da-diversivo-il-complice-sfila-un-portafoglio-sedicenne-arrestato-dalla-polizia-di-stato/" }
+    ],
+    lat: 44.3486439,
+    lon: 9.2318783,
+    approssimato: false,
+    precisione: "coordinate da Nominatim sul lungomare Vittorio Veneto (Rapallo); punto esatto della panchina non indicato. Data dell'evento ricavata da 'ieri pomeriggio' in un articolo pubblicato il 28 novembre 2026; fonte unica"
+  },
+  {
+    id: "genova-centro-storico-vico-croce-bianca-colluttazione-donna-35enne-trauma-cranico",
+    comune: "Genova, centro storico — vico della Croce Bianca (Ghetto, Prè)",
+    data: "28 novembre 2026 (data esatta non indicata dalla fonte)",
+    dataISO: "2026-11-28",
+    categoria: "violenze",
+    titolo: "Genova, centro storico: colluttazione in vico della Croce Bianca, una donna di 35 anni cade e batte la testa, codice giallo al San Martino",
+    descrizione: "In vico della Croce Bianca, nel centro storico di Genova, una colluttazione tra una donna di 35 anni e un uomo si è conclusa con la caduta all'indietro della donna, che ha battuto violentemente la testa riportando un serio trauma cranico con sospetta frattura; è rimasta cosciente ed è stata trasportata in codice giallo al Pronto Soccorso del San Martino. L'uomo, che ha riportato solo lievi escoriazioni alle mani, avrebbe spiegato di voler recuperare un documento che sarebbe stato in possesso della donna; secondo alcuni passanti la donna sarebbe stata spinta, circostanza non verificata. Sul posto Polizia Locale e Carabinieri, che stanno ricostruendo l'accaduto; la fonte non riporta arresti o denunce.",
+    fonti: [
+      { nome: "GenovaQuotidiana", url: "https://genovaquotidiana.com/2026/11/28/cade-durante-una-colluttazione-nel-centro-storico-donna-di-35-anni-finisce-in-ospedale/" }
+    ],
+    lat: 44.4130493,
+    lon: 8.9283182,
+    approssimato: false,
+    precisione: "coordinate da Nominatim su vico della Croce Bianca; la fonte (unica, pubblicata il 28 novembre 2026) non indica il giorno esatto del fatto, collocato per convenzione alla data di pubblicazione. Dinamica non chiarita (spinta riferita da testimoni ma non verificata); nessun provvedimento riportato"
+  },
 ];
