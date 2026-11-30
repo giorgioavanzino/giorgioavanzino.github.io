@@ -5259,4 +5259,22 @@ window.INCIDENTS_DATA = [
     approssimato: false,
     precisione: "coordinate da Nominatim su vico della Croce Bianca; la fonte (unica, pubblicata il 28 novembre 2026) non indica il giorno esatto del fatto, collocato per convenzione alla data di pubblicazione. Dinamica non chiarita (spinta riferita da testimoni ma non verificata); nessun provvedimento riportato"
   },
+  {
+    id: "genova-sampierdarena-via-mantovani-fiumara-aggredito-cinghiate-rapinato-500-euro",
+    comune: "Genova, Sampierdarena — via Paolo Mantovani, zona Fiumara",
+    data: "28 novembre 2026 (pomeriggio, intorno alle 15:20)",
+    dataISO: "2026-11-28",
+    categoria: "rapine",
+    titolo: "Genova, Sampierdarena: accerchiato da un gruppo vicino alla Fiumara, colpito con una cintura e rapinato di 500 euro",
+    descrizione: "Nel pomeriggio, in via Paolo Mantovani a Sampierdarena, nei pressi del centro commerciale La Fiumara, un uomo è stato accerchiato da un gruppo di persone, colpito alla testa con la fibbia di una cintura e derubato di circa 500 euro in contanti; gli aggressori sono fuggiti. La vittima è stata trasportata all'ospedale Villa Scassi in codice giallo. Indagano i Carabinieri; al momento non risultano arresti o denunce.",
+    fonti: [
+      { nome: "La Voce di Genova", url: "https://www.lavocedigenova.it/2026/11/29/leggi-notizia/argomenti/cronaca-5/articolo/sampierdarena-rapinato-vicino-alla-fiumara-aggredito-a-cinghiate-e-derubato-di-cinquecento-euro.html" },
+      { nome: "GenovaQuotidiana", url: "https://genovaquotidiana.com/2026/11/29/aggredito-a-scopo-di-rapina-nella-zona-della-fiumara-rubati-500-euro/" },
+      { nome: "GenovaToday", url: "https://www.genovatoday.it/cronaca/rapina-fiumara.html" }
+    ],
+    lat: 44.4138,
+    lon: 8.8835,
+    approssimato: true,
+    precisione: "coordinate stimate su via Paolo Mantovani (zona Fiumara) riusando punti già geocodati nell'area, senza geocoder in questa sessione. Età della vittima e numero/età degli aggressori non indicati dalle fonti; data ricavata da 'ieri pomeriggio' negli articoli del 29 novembre e dall'orario della chiamata (15:20) riportato da GenovaQuotidiana. GenovaToday non letto direttamente (verifica indiretta tramite le altre testate)"
+  },
 ];
