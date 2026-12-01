@@ -5277,4 +5277,53 @@ window.INCIDENTS_DATA = [
     approssimato: true,
     precisione: "coordinate stimate su via Paolo Mantovani (zona Fiumara) riusando punti già geocodati nell'area, senza geocoder in questa sessione. Età della vittima e numero/età degli aggressori non indicati dalle fonti; data ricavata da 'ieri pomeriggio' negli articoli del 29 novembre e dall'orario della chiamata (15:20) riportato da GenovaQuotidiana. GenovaToday non letto direttamente (verifica indiretta tramite le altre testate)"
   },
+  {
+    id: "genova-foce-via-diaz-passante-aggredito-tre-minori-denunciati",
+    comune: "Genova, Foce — via Armando Diaz",
+    data: "29 novembre 2026 (sera)",
+    dataISO: "2026-11-29",
+    categoria: "violenze",
+    titolo: "Genova, via Diaz: passante aggredito da tre minorenni, rintracciati e denunciati dalla Polizia",
+    descrizione: "Domenica sera un uomo che camminava in via Diaz è stato aggredito da tre ragazzi minorenni. Gli agenti della Polizia li hanno rintracciati poco dopo e denunciati tutti e tre. Non risulta sottratto nulla e la vittima non ha avuto bisogno di cure ospedaliere. Secondo gli investigatori, gli stessi tre giovani sarebbero sospettati anche della rapina a cinghiate avvenuta nella zona della Fiumara.",
+    fonti: [
+      { nome: "Genova24", url: "https://www.genova24.it/2026/11/aggressione-via-diaz-minorenni-denunciati-rapina-482388/" },
+      { nome: "Liguria24", url: "https://www.liguria24.it/2026/11/30/passante-aggredito-in-via-diaz-denunciati-tre-minori-sospetti-anche-per-una-rapina-alla-fiumara/883841/" }
+    ],
+    lat: 44.4018,
+    lon: 8.9442,
+    approssimato: true,
+    precisione: "coordinate stimate su via Armando Diaz (geocoder non disponibile in questa sessione), civico non indicato. Data ricavata da 'domenica sera' in articoli del 30 novembre; il riassunto Genova24 colloca la rapina della Fiumara 'tre giorni prima', in contrasto con la data del 28 novembre già a dataset. Età della vittima e movente non indicati; dettagli letti dal testo dei feed RSS (pagine articolo non raggiungibili)"
+  },
+  {
+    id: "genova-nervi-stazione-scazzottata-zio-nipote-intervento-polizia",
+    comune: "Genova, Nervi — stazione ferroviaria",
+    data: "29 novembre 2026 (mattina)",
+    dataISO: "2026-11-29",
+    categoria: "violenze",
+    titolo: "Genova, Nervi: scazzottata tra zio e nipote davanti alla stazione, i passanti chiamano la Polizia",
+    descrizione: "In mattinata, davanti alla stazione ferroviaria di Nervi, due uomini imparentati tra loro (zio e nipote, di circa 53 e 31 anni) sono venuti alle mani tra spintoni e pugni davanti a turisti e residenti. I passanti hanno chiamato la Polizia, che ha riportato la calma. Entrambi hanno riportato lievi ferite e hanno rifiutato il trasporto in ospedale.",
+    fonti: [
+      { nome: "Liguria24 (da Genova24)", url: "https://www.liguria24.it/2026/11/29/scazzottata-tra-zio-e-nipote-alla-stazione-di-nervi-i-passanti-chiamano-la-polizia/883694/" }
+    ],
+    lat: 44.3815,
+    lon: 9.0375,
+    approssimato: true,
+    precisione: "coordinate stimate sulla stazione di Nervi (geocoder non disponibile in questa sessione). Età ricavate dagli anni di nascita riportati (1973 e 1995); la fonte non riporta arresti né denunce. Dettagli letti dal testo del feed RSS (pagina articolo non raggiungibile)"
+  },
+  {
+    id: "savona-via-paleocapa-molestie-passanti-palpeggia-17enne-arrestato-31enne",
+    comune: "Savona — via Paleocapa (centro)",
+    data: "fine novembre 2026 (articolo del 30 novembre)",
+    dataISO: "2026-11-29",
+    categoria: "violenze",
+    titolo: "Savona, via Paleocapa: dopo varie segnalazioni per molestie ai passanti palpeggia una ragazza di 17 anni, arrestato un 31enne",
+    descrizione: "Dopo diverse chiamate al 112 per un uomo che importunava i passanti in centro, i Carabinieri lo hanno identificato e richiamato, mantenendo pattuglie in zona. Poco dopo lo hanno sorpreso in via Paleocapa mentre palpeggiava una ragazza di 17 anni che stava passando. L'uomo, 31 anni, senza fissa dimora e già noto alle forze dell'ordine, è stato arrestato per violenza sessuale aggravata e portato in carcere a Genova-Pontedecimo su disposizione della Procura.",
+    fonti: [
+      { nome: "IVG.it", url: "https://www.ivg.it/2026/11/palpeggia-una-minorenne-in-centro-a-savona-un-31enne-arrestato-dai-carabinieri-per-violenza-sessuale-aggravata/" }
+    ],
+    lat: 44.3082,
+    lon: 8.4808,
+    approssimato: true,
+    precisione: "coordinate stimate su via Paleocapa (geocoder non disponibile in questa sessione), civico non indicato. La fonte (unica, pubblicata il 30 novembre 2026) non indica il giorno esatto: data stimata al 29 novembre, da verificare. Dettagli letti dal testo del feed RSS (pagina articolo non raggiungibile)"
+  },
 ];
