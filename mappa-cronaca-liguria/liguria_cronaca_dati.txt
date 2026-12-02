@@ -5326,4 +5326,40 @@ window.INCIDENTS_DATA = [
     approssimato: true,
     precisione: "coordinate stimate su via Paleocapa (geocoder non disponibile in questa sessione), civico non indicato. La fonte (unica, pubblicata il 30 novembre 2026) non indica il giorno esatto: data stimata al 29 novembre, da verificare. Dettagli letti dal testo del feed RSS (pagina articolo non raggiungibile)"
   },
+  {
+    id: "genova-pegli-lungomare-spaccata-bar-fondo-cassa-arrestati-29enne-40enne",
+    comune: "Genova, Pegli — lungomare di Pegli (bar, nome non indicato)",
+    data: "notte tra il 30 novembre e il 1° dicembre 2026",
+    dataISO: "2026-12-01",
+    categoria: "altro",
+    titolo: "Genova, Pegli: spaccano con una pietra la vetrata di un bar sul lungomare e rubano il fondo cassa, arrestati un 29enne e un 40enne",
+    descrizione: "Nella notte due uomini hanno infranto con una pietra la vetrata di un bar sul lungomare di Pegli, sono entrati e hanno portato via il fondo cassa, circa 100 euro in monete. Dopo la segnalazione al 112 i Carabinieri del Nucleo Radiomobile hanno visionato le telecamere, che riprendevano un uomo incappucciato, e trovato tracce di sangue vicino alla vetrata. Poco dopo hanno rintracciato nelle vicinanze un 29enne con una ferita a un dito e un cappellino simile a quello dei filmati, insieme a un 40enne che aveva con sé 100 euro in monete, poi restituiti al titolare. Entrambi arrestati per furto aggravato in concorso, in attesa del rito direttissimo.",
+    fonti: [
+      { nome: "La Voce di Genova", url: "https://www.lavocedigenova.it/2026/12/01/leggi-notizia/argomenti/cronaca-5/articolo/pegli-spaccano-la-vetrina-di-un-bar-e-rubano-100-euro-rapinatori-incastrati-dal-cappellino.html" },
+      { nome: "Genova24", url: "https://www.genova24.it/2026/12/spaccata-pegli-bar-lungomare-482522/" },
+      { nome: "104 News", url: "https://www.104news.it/2026/12/01/genova-spaccata-in-un-locale-di-pegli-arrestati-due-ladri/" }
+    ],
+    lat: 44.4247,
+    lon: 8.8188,
+    approssimato: true,
+    precisione: "coordinate da Nominatim sul lungomare di Pegli (via generica): il bar non è identificato dalle fonti. Ora esatta non indicata (\"questa notte\" in articolo del 1° dicembre). Pagina Genova24 non raggiungibile in questa sessione, dettagli da La Voce di Genova"
+  },
+  {
+    id: "genova-val-bisagno-via-emilia-ponteggi-tentato-furto-appartamento-arrestato-28enne",
+    comune: "Genova, Val Bisagno — via Emilia (ponteggi di un palazzo, civico non indicato)",
+    data: "notte del 1° dicembre 2026, poco dopo le 2:30",
+    dataISO: "2026-12-01",
+    categoria: "altro",
+    titolo: "Genova, via Emilia: sorpreso sui ponteggi di un palazzo mentre tenta di forzare una tapparella, arrestato un 28enne",
+    descrizione: "Poco dopo le 2:30 un residente ha notato un uomo sui ponteggi di un palazzo di via Emilia che cercava di forzare la tapparella di un appartamento e ha chiamato il 112. Scoperto, l'uomo è fuggito, ma le Volanti della Polizia di Stato lo hanno rintracciato poco dopo mentre si nascondeva tra le auto in sosta. Il 28enne, con precedenti per reati contro il patrimonio, è stato arrestato per tentato furto in abitazione e giudicato per direttissima la mattina stessa.",
+    fonti: [
+      { nome: "GenovaQuotidiana", url: "https://genovaquotidiana.com/2026/12/01/sorpreso-sui-ponteggi-mentre-tenta-di-forzare-una-tapparella-arrestato-dalla-polizia-di-stato/" },
+      { nome: "GenovaToday", url: "https://www.genovatoday.it/cronaca/tentato-furto-ponteggi-via-emilia-arrestato.html" },
+      { nome: "RedazioneNews", url: "https://www.redazionenews.it/cronaca-genovese/2026/12/01/furto-in-appartamento-in-via-emilia-a-genova-28enne-arrestato/" }
+    ],
+    lat: 44.4442,
+    lon: 8.9659,
+    approssimato: true,
+    precisione: "coordinate da Nominatim su via Emilia (San Gottardo, Val Bisagno), civico non indicato: punto centrale della via. Data dedotta: ora indicata (2:30) e direttissima la mattina del 1° dicembre. GenovaToday citata come fonte primaria, dettagli verificati indirettamente su GenovaQuotidiana"
+  },
 ];
