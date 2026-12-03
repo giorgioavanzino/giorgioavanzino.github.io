@@ -5362,4 +5362,35 @@ window.INCIDENTS_DATA = [
     approssimato: true,
     precisione: "coordinate da Nominatim su via Emilia (San Gottardo, Val Bisagno), civico non indicato: punto centrale della via. Data dedotta: ora indicata (2:30) e direttissima la mattina del 1° dicembre. GenovaToday citata come fonte primaria, dettagli verificati indirettamente su GenovaQuotidiana"
   },
+  {
+    "id": "genova-centro-storico-piazza-del-campo-spari-aria-scacciacani-video-social-denunciata-21enne",
+    "comune": "Genova, centro storico — vicoli nei pressi di piazza del Campo (Prè)",
+    "data": "fine novembre 2026 (notizia del 2 dicembre 2026)",
+    "dataISO": "2026-12-02",
+    "categoria": "altro",
+    "titolo": "Genova, centro storico: spara colpi in aria con una scacciacani nei vicoli e pubblica il video sui social, denunciata una 21enne",
+    "descrizione": "Una ragazza di 21 anni, già nota alle forze dell'ordine, ha estratto una pistola dalla borsa e sparato alcuni colpi verso l'alto nei vicoli del centro storico, in compagnia di altri tre giovani; il video è stato pubblicato sui social. Alcuni residenti hanno riconosciuto la zona e segnalato i filmati alla Polizia tramite l'app YouPol. I 'Falchi' della Squadra Mobile hanno rintracciato in piazza del Campo uno dei giovani e altri due presenti nei video (uomini di 22, 29 e 34 anni), poi identificati e affidati all'Ufficio Immigrazione; l'arma si è rivelata una scacciacani. La 21enne è stata denunciata per porto ingiustificato di oggetti o armi.",
+    "fonti": [
+      {
+        "nome": "Lavocedigenova.it",
+        "url": "https://www.lavocedigenova.it/2026/12/02/leggi-notizia/argomenti/cronaca-5/articolo/spara-in-aria-con-una-scacciacani-nel-centro-storico-di-genova-denunciata-una-21enne-tre-uomini-po.html"
+      },
+      {
+        "nome": "Primocanale",
+        "url": "https://www.primocanale.it/cronaca/74306-tira-fuori-pistola-borsa-spara-piazza-del-campo-pubblica-video-tik-tok.html"
+      },
+      {
+        "nome": "Genova24",
+        "url": "https://www.genova24.it/2026/12/spari-centro-storico-denunciata-ragazza-21-anni-482732/"
+      },
+      {
+        "nome": "GenovaToday",
+        "url": "https://www.genovatoday.it/cronaca/spari-centro-storico.html"
+      }
+    ],
+    "lat": 44.4118,
+    "lon": 8.929,
+    "approssimato": true,
+    "precisione": "coordinate stimate manualmente in piazza del Campo, accanto al punto già geocodato di via del Campo (geocoder Nominatim via Chrome non raggiungibile in questa sessione); le fonti indicano solo 'vicoli del centro storico' per gli spari e piazza del Campo per il rintraccio. Data degli spari non indicata ('nei giorni scorsi'): usata la data della notizia/denuncia (2 dicembre). Genova24 non leggibile direttamente, dettagli verificati su Lavocedigenova e Primocanale"
+  },
 ];
