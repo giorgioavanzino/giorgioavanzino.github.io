@@ -5500,4 +5500,46 @@ window.INCIDENTS_DATA = [
     "approssimato": true,
     "precisione": "coordinate riusate da un punto già presente nel dataset in Darsena (Calata Sbarbaro) (geocoder Nominatim via Chrome non raggiungibile in questa sessione): la fonte non indica calata né locale. La fonte (5 dicembre) parla genericamente di 'notte': usata la notte tra il 4 e il 5 dicembre. Età indicata solo per uno dei tre; feriti non menzionati. Articolo IVG non leggibile direttamente, dettagli verificati su Savonanews"
   },
+  {
+    "id": "genova-ponte-parodi-winter-park-scacciacani-rissa-giostre-denunciati",
+    "comune": "Genova, centro — Winter Park di ponte Parodi (area del Porto Antico)",
+    "data": "5 dicembre 2026",
+    "dataISO": "2026-12-05",
+    "categoria": "violenze",
+    "titolo": "Genova, Winter Park di ponte Parodi: nel giorno dell'inaugurazione un ventenne bloccato con una scacciacani e un ragazzo picchiato da un gruppo di coetanei; tutti denunciati",
+    "descrizione": "Nella giornata inaugurale del Winter Park allestito a ponte Parodi, gli addetti alla sicurezza del luna park hanno bloccato un giovane di circa vent'anni che portava una pistola scacciacani infilata nella cintura: la Polizia di Stato lo ha denunciato per porto irregolare dell'arma e procurato allarme. Poco dopo le Volanti sono tornate nell'area delle giostre per una rissa: secondo la ricostruzione, un gruppo di giovanissimi avrebbe aggredito e picchiato un coetaneo. I responsabili sono stati identificati e denunciati.",
+    "fonti": [
+      {
+        "nome": "Primocanale.it",
+        "url": "https://www.primocanale.it/cronaca/74454-tensione-winter-park-genova-ponte-parodi-scacciacani-rissa.html"
+      }
+    ],
+    "lat": 44.4129,
+    "lon": 8.9228,
+    "approssimato": true,
+    "precisione": "coordinate stimate manualmente su ponte Parodi (geocoder Nominatim via Chrome non raggiungibile in questa sessione). Fonte unica: orario non indicato; per la rissa non sono indicati numero ed età precisa dei partecipanti, feriti né reati contestati, e la dinamica è riportata come ricostruzione non ancora accertata. Due episodi distinti nello stesso luogo e giorno, riuniti in un'unica scheda"
+  },
+  {
+    "id": "genova-sestri-ponente-bus-linea-1-amt-rissa-lancio-bottiglie",
+    "comune": "Genova, Sestri Ponente — autobus della linea 1 Amt (via/fermata non indicate dalla fonte)",
+    "data": "6 dicembre 2026",
+    "dataISO": "2026-12-06",
+    "categoria": "violenze",
+    "titolo": "Genova, Sestri Ponente: rissa tra passeggeri sul bus della linea 1 con lancio di bottiglie di birra, l'autista ferma la corsa",
+    "descrizione": "Intorno alle 16.30 è scoppiata una rissa tra passeggeri a bordo di un autobus Amt della linea 1 nella zona di Sestri Ponente, durante la quale sono state lanciate bottiglie di birra. Il conducente, rimasto illeso ma raggiunto dalla birra, ha interrotto la corsa e atteso l'arrivo delle forze dell'ordine. Le immagini delle telecamere di bordo sono state messe a disposizione delle autorità. L'episodio è stato reso noto da un sindacato dei lavoratori del trasporto pubblico.",
+    "fonti": [
+      {
+        "nome": "Primocanale.it",
+        "url": "https://www.primocanale.it/cronaca/74453-rissa-autobus-linea-1-sestri-ponente-genova-denuncia-ugl-sciopero.html"
+      },
+      {
+        "nome": "Telenord.it",
+        "url": "https://telenord.it/genova-violenza-contro-personale-amt-aggressione-bus-sestri-112299"
+      }
+    ],
+    "lat": 44.4249254,
+    "lon": 8.8499031,
+    "approssimato": true,
+    "precisione": "coordinate riusate da un punto generico di Sestri Ponente già presente nel dataset (geocoder Nominatim via Chrome non raggiungibile): la fonte non indica via né fermata. Dettagli limitati, riferiti da fonte sindacale: non indicati numero ed età dei coinvolti, eventuali feriti tra i passeggeri, né denunce o arresti. Data: articoli del 6 dicembre, che non specificano esplicitamente il giorno del fatto"
+  },
 ];
