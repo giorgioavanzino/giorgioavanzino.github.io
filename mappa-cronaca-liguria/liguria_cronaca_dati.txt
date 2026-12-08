@@ -5542,4 +5542,88 @@ window.INCIDENTS_DATA = [
     "approssimato": true,
     "precisione": "coordinate riusate da un punto generico di Sestri Ponente già presente nel dataset (geocoder Nominatim via Chrome non raggiungibile): la fonte non indica via né fermata. Dettagli limitati, riferiti da fonte sindacale: non indicati numero ed età dei coinvolti, eventuali feriti tra i passeggeri, né denunce o arresti. Data: articoli del 6 dicembre, che non specificano esplicitamente il giorno del fatto"
   },
+  {
+    "id": "la-spezia-melara-via-dei-garofani-lite-parcheggio-61enne-morto-fermato-44enne",
+    "comune": "La Spezia, Melara — via dei Garofani",
+    "data": "6 dicembre 2026",
+    "dataISO": "2026-12-06",
+    "categoria": "omicidi",
+    "titolo": "La Spezia, Melara: lite per un parcheggio in via dei Garofani degenera in aggressione, muore un 61enne; fermato un 44enne",
+    "descrizione": "Nel pomeriggio di domenica una lite per il parcheggio di un veicolo in via dei Garofani, nel quartiere di Melara, è degenerata in un'aggressione fisica: un uomo di 61 anni, residente in città, ha perso l'equilibrio ed è caduto violentemente sull'asfalto. Trasportato d'urgenza all'ospedale Sant'Andrea, è morto poche ore dopo il ricovero. La Squadra Mobile ha rintracciato nella notte un uomo di 44 anni, sottoposto a fermo di polizia giudiziaria con l'ipotesi di omicidio preterintenzionale. La Procura ha disposto l'autopsia per stabilire se il decesso sia dovuto ai colpi ricevuti o al trauma della caduta.",
+    "fonti": [
+      {
+        "nome": "Liguria Notizie",
+        "url": "https://www.ligurianotizie.it/la-spezia-lite-per-un-parcheggio-finisce-in-tragedia-muore-un-61enne/2026/12/07/1290459/"
+      },
+      {
+        "nome": "La Nazione (La Spezia)",
+        "url": "https://www.lanazione.it/la-spezia/cronaca/togli-lauto-dal-parcheggio-gli-insulti-e-poi-laggressione-paolo-muore-dopo-una-lite-in-strada-txw64n13"
+      },
+      {
+        "nome": "Leggo",
+        "url": "https://www.leggo.it/italia/cronache/07_dicembre_2026_ucciso_lite_parcheggio_la_spezia-9936990.html"
+      }
+    ],
+    "lat": 44.119,
+    "lon": 9.859,
+    "approssimato": true,
+    "precisione": "coordinate stimate manualmente sulla zona di Melara (geocoder Nominatim via Chrome non raggiungibile): numero civico non indicato dalla fonte. Ora esatta non indicata; causa della morte in attesa di autopsia"
+  },
+  {
+    "id": "la-spezia-via-monfalcone-contromano-aggrediscono-carabinieri-arrestate-due-donne",
+    "comune": "La Spezia — via Monfalcone",
+    "data": "6 dicembre 2026",
+    "dataISO": "2026-12-06",
+    "categoria": "violenze",
+    "titolo": "La Spezia, via Monfalcone: imboccano una strada contromano e aggrediscono i Carabinieri durante il controllo, arrestate due donne di 40 e 29 anni",
+    "descrizione": "In serata una pattuglia del Nucleo radiomobile dei Carabinieri ha fermato per un controllo in via Monfalcone un'auto che aveva imboccato una strada contromano. Le due occupanti, una donna di 40 anni alla guida e una di 29, in città per alcuni giorni di vacanza e visibilmente alterate dall'alcol, hanno reagito con insulti e aggressioni fisiche ai militari, opponendo resistenza; è intervenuta anche una volante della Polizia di Stato. Entrambe sono state arrestate; il giudice ha convalidato l'arresto disponendo l'obbligo di presentazione alla Polizia giudiziaria. La conducente è stata inoltre denunciata per guida in stato di ebbrezza e l'auto sequestrata.",
+    "fonti": [
+      {
+        "nome": "Città della Spezia",
+        "url": "https://www.cittadellaspezia.com/2026/12/07/imboccano-una-strada-contromano-e-aggrediscono-i-carabinieri-arrestate-due-donne-684944/"
+      }
+    ],
+    "lat": 44.1115,
+    "lon": 9.845,
+    "approssimato": true,
+    "precisione": "coordinate stimate manualmente lungo via Monfalcone (geocoder Nominatim via Chrome non raggiungibile): punto esatto e ora non indicati dalla fonte. Fonte singola; reato contestato per l'aggressione non specificato"
+  },
+  {
+    "id": "savona-centro-furto-smartphone-dipendente-negozio-forbici-resistenza-arrestato-26enne",
+    "comune": "Savona — centro cittadino, esercizio commerciale (via e negozio non indicati dalla fonte)",
+    "data": "5-6 dicembre 2026 (fine settimana)",
+    "dataISO": "2026-12-06",
+    "categoria": "altro",
+    "titolo": "Savona: ruba lo smartphone a un dipendente di un negozio del centro, trovato con due grosse forbici e oppone resistenza; arrestato un 26enne",
+    "descrizione": "Dopo una segnalazione al 112, la Sezione Radiomobile dei Carabinieri ha rintracciato un uomo di 26 anni, senza fissa dimora e con precedenti, ritenuto responsabile di aver sottratto lo smartphone di un dipendente di un esercizio commerciale del centro approfittando di un momento di distrazione. Trovato in possesso del telefono e di due paia di forbici di grandi dimensioni, ha opposto resistenza durante il fermo. È stato arrestato per furto aggravato, porto di oggetti atti a offendere e resistenza a pubblico ufficiale, in attesa del giudizio per direttissima.",
+    "fonti": [
+      {
+        "nome": "Liguria Notizie",
+        "url": "https://www.ligurianotizie.it/savona-cocaina-nel-pacchetto-di-sigarette-e-furto-in-negozio-due-arresti/2026/12/07/1290454/"
+      }
+    ],
+    "lat": 44.3080251,
+    "lon": 8.4810315,
+    "approssimato": true,
+    "precisione": "coordinate riusate dal punto generico 'Savona — centro cittadino' già presente nel dataset: la fonte non indica via né negozio. Data: la fonte (7 dicembre) parla genericamente del fine settimana, giorno esatto non indicato; dataISO convenzionale al 6 dicembre"
+  },
+  {
+    "id": "genova-corso-italia-notte-tentata-rapina-cellulare-18enne-ferito-addome",
+    "comune": "Genova, Medio Levante — Corso Italia",
+    "data": "7 dicembre 2026 (notte tra 6 e 7)",
+    "dataISO": "2026-12-07",
+    "categoria": "rapine",
+    "titolo": "Genova, Corso Italia: due persone tentano di strappargli il cellulare nella notte, 18enne ferito lievemente all'addome",
+    "descrizione": "Intorno alle 4.30 un ragazzo di 18 anni è stato avvicinato in Corso Italia da due persone che hanno tentato di sottrargli il cellulare, senza riuscirci. Il giovane ha riportato lievi graffi all'addome ed è stato trasportato in codice giallo all'ospedale San Martino dalla Croce Bianca. I due presunti aggressori si sono allontanati prima dell'arrivo della Polizia di Stato e non risultano rintracciati; sono in corso accertamenti.",
+    "fonti": [
+      {
+        "nome": "Alessandria Oggi",
+        "url": "https://www.alessandriaoggi.info/sito/2026/12/07/ragazzo-aggredito-nella-notte-in-corso-italia-a-genova-indaga-la-polizia/"
+      }
+    ],
+    "lat": 44.391434,
+    "lon": 8.965829,
+    "approssimato": true,
+    "precisione": "coordinate riusate dal punto generico di Corso Italia già presente nel dataset: punto esatto non indicato. Fonte singola extra-regionale con 'prime informazioni' preliminari (non citata la fonte originale); data dedotta da 'la scorsa notte' in un articolo del 7 dicembre"
+  },
 ];
