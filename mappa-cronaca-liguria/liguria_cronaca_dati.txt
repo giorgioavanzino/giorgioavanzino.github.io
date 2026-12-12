@@ -5626,4 +5626,62 @@ window.INCIDENTS_DATA = [
     "approssimato": true,
     "precisione": "coordinate riusate dal punto generico di Corso Italia già presente nel dataset: punto esatto non indicato. Fonte singola extra-regionale con 'prime informazioni' preliminari (non citata la fonte originale); data dedotta da 'la scorsa notte' in un articolo del 7 dicembre"
   },
+  {
+    "id": "genova-sestri-ponente-via-travi-capolinea-autista-amt-testata-denunciato-49enne",
+    "comune": "Genova, Sestri Ponente — capolinea di via Travi",
+    "data": "10 dicembre 2026 (sera)",
+    "dataISO": "2026-12-10",
+    "categoria": "violenze",
+    "titolo": "Genova, Sestri Ponente: autista Amt colpito con una testata al capolinea di via Travi, denunciato un 49enne",
+    "descrizione": "Un autista Amt della linea 170, appena terminata la corsa al capolinea di via Travi, si stava allontanando dal mezzo verso piazza Oriani quando è stato raggiunto da un uomo di 49 anni e colpito con una testata al volto al culmine di una discussione. L'autista è stato trasportato al Pronto Soccorso di Villa Scassi senza lesioni gravi. Le Volanti della Polizia di Stato hanno rintracciato l'aggressore, che ha riferito di aver reagito a parole rivolte dall'autista a un altro passeggero: è stato denunciato per lesioni, interruzione di pubblico servizio e ubriachezza molesta. Il giorno successivo i colleghi hanno organizzato un presidio a Sestri Ponente.",
+    "fonti": [
+      {
+        "nome": "GenovaToday",
+        "url": "https://www.genovatoday.it/cronaca/responsabile-aggressione-autista-amt.html"
+      },
+      {
+        "nome": "Genova24",
+        "url": "https://www.genova24.it/2026/12/aggressioni-autisti-amt-denuncia-presidio-483568/"
+      },
+      {
+        "nome": "Liguria Oggi",
+        "url": "https://liguriaoggi.it/2026/12/11/genova-autista-amt-aggredito-a-sestri-ponente-742721/"
+      },
+      {
+        "nome": "104 News",
+        "url": "https://www.104news.it/2026/12/11/genova-autista-di-autobus-colpito-con-una-testata-in-faccia/"
+      }
+    ],
+    "lat": 44.4249254,
+    "lon": 8.8499031,
+    "approssimato": true,
+    "precisione": "via Travi (capolinea) indicata da GenovaToday, Genova24 e Liguria Oggi; Telenord colloca invece il fatto in piazza Baracca. Geocoder non disponibile in questa sessione: coordinate riusate dal punto generico di Sestri Ponente già presente nel dataset. Esito discordante tra le fonti (Liguria Oggi parla di arresto, GenovaToday e Genova24 di denuncia: adottata la denuncia); Genova24 riporta la data come refuso '190 dicembre', interpretata come 10 dicembre"
+  },
+  {
+    "id": "albenga-centro-storico-vico-avarenna-tentato-furto-osteria-notte-arrestato-44enne",
+    "comune": "Albenga (SV) — centro storico, vico Avarenna (osteria)",
+    "data": "10 dicembre 2026 (notte, ore 00.30 circa)",
+    "dataISO": "2026-12-10",
+    "categoria": "altro",
+    "titolo": "Albenga: si introduce di notte in un'osteria del centro storico e tenta di forzare la cassa, arrestato un 44enne",
+    "descrizione": "Intorno alle 00.30 un uomo di 44 anni, con numerosi precedenti, ha scavalcato la cancellata del dehors di un'osteria in vico Avarenna, nel centro storico di Albenga, e forzato una porta a vetri, riempiendo un sacco con tablet, due POS, uno smartwatch, cuffie e una bottiglia di vino. Avvisato dall'allarme antintrusione, il titolare ha chiamato i soccorsi: Carabinieri e Polizia Locale hanno sorpreso l'uomo all'interno mentre tentava di forzare il registratore di cassa. Danni ad arredi e attrezzature per circa 2.000 euro; la refurtiva è stata restituita. Arrestato in flagranza per tentato furto aggravato, in attesa del giudizio direttissimo.",
+    "fonti": [
+      {
+        "nome": "Savonanews",
+        "url": "https://www.savonanews.it/2026/12/10/leggi-notizia/argomenti/cronaca-2/articolo/albenga-tenta-di-rubare-oggetti-elettronici-e-bottiglie-in-un-ristorante-arrestato.html"
+      },
+      {
+        "nome": "Primocanale",
+        "url": "https://www.primocanale.it/cronaca/74575-albenga-furto-ristorante-centro-storico-arrestato-44enne.html"
+      },
+      {
+        "nome": "Liguria Oggi",
+        "url": "https://liguriaoggi.it/2026/12/10/albenga-ruba-in-un-ristorante-in-piena-notte-arrestato-un-uomo/"
+      }
+    ],
+    "lat": 44.0492503,
+    "lon": 8.2131239,
+    "approssimato": true,
+    "precisione": "vico indicato dalla fonte (vico Avarenna, centro storico); geocoder non disponibile in questa sessione: coordinate riusate da un punto del centro di Albenga già presente nel dataset, posizione esatta non verificata"
+  },
 ];
