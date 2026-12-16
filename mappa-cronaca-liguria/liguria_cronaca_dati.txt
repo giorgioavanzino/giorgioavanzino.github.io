@@ -5715,4 +5715,153 @@ window.INCIDENTS_DATA = [
     "approssimato": true,
     "precisione": "fatto pubblicato il 5/12 ma avvenuto il 30/11 (data dell'evento usata); gioielleria e via non indicate dalle fonti ('centro cittadino'); età e sesso dei tre non riportati; geocoder non usato: coordinate stimate sul centro di Sanremo (zona via Matteotti)"
   },
+  {
+    "id": "genova-rivarolo-stazione-19enne-pestato-pugni-calci-trauma-cranico",
+    "comune": "Genova, Rivarolo (Valpolcevera) — stazione ferroviaria",
+    "data": "12 dicembre 2026",
+    "dataISO": "2026-12-12",
+    "categoria": "violenze",
+    "titolo": "Genova, Rivarolo: 19enne aggredito a pugni e calci da due giovani mentre aspetta il treno in stazione, trauma cranico",
+    "descrizione": "Nel tardo pomeriggio di sabato un ragazzo di 19 anni che attendeva un treno nella stazione di Rivarolo è stato avvicinato da due persone, quasi certamente giovani, che con la scusa di chiedere un'informazione lo hanno colpito con pugni e calci; il ragazzo è caduto a terra privo di sensi battendo la testa. Soccorso dai passanti, è stato portato con la massima urgenza al Villa Scassi; le condizioni sono poi migliorate (prognosi di circa dieci giorni). Indagini in corso, anche attraverso le telecamere, per identificare gli aggressori; dal filmato emergerebbero altri giovani che li incitavano.",
+    "fonti": [
+      {
+        "nome": "LiguriaOggi",
+        "url": "https://liguriaoggi.it/2026/12/14/genova-ragazzo-aggredito-alla-stazione-rivarolo-743117/"
+      }
+    ],
+    "lat": 44.4455,
+    "lon": 8.887,
+    "approssimato": true,
+    "precisione": "stazione indicata dalla fonte; coordinate stimate manualmente nella zona della stazione di Rivarolo (geocoder Nominatim via Chrome non raggiungibile in questa sessione); data ricavata da 'sabato' in un articolo del 14/12 (quindi 12/12); movente non chiarito (ipotesi tra 'prova di forza', precedenti tra le parti o tentata rapina); aggressori non ancora identificati"
+  },
+  {
+    "id": "genova-foce-waterfront-furto-abiti-455-euro-tre-negozi-35enne",
+    "comune": "Genova, Foce — Waterfront Mall",
+    "data": "14 dicembre 2026",
+    "dataISO": "2026-12-14",
+    "categoria": "altro",
+    "titolo": "Genova, Waterfront: ruba capi firmati per 455 euro in tre negozi, inseguito dai passanti e fermato dalla Polizia un 35enne",
+    "descrizione": "Un uomo genovese di 35 anni ha sottratto capi d'abbigliamento per un valore complessivo di 455 euro da tre negozi del Waterfront; inseguito da alcune persone, è stato fermato da una volante della Polizia di Stato. La merce, ancora con l'antitaccheggio, è stata recuperata ma è risultata invendibile perché danneggiata. L'uomo è stato denunciato.",
+    "fonti": [
+      {
+        "nome": "GenovaToday",
+        "url": "https://www.genovatoday.it/cronaca/ruba-merce-lusso-waterfront-denunciato.html"
+      },
+      {
+        "nome": "La Voce di Genova",
+        "url": "https://www.lavocedigenova.it/2026/12/15/leggi-notizia/argomenti/cronaca-5/articolo/ruba-abiti-firmati-tra-le-gallerie-del-waterfront-fermato-35enne.html"
+      }
+    ],
+    "lat": 44.3954784,
+    "lon": 8.9411245,
+    "approssimato": false,
+    "precisione": "centro commerciale indicato dalla fonte, coordinate già verificate in precedenza con Nominatim; GenovaToday (letta solo tramite estratto di ricerca, accesso diretto bloccato) colloca il fatto 'ieri' rispetto al 15/12; La Voce di Genova non indica la data"
+  },
+  {
+    "id": "genova-voltri-supermercato-birra-minacce-personale-cacciavite-39enne",
+    "comune": "Genova, Voltri — supermercato (via non indicata dalla fonte)",
+    "data": "14 dicembre 2026",
+    "dataISO": "2026-12-14",
+    "categoria": "rapine",
+    "titolo": "Genova, Voltri: ruba una birra al supermercato, rovescia uno scaffale e minaccia il personale; denunciato per rapina impropria un 39enne",
+    "descrizione": "Un uomo genovese di 39 anni ha tentato di portare via una bottiglia di birra da un supermercato di Voltri; scoperto dal gestore, ha fatto cadere uno scaffale e ha minacciato il personale prima di allontanarsi. Rintracciato poco dopo dalla Polizia mentre beveva la birra, aveva in tasca un cacciavite: è stato denunciato per rapina impropria e possesso di oggetti atti a offendere.",
+    "fonti": [
+      {
+        "nome": "GenovaToday",
+        "url": "https://www.genovatoday.it/cronaca/ruba-merce-lusso-waterfront-denunciato.html"
+      },
+      {
+        "nome": "La Voce di Genova",
+        "url": "https://www.lavocedigenova.it/2026/12/15/leggi-notizia/argomenti/cronaca-5/articolo/ruba-abiti-firmati-tra-le-gallerie-del-waterfront-fermato-35enne.html"
+      }
+    ],
+    "lat": 44.4286,
+    "lon": 8.7525,
+    "approssimato": true,
+    "precisione": "supermercato di Voltri non localizzato (via non indicata); coordinate stimate sul centro di Voltri vicino a un punto già geocodato (geocoder non disponibile in questa sessione); data 14/12 dedotta da 'ieri' nell'articolo GenovaToday del 15/12; La Voce di Genova parla di arresto nel testo ma il sommario indica una denuncia: si riporta la denuncia"
+  },
+  {
+    "id": "la-spezia-saracinesca-forzata-cacciavite-cassa-scassinata-arrestato",
+    "comune": "La Spezia — attività commerciale (via non indicata dalla fonte)",
+    "data": "notte tra 14 e 15 dicembre 2026",
+    "dataISO": "2026-12-14",
+    "categoria": "altro",
+    "titolo": "La Spezia: sorpreso dalla Volante mentre esce carponi da una saracinesca forzata con un cacciavite, cassa scassinata; arrestato",
+    "descrizione": "Nella notte le pattuglie della Squadra Volante della Questura hanno notato un uomo uscire carponi dalla saracinesca semiabbassata di un'attività commerciale. Bloccato, aveva con sé un cacciavite, presumibilmente usato per forzare la saracinesca, e una bottiglia di vino appena sottratta; all'interno il locale era a soqquadro e il registratore di cassa scassinato. L'uomo, già più volte segnalato per reati predatori, è stato arrestato in flagranza e posto ai domiciliari in attesa del rito direttissimo.",
+    "fonti": [
+      {
+        "nome": "Gazzetta della Spezia",
+        "url": "https://gazzettadellaspezia.com/cronaca/185347-sorpreso-a-rubare-in-un-negozio-arrestato-dalla-polizia"
+      },
+      {
+        "nome": "LiguriaOggi",
+        "url": "https://liguriaoggi.it/2026/12/15/la-spezia-forza-saracinesca-e-ruba-una-bottiglia-di-vino-arrestato/"
+      }
+    ],
+    "lat": 44.1065257,
+    "lon": 9.8145732,
+    "approssimato": true,
+    "precisione": "via, tipo di attività ed età dell'arrestato non indicati dalle fonti; coordinate stimate riusando un punto già geocodato nel centro della Spezia (geocoder non disponibile in questa sessione); data dedotta da 'la scorsa notte' in articoli del 15/12"
+  },
+  {
+    "id": "savona-centro-minaccia-settantenne-coltello-multiuso-denunciato-24enne",
+    "comune": "Savona — centro cittadino (via non indicata dalla fonte)",
+    "data": "settimana 7-13 dicembre 2026",
+    "dataISO": "2026-12-10",
+    "categoria": "violenze",
+    "titolo": "Savona: minaccia con un coltello multiuso un settantenne incontrato per caso in una via del centro, denunciato un 24enne",
+    "descrizione": "Secondo la ricostruzione dei Carabinieri della Sezione Radiomobile di Savona, un giovane di 24 anni avrebbe minacciato con un coltello multiuso un uomo di circa settant'anni incontrato per caso in una via del centro cittadino. È stato denunciato per minacce e possesso ingiustificato di armi.",
+    "fonti": [
+      {
+        "nome": "Albenga Corsara",
+        "url": "https://www.albengacorsara.it/2026/12/14/carabinieri-savonese-bilancio-7-13-dicembre-2026"
+      }
+    ],
+    "lat": 44.3080251,
+    "lon": 8.4810315,
+    "approssimato": true,
+    "precisione": "fatto riportato solo nel bilancio settimanale dei Carabinieri (7-13 dicembre) senza data precisa: dataISO convenzionale a metà settimana; via non indicata, coordinate riusate da un punto già stimato nel centro di Savona; dettagli limitati (dinamica e motivo non descritti)"
+  },
+  {
+    "id": "genova-sampierdarena-via-avio-strappo-orologio-15mila-euro-identificati-31enne-24enne",
+    "comune": "Genova, Sampierdarena — via Avio (parcheggio verso piazza Vittorio Veneto)",
+    "data": "13 giugno 2026 (identificazione resa nota il 14 dicembre 2026)",
+    "dataISO": "2026-06-13",
+    "categoria": "rapine",
+    "titolo": "Genova, Sampierdarena: gli strappano dal polso un orologio da 15mila euro mentre sale in auto in via Avio; identificati un 31enne e un 24enne",
+    "descrizione": "Un uomo di 41 anni stava salendo sulla propria auto in un parcheggio di via Avio quando è stato avvicinato da due giovani: uno ha bloccato la portiera, l'altro gli ha afferrato il polso strappandogli un orologio di lusso del valore di circa 15mila euro. Dopo sei mesi di indagini, anche grazie alle telecamere, la Squadra Mobile ha identificato i presunti autori, di 31 e 24 anni: al primo, già detenuto per altra causa, è stata notificata un'ordinanza di custodia cautelare in carcere; il secondo è ricercato.",
+    "fonti": [
+      {
+        "nome": "Genova24",
+        "url": "https://www.genova24.it/2026/12/furto-con-strappo-patek-philippe-console-483800/"
+      },
+      {
+        "nome": "Liguria Notizie",
+        "url": "https://www.ligurianotizie.it/genova-gli-strappano-dal-polso-un-orologio-da-15mila-euro-identificati-due-algerini/2026/12/15/1291323/"
+      }
+    ],
+    "lat": 44.411737,
+    "lon": 8.888271,
+    "approssimato": true,
+    "precisione": "data dell'evento (13 giugno) usata al posto di quella di pubblicazione (14-15 dicembre); fatto qualificato dalle fonti come furto con strappo; coordinate riusate dal punto già geocodato di piazza Vittorio Veneto, adiacente a via Avio (geocoder non disponibile in questa sessione)"
+  },
+  {
+    "id": "sarzana-battifollo-pensionato-ottantenne-colpito-spranga-rintracciato-45enne",
+    "comune": "Sarzana — quartiere Battifollo (via non indicata dalla fonte)",
+    "data": "fine agosto 2026 (rintraccio dell'aggressore il 13 dicembre 2026)",
+    "dataISO": "2026-08-28",
+    "categoria": "violenze",
+    "titolo": "Sarzana, Battifollo: pensionato ottantenne aspettato e colpito con una spranga, trauma cranico; rintracciato a Bordighera l'aggressore 45enne",
+    "descrizione": "Nel primo pomeriggio un pensionato di circa ottant'anni è stato atteso mentre si recava in un locale del quartiere e colpito con una spranga da un uomo di 45 anni, con l'aiuto di un complice non identificato, dopo minacce verbali e telefoniche il giorno precedente. Un testimone è intervenuto per fermarlo. La vittima ha riportato trauma cranico, frattura di una mano e contusioni (60 giorni di prognosi). Denunciato dal Commissariato di Sarzana e resosi irreperibile, l'aggressore è stato rintracciato a Bordighera dai Carabinieri, che gli hanno notificato il divieto di avvicinamento con braccialetto elettronico; è accusato di atti persecutori e lesioni aggravate.",
+    "fonti": [
+      {
+        "nome": "La Nazione",
+        "url": "https://www.lanazione.it/sarzana/cronaca/colpi-di-spranga-pensionato-aggressore-rintracciato-g71gqk30"
+      }
+    ],
+    "lat": 44.1131762,
+    "lon": 9.9599823,
+    "approssimato": true,
+    "precisione": "la fonte indica solo 'fine agosto' senza giorno: dataISO convenzionale al 28/08; data dell'evento usata al posto di quella dell'articolo (13 dicembre); via non indicata, coordinate stimate sul centro di Sarzana (geocoder non disponibile in questa sessione)"
+  }
 ];
