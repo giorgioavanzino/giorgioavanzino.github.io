@@ -5863,5 +5863,51 @@ window.INCIDENTS_DATA = [
     "lon": 9.9599823,
     "approssimato": true,
     "precisione": "la fonte indica solo 'fine agosto' senza giorno: dataISO convenzionale al 28/08; data dell'evento usata al posto di quella dell'articolo (13 dicembre); via non indicata, coordinate stimate sul centro di Sarzana (geocoder non disponibile in questa sessione)"
+  },
+  {
+    "id": "genova-san-martino-pronto-soccorso-infermiera-aggredita-ferita-arrestato-56enne",
+    "comune": "Genova — Policlinico San Martino, Pronto Soccorso",
+    "data": "15 dicembre 2026",
+    "dataISO": "2026-12-15",
+    "categoria": "violenze",
+    "titolo": "Genova, San Martino: lite durante la visita in Pronto Soccorso, infermiera minacciata e ferita; arrestato un 56enne",
+    "descrizione": "Durante una visita al Pronto Soccorso dell'ospedale San Martino un uomo di 56 anni ha avuto una discussione con un'infermiera, reagendo con violenza: l'ha minacciata e ferita, con lesioni giudicate guaribili in tre giorni. Il personale sanitario ha chiamato il 112; i Carabinieri del Nucleo Radiomobile hanno identificato e arrestato l'uomo, poi trasferito in carcere.",
+    "fonti": [
+      {
+        "nome": "Genova24",
+        "url": "https://www.genova24.it/2026/12/aggressione-infermiera-san-martino-arresto-483947/"
+      },
+      {
+        "nome": "Liguria Notizie",
+        "url": "https://www.ligurianotizie.it/aggressioni-ai-sanitari-nei-pronto-soccorso-56enne-italiano-arrestato-al-s-martino/2026/12/16/1291443/"
+      },
+      {
+        "nome": "LiguriaOggi",
+        "url": "https://liguriaoggi.it/2026/12/16/genova-infermiera-aggredita-al-san-martino-arrestato-un-uomo/"
+      }
+    ],
+    "lat": 44.409469,
+    "lon": 8.973088,
+    "approssimato": true,
+    "precisione": "le fonti (16 dicembre) indicano 'martedì' senza data esplicita: data ricondotta al 15 dicembre; coordinate riusate dal punto già geocodato del Policlinico San Martino (geocoder non usato in questa sessione), posizione del Pronto Soccorso all'interno del complesso non distinta"
+  },
+  {
+    "id": "genova-sampierdarena-fiumara-tentato-furto-felpa-vigilante-strattonato-arrestato-38enne",
+    "comune": "Genova, Sampierdarena — centro commerciale La Fiumara (negozio non indicato dalla fonte)",
+    "data": "15 dicembre 2026",
+    "dataISO": "2026-12-15",
+    "categoria": "rapine",
+    "titolo": "Genova, Fiumara: indossa una felpa sotto la giacca per rubarla, strattona e minaccia di morte il vigilante; arrestato per rapina un 38enne",
+    "descrizione": "Nel pomeriggio un uomo di 38 anni, con precedenti di polizia, è entrato in un negozio del centro commerciale La Fiumara e ha tentato di rubare una felpa indossandola sotto la giacca. Scoperto da un addetto alla vigilanza che ha cercato di fermarlo, lo ha strattonato e minacciato di morte. Gli agenti della Polizia di Stato, intervenuti per la segnalazione di furto, lo hanno arrestato con l'accusa di rapina.",
+    "fonti": [
+      {
+        "nome": "LiguriaOggi",
+        "url": "https://liguriaoggi.it/2026/12/16/genova-ruba-in-un-negozio-alla-fiumara-e-aggredisce-un-vigilante-38enne-arrestato/"
+      }
+    ],
+    "lat": 44.4148993,
+    "lon": 8.8816924,
+    "approssimato": true,
+    "precisione": "fonte unica; data ricavata da 'ieri' nell'articolo del 16 dicembre; negozio non indicato, coordinate riusate dal punto già adottato per La Fiumara (via Pieragostini) in precedenti schede (geocoder non usato in questa sessione)"
   }
 ];
