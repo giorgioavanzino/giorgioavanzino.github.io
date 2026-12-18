@@ -2725,16 +2725,16 @@ window.INCIDENTS_DATA = [
   },
   {
     id: "sanremo-turisti-aggrediti-ferragosto",
-    comune: "Sanremo (zona locali notturni, via non specificata dalla fonte)",
+    comune: "Sanremo — via Nuvoloni (zona discoteche)",
     data: "15 agosto 2026 (notte di Ferragosto, data incerta)",
     dataISO: "2026-08-15",
     categoria: "violenze",
     titolo: "Due turisti aggrediti da un gruppo di una decina di giovani all'uscita da un locale",
-    descrizione: "All'alba, all'uscita da un locale notturno, due ragazzi in vacanza sono stati assaliti senza motivo apparente da un gruppo di circa dieci giovani. Uno ha riportato la frattura della mandibola con prognosi di 40 giorni, l'altro lividi e ferite al volto con prognosi di 20 giorni. In pronto soccorso altri ragazzi hanno riferito episodi simili nella stessa notte; la Polizia ha aperto un'indagine analizzando le immagini delle videocamere cittadine.",
-    fonti: [ { nome: "Primocanale", url: "https://www.primocanale.it/cronaca/70629-aggrediti-notte-ferragosto-discoteca-sanremo-gruppo-marocchini.html" }, { nome: "104 News", url: "https://www.104news.it/2026/08/20/sanremo-gruppo-di-giovani-aggredito-e-picchiato-due-feriti/" } ],
+    descrizione: "All'alba, all'uscita da un locale notturno, due ragazzi in vacanza sono stati assaliti senza motivo apparente da un gruppo di circa dieci giovani. Uno ha riportato la frattura della mandibola con prognosi di 40 giorni, l'altro lividi e ferite al volto con prognosi di 20 giorni. In pronto soccorso altri ragazzi hanno riferito episodi simili nella stessa notte; la Polizia ha aperto un'indagine analizzando le immagini delle videocamere cittadine. Aggiornamento (17/12/2026): secondo una fonte successiva l'aggressione è avvenuta verso le 5 del mattino in via Nuvoloni a opera di un gruppo di sette giovani (tra cui un minorenne) ospiti di un hotel cittadino; il 21 novembre due di loro, di 19 e 20 anni, sono stati raggiunti da un'ordinanza di custodia cautelare in carcere del GIP di Imperia per lesioni gravi e rapina.",
+    fonti: [ { nome: "Primocanale", url: "https://www.primocanale.it/cronaca/70629-aggrediti-notte-ferragosto-discoteca-sanremo-gruppo-marocchini.html" }, { nome: "104 News", url: "https://www.104news.it/2026/08/20/sanremo-gruppo-di-giovani-aggredito-e-picchiato-due-feriti/" }, { nome: "Riviera24", url: "https://www.riviera24.it/2026/12/sanremo-pestaggi-e-rapina-dopo-la-discoteca-arrestati-due-giovani-987394/" } ],
     lat: 43.8170397, lon: 7.7750646,
     approssimato: true,
-    precisione: "locale non identificato dalla fonte, coordinate approssimate sul centro di Sanremo; data dell'evento incerta — il titolo della fonte colloca l'episodio nella notte di Ferragosto ma l'articolo è stato pubblicato solo il 20/8 a seguito delle indagini"
+    precisione: "locale non identificato dalla fonte, coordinate approssimate sul centro di Sanremo; data dell'evento incerta — il titolo della fonte colloca l'episodio nella notte di Ferragosto ma l'articolo è stato pubblicato solo il 20/8 a seguito delle indagini; la fonte del 17/12 indica via Nuvoloni, un gruppo di sette giovani (non una decina) e 45 giorni di prognosi per la frattura della mascella (non 40): dati discordanti tra le fonti; coordinate non aggiornate (geocoder non disponibile in questa sessione)"
   },
   {
     id: "la-spezia-canaletto-scippo-tardo-agosto",
@@ -5909,5 +5909,24 @@ window.INCIDENTS_DATA = [
     "lon": 8.8816924,
     "approssimato": true,
     "precisione": "fonte unica; data ricavata da 'ieri' nell'articolo del 16 dicembre; negozio non indicato, coordinate riusate dal punto già adottato per La Fiumara (via Pieragostini) in precedenti schede (geocoder non usato in questa sessione)"
+  },
+  {
+    "id": "sanremo-via-nuvoloni-discoteca-giovani-picchiati-cintura-collana-rapinata-agosto",
+    "comune": "Sanremo — via Nuvoloni (zona discoteche)",
+    "data": "16 agosto 2026 (notte)",
+    "dataISO": "2026-08-16",
+    "categoria": "rapine",
+    "titolo": "Sanremo, via Nuvoloni: all'uscita dalla discoteca due giovani accerchiati e colpiti con calci, pugni e una cintura, a uno strappata una collana d'oro",
+    "descrizione": "La notte successiva a un'altra aggressione avvenuta nella stessa via, due giovani appena usciti da una discoteca sono stati circondati dallo stesso gruppo di sette ragazzi (tra cui un minorenne), ospiti di un hotel cittadino, e colpiti con calci, pugni e una cintura; a uno di loro è stata portata via una collana d'oro. Al termine delle indagini del Commissariato di Sanremo e dei Carabinieri, il 21 novembre due giovani di 19 e 20 anni, ritenuti i più attivi, sono stati raggiunti da un'ordinanza di custodia cautelare in carcere del GIP di Imperia per lesioni gravi e rapina.",
+    "fonti": [
+      {
+        "nome": "Riviera24",
+        "url": "https://www.riviera24.it/2026/12/sanremo-pestaggi-e-rapina-dopo-la-discoteca-arrestati-due-giovani-987394/"
+      }
+    ],
+    "lat": 43.8170397,
+    "lon": 7.7750646,
+    "approssimato": true,
+    "precisione": "fonte unica, pubblicata il 17/12/2026 a distanza di mesi dai fatti; data ricavata come 'notte successiva' al 15 agosto; entità delle lesioni non indicata; coordinate sul centro di Sanremo (riusate dalla scheda del 15 agosto), non su via Nuvoloni (geocoder non disponibile in questa sessione)"
   }
 ];
