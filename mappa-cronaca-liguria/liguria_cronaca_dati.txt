@@ -5928,5 +5928,70 @@ window.INCIDENTS_DATA = [
     "lon": 7.7750646,
     "approssimato": true,
     "precisione": "fonte unica, pubblicata il 17/12/2026 a distanza di mesi dai fatti; data ricavata come 'notte successiva' al 15 agosto; entità delle lesioni non indicata; coordinate sul centro di Sanremo (riusate dalla scheda del 15 agosto), non su via Nuvoloni (geocoder non disponibile in questa sessione)"
+  },
+  {
+    "id": "campomorone-spedizione-punitiva-appartamento-bastoni-uomo-caduto-balcone-quattro-arresti",
+    "comune": "Campomorone (GE) — condominio (via non indicata dalla fonte)",
+    "data": "24 giugno 2026 (sera)",
+    "dataISO": "2026-06-24",
+    "categoria": "violenze",
+    "titolo": "Campomorone: spedizione punitiva armata di bastoni in un appartamento, due uomini cadono dal balcone; quattro arresti per tentato omicidio",
+    "descrizione": "La sera del 24 giugno un gruppo di otto persone, arrivate con tre auto, ha sfondato il portone di un condominio e divelto la porta di un appartamento ai piani alti, facendo irruzione armato di bastoni. Uno degli occupanti è stato spinto giù dal balcone da oltre sei metri (prognosi di 30 giorni); un secondo, rimasto aggrappato alla ringhiera, sarebbe stato colpito alle mani ed è precipitato da quasi 14 metri (lesioni guaribili in 20 giorni); un terzo si era calato dalla finestra e ha dato l'allarme. Secondo gli investigatori il movente sarebbe legato a contrasti nell'ambito dello spaccio di stupefacenti. Al termine delle indagini dei Carabinieri della Compagnia di Genova Sampierdarena, basate anche sulla videosorveglianza, il GIP di Genova ha disposto la custodia cautelare in carcere: quattro uomini tra i 25 e i 35 anni sono stati arrestati per tentato omicidio, altri quattro sono ricercati.",
+    "fonti": [
+      {
+        "nome": "GenovaQuotidiana",
+        "url": "https://genovaquotidiana.com/2026/12/19/due-uomini-aggrediti-sul-balcone-e-colpiti-alle-mani-uno-precipita-per-quasi-14-metri-quattro-arresti-dei-carabinieri/"
+      }
+    ],
+    "lat": 44.5062,
+    "lon": 8.8913,
+    "approssimato": true,
+    "precisione": "fonte unica, pubblicata il 19/12/2026 a distanza di mesi dai fatti (data dell'evento: sera del 24 giugno, anno ricavato dal contesto); fatto avvenuto in un'abitazione, incluso per la natura di spedizione punitiva di gruppo con arresti; via non indicata; coordinate stimate manualmente sul centro di Campomorone (geocoder Nominatim via Chrome non raggiungibile in questa sessione)"
+  },
+  {
+    "id": "ventimiglia-stazione-piazza-battisti-tentato-furto-monopattino-tronchese-arrestato-53enne",
+    "comune": "Ventimiglia (IM) — Stazione ferroviaria, Piazza Cesare Battisti",
+    "data": "15 dicembre 2026 (mattina)",
+    "dataISO": "2026-12-15",
+    "categoria": "altro",
+    "titolo": "Ventimiglia: sorpreso con un tronchese mentre tenta di rubare un monopattino elettrico davanti alla stazione, arrestato un 53enne",
+    "descrizione": "Nella mattinata del 15 dicembre un uomo di 53 anni, residente fuori provincia ma di fatto senza fissa dimora e con precedenti per reati contro il patrimonio, è stato notato dalle telecamere mentre armeggiava attorno a un monopattino elettrico legato con una catena all'esterno della stazione. Gli agenti della Polfer, con i militari dell'operazione Strade Sicure, lo hanno bloccato sul marciapiede ancora in possesso del tronchese usato per tranciare il dispositivo di sicurezza. Il 16 dicembre il tribunale di Imperia ha convalidato l'arresto per tentato furto aggravato e disposto il divieto di dimora in provincia di Imperia; al vaglio altri furti analoghi avvenuti nella stessa zona nei giorni precedenti.",
+    "fonti": [
+      {
+        "nome": "Riviera24",
+        "url": "https://www.riviera24.it/2026/12/ventimiglia-tenta-di-rubare-un-monopattino-in-stazione-arrestato-53enne-987649"
+      },
+      {
+        "nome": "Sanremonews",
+        "url": "https://www.sanremonews.it/2026/12/19/leggi-notizia/argomenti/cronaca/articolo/ventimiglia-tenta-di-rubare-un-monopattino-davanti-alla-stazione-arrestato-53enne-divieto-di-dimo.html"
+      }
+    ],
+    "lat": 43.7921107,
+    "lon": 7.6099022,
+    "approssimato": false,
+    "precisione": "coordinate riusate dal punto già geocodato della stazione di Ventimiglia (piazza Cesare Battisti) presente nel dataset; notizia pubblicata il 19/12/2026, data del fatto indicata dalle fonti"
+  },
+  {
+    "id": "genova-sampierdarena-via-pacinotti-bus-linea-18-rissa-autista-chiama-polizia",
+    "comune": "Genova, Sampierdarena — autobus linea 18, zona via Pacinotti/Fiumara",
+    "data": "20 dicembre 2026 (mattina)",
+    "dataISO": "2026-12-20",
+    "categoria": "violenze",
+    "titolo": "Genova, Sampierdarena: dagli insulti alla rissa a bordo del bus della linea 18, l'autista ferma il mezzo e chiama la Polizia",
+    "descrizione": "La mattina di domenica 20 dicembre, intorno alle 9, un litigio tra alcuni passeggeri di un autobus articolato della linea 18 in transito a Sampierdarena, nella zona di via Pacinotti e della Fiumara, è passato dagli insulti e dalle minacce a una rissa davanti agli altri passeggeri. L'autista ha fermato la corsa e chiesto l'intervento delle forze dell'ordine, giunte con diverse pattuglie. Secondo le prime informazioni non ci sono stati feriti; le cause sono in corso di accertamento.",
+    "fonti": [
+      {
+        "nome": "Liguria Notizie",
+        "url": "https://www.ligurianotizie.it/genova-dagli-insulti-alla-rissa-sullautobus-18-autista-costretto-a-chiamare-la-polizia/2026/12/20/1291824/"
+      },
+      {
+        "nome": "LiguriaOggi",
+        "url": "https://liguriaoggi.it/2026/12/20/sampierdarena-ancora-una-rissa-sullautobus-intervento-della-polizia/"
+      }
+    ],
+    "lat": 44.4135,
+    "lon": 8.8885,
+    "approssimato": true,
+    "precisione": "dettagli limitati: le fonti non indicano numero ed età dei coinvolti né eventuali denunce o arresti; nessun ferito secondo le prime informazioni. Coordinate riusate dal punto già presente nel dataset tra Fiumara e via Pacinotti (geocoder Nominatim via Chrome non raggiungibile in questa sessione)"
   }
 ];
