@@ -5993,5 +5993,170 @@ window.INCIDENTS_DATA = [
     "lon": 8.8885,
     "approssimato": true,
     "precisione": "dettagli limitati: le fonti non indicano numero ed età dei coinvolti né eventuali denunce o arresti; nessun ferito secondo le prime informazioni. Coordinate riusate dal punto già presente nel dataset tra Fiumara e via Pacinotti (geocoder Nominatim via Chrome non raggiungibile in questa sessione)"
+  },
+  {
+    "id": "genova-quarto-truffa-finta-rapina-gioielleria-85enne-mezzo-chilo-oro-arrestati-53enne-21enne",
+    "comune": "Genova, Quarto — abitazione (via non indicata dalle fonti)",
+    "data": "30 luglio 2026",
+    "dataISO": "2026-07-30",
+    "categoria": "altro",
+    "titolo": "Genova, Quarto: si fanno consegnare oltre mezzo chilo d'oro da un'85enne con il pretesto di una rapina in gioielleria; arrestati un 53enne e il figlio 21enne",
+    "descrizione": "Il 30 luglio un'anziana di 85 anni residente a Quarto è stata contattata al telefono e convinta che fosse necessario verificare la provenienza dei preziosi custoditi in casa, nell'ambito di una presunta indagine su una rapina in gioielleria. Due uomini si sono poi presentati nell'abitazione e si sono fatti consegnare oltre 500 grammi d'oro e 600 euro in contanti, allontanandosi in auto. Le indagini del commissariato Foce-Sturla hanno portato a un'ordinanza di custodia cautelare in carcere per truffa aggravata in concorso, emessa il 14 dicembre dal Tribunale di Genova ed eseguita la mattina del 19 dicembre in provincia di Napoli nei confronti di un 53enne e del figlio di 21 anni.",
+    "fonti": [
+      {
+        "nome": "La Voce di Genova",
+        "url": "https://www.lavocedigenova.it/2026/12/19/leggi-notizia/argomenti/cronaca-5/articolo/quarto-truffa-a-un85enne-con-il-pretesto-di-una-rapina-in-gioielleria-arrestati-padre-e-figlio.html"
+      },
+      {
+        "nome": "GenovaQuotidiana",
+        "url": "https://genovaquotidiana.com/2026/12/19/le-portano-via-mezzo-chilo-doro-con-la-scusa-della-rapina-in-gioielleria-la-polizia-di-stato-arresta-padre-e-figlio/"
+      }
+    ],
+    "lat": 44.3928411,
+    "lon": 8.9980192,
+    "approssimato": true,
+    "precisione": "data del fatto (30 luglio, anno ricavato dal contesto) e arresti eseguiti il 19 dicembre 2026; via e ora non indicate dalle fonti — coordinate sul quartiere di Quarto dei Mille (OpenStreetMap Nominatim)"
+  },
+  {
+    "id": "dego-centro-furto-due-appartamenti-residente-insegue-ladro-colpito-scacciacani",
+    "comune": "Dego (SV) — palazzo del centro (via non indicata dalle fonti)",
+    "data": "16 dicembre 2026 (sera)",
+    "dataISO": "2026-12-16",
+    "categoria": "rapine",
+    "titolo": "Dego: ladro svaligia due appartamenti e colpisce alla testa con una pistola scacciacani il residente che lo insegue",
+    "descrizione": "Nella serata di mercoledì 16 dicembre un uomo è entrato in due appartamenti di un palazzo del centro di Dego passando dai poggioli sul retro, mentre i proprietari erano a cena da un familiare nello stesso stabile, e ha portato via alcuni oggetti in oro. Sorpreso al rientro da uno dei proprietari, è fuggito verso le scale; un altro residente lo ha inseguito e nella colluttazione è stato colpito alla testa con una pistola scacciacani, riportando ferite suturate con una ventina di punti e la frattura di una costola. L'autore si è allontanato; indagano i Carabinieri, che hanno sequestrato una radiolina e valutano la presenza di complici.",
+    "fonti": [
+      {
+        "nome": "Savonanews",
+        "url": "https://www.savonanews.it/2026/12/18/leggi-notizia/argomenti/cronaca-2/articolo/dego-furto-in-due-appartamenti-un-residente-insegue-il-ladro-e-viene-ferito-con-una-scacciacani.html"
+      },
+      {
+        "nome": "104 News",
+        "url": "https://www.104news.it/2026/12/18/dego-doppio-furto-ladro-aggredisce-e-ferisce-residente/"
+      }
+    ],
+    "lat": 44.443038,
+    "lon": 8.305947,
+    "approssimato": true,
+    "precisione": "data ricavata da 'mercoledì sera' nell'articolo del 18/12/2026; via non indicata dalle fonti — coordinate sul comune di Dego (OpenStreetMap Nominatim, punto comunale)"
+  },
+  {
+    "id": "zoagli-truffa-falso-incidente-87enne-tassista-chiama-112-arrestata-ventenne",
+    "comune": "Zoagli (GE) — abitazione (via non indicata dalle fonti)",
+    "data": "metà dicembre 2026 (notizia del 17 dicembre)",
+    "dataISO": "2026-12-17",
+    "categoria": "altro",
+    "titolo": "Zoagli: truffa del falso incidente a un'87enne, il tassista si insospettisce e chiama il 112; arrestata una ventenne con 13.600 euro e gioielli",
+    "descrizione": "Un'anziana di 87 anni di Zoagli ha ricevuto la telefonata di un sedicente agente della polizia locale, secondo cui il figlio aveva investito una donna incinta, ed è stata convinta a consegnare denaro e preziosi. A ritirarli è arrivata una giovane in taxi dalla stazione di Chiavari, che ha offerto 100 euro al conducente perché la aspettasse. L'uomo, insospettito, ha chiamato il 112: i Carabinieri hanno fermato la ventenne trovandola con circa 13.600 euro in contanti e circa due etti di oro e gioielli. È stata arrestata per truffa; sono in corso accertamenti sui complici, che secondo le prime verifiche avrebbero telefonato dall'estero.",
+    "fonti": [
+      {
+        "nome": "ANSA Liguria",
+        "url": "https://www.ansa.it/liguria/notizie/2026/12/17/tassista-insospettito-da-passeggera-chiama-il-112-e-sventa-una-truffa_16a2b686-7dd8-4532-a7cd-3f4cb590d0b5.html"
+      },
+      {
+        "nome": "LiguriaOggi",
+        "url": "https://liguriaoggi.it/2026/12/18/zoagli-truffa-del-finto-incidente-sventata-tassista-donna-arrestata-743977/"
+      }
+    ],
+    "lat": 44.3367625,
+    "lon": 9.2669559,
+    "approssimato": true,
+    "precisione": "giorno esatto non indicato dalle fonti ('negli scorsi giorni'): usata la data di pubblicazione ANSA (17/12/2026); via non indicata — coordinate sul comune di Zoagli (OpenStreetMap Nominatim)"
+  },
+  {
+    "id": "savona-via-niella-ristorante-spaccata-notturna-mance-whisky",
+    "comune": "Savona — via Niella (ristorante pizzeria)",
+    "data": "notte tra 18 e 19 dicembre 2026",
+    "dataISO": "2026-12-19",
+    "categoria": "altro",
+    "titolo": "Savona, via Niella: spaccata notturna in un ristorante pizzeria, rubate le mance dei camerieri e una bottiglia di whisky",
+    "descrizione": "Nella notte tra venerdì e sabato un ladro ha infranto il vetro della porta d'ingresso di un ristorante pizzeria di via Niella ed è entrato nel locale, portando via le mance lasciate dai clienti ai camerieri, una bottiglia di whisky, un accendino e un alcoltest. Il furto è stato scoperto all'apertura; il danno alla vetrata è di circa 400 euro. I titolari hanno sporto denuncia alla Polizia, che ha visionato le immagini della videosorveglianza in cui sarebbe ripreso il responsabile.",
+    "fonti": [
+      {
+        "nome": "IVG.it",
+        "url": "https://www.ivg.it/2026/12/savona-furto-al-ristorante-barbarossa-spaccata-nella-notte-e-rubate-anche-le-mance-dei-camerieri/"
+      },
+      {
+        "nome": "Savonanews",
+        "url": "https://www.savonanews.it/2026/12/21/leggi-notizia/argomenti/cronaca-2/articolo/savona-furto-al-ristorante-pizzeria-barbarossa-ladro-spacca-la-vetrata-e-ruba-le-mance.html"
+      }
+    ],
+    "lat": 44.3071332,
+    "lon": 8.4799767,
+    "approssimato": false,
+    "precisione": "via indicata dalle fonti, geocodificata con OpenStreetMap Nominatim (numero civico non indicato). Data discordante: IVG e il testo di Savonanews indicano la notte tra venerdì e sabato, il sottotitolo di Savonanews quella tra sabato e domenica"
+  },
+  {
+    "id": "savona-auto-in-sosta-vetri-spaccati-furti-arrestato-evasione-domiciliari",
+    "comune": "Savona — auto in sosta (via non indicata dalla fonte)",
+    "data": "intorno al 20 dicembre 2026 (giorno esatto non indicato)",
+    "dataISO": "2026-12-20",
+    "categoria": "altro",
+    "titolo": "Savona: spacca i vetri di alcune auto in sosta e ruba all'interno, bloccato dalle Volanti; arrestato, avrebbe violato i domiciliari",
+    "descrizione": "Un uomo è stato bloccato dalle Volanti della Polizia dopo aver infranto i vetri di alcune auto parcheggiate a Savona e rubato all'interno degli abitacoli. È stato arrestato per furto e danneggiamento ed è accusato anche di aver violato la misura degli arresti domiciliari a cui era sottoposto. L'udienza di convalida davanti al Gip si è tenuta la mattina del 21 dicembre.",
+    "fonti": [
+      {
+        "nome": "Savonanews",
+        "url": "https://www.savonanews.it/2026/12/21/leggi-notizia/argomenti/cronaca-2/articolo/spacca-vetri-delle-auto-a-savona-e-ruba-allinterno-arrestato-dalla-polizia.html"
+      }
+    ],
+    "lat": 44.3080251,
+    "lon": 8.4810315,
+    "approssimato": true,
+    "precisione": "fonte unica con dettagli limitati: età, via, refurtiva ed esito della convalida non indicati. Giorno esatto non specificato, stimato dall'udienza di convalida del 21/12/2026. Coordinate riusate dal punto generico 'Savona — centro cittadino' già presente nel dataset"
+  },
+  {
+    "id": "genova-marassi-stadio-ferraris-lite-due-gruppi-43enne-coltellata-schiena-denunciati-18enne-22enne",
+    "comune": "Genova, Marassi — nei pressi dello stadio Luigi Ferraris",
+    "data": "20 dicembre 2026 (pomeriggio)",
+    "dataISO": "2026-12-20",
+    "categoria": "violenze",
+    "titolo": "Genova, Marassi: lite tra due gruppi vicino allo stadio, 43enne accoltellato alla schiena; denunciati un 18enne e un 22enne",
+    "descrizione": "Nel pomeriggio di domenica 20 dicembre i Carabinieri sono intervenuti nei pressi dello stadio Luigi Ferraris per una lite tra due gruppi di persone, durante la quale un uomo di 43 anni è stato colpito alla schiena con un coltello. Il ferito ha raggiunto da solo l'ospedale San Martino, dove è stato ricoverato per accertamenti: non è in pericolo di vita. I militari del Radiomobile e della stazione di Marassi hanno fermato due giovani di 18 e 22 anni, denunciati per lesioni personali aggravate in concorso e porto di armi od oggetti atti ad offendere, e recuperato nel greto del Bisagno un coltello con lama di 22 centimetri. Proseguono le indagini per identificare gli altri partecipanti.",
+    "fonti": [
+      {
+        "nome": "Liguria Notizie",
+        "url": "https://www.ligurianotizie.it/genova-rissa-fuori-dal-ferraris-43enne-accoltellato-alla-schiena-due-denunciati/2026/12/21/1291925/"
+      },
+      {
+        "nome": "La Voce di Genova",
+        "url": "https://www.lavocedigenova.it/2026/12/21/leggi-notizia/argomenti/cronaca-5/articolo/marassi-spunta-un-coltello-durante-una-lite-vicino-allo-stadio-43enne-ferito-alla-schiena.html"
+      },
+      {
+        "nome": "LiguriaOggi",
+        "url": "https://liguriaoggi.it/2026/12/21/genova-uomo-accoltellato-nei-pressi-dello-stadio-ferraris-due-giovani-denunciati/"
+      }
+    ],
+    "lat": 44.4164753,
+    "lon": 8.9525341,
+    "approssimato": true,
+    "precisione": "punto esatto non indicato ('nei pressi dello stadio'): coordinate dello stadio Luigi Ferraris (OpenStreetMap Nominatim). Le fonti non collegano esplicitamente la lite alla partita disputata lo stesso giorno"
+  },
+  {
+    "id": "genova-stalking-ex-compagna-calci-portone-minacce-condomini-arrestato-40enne",
+    "comune": "Genova — palazzo dell'ex compagna (quartiere e via non indicati dalle fonti)",
+    "data": "20 dicembre 2026",
+    "dataISO": "2026-12-20",
+    "categoria": "violenze",
+    "titolo": "Genova: prende a calci il portone del palazzo dell'ex compagna e minaccia i condomini, arrestato per stalking un quarantenne",
+    "descrizione": "Il 20 dicembre un quarantenne residente nel levante cittadino è stato arrestato dalla Squadra Mobile con l'accusa di stalking mentre prendeva a calci il portone del palazzo in cui vive l'ex compagna, poco più che trentenne, e minacciava le persone presenti. Secondo quanto ricostruito dagli investigatori, che già indagavano su di lui, da mesi la donna subiva telefonate con insulti e minacce di morte, appostamenti sotto casa e aggressioni fisiche; in un'occasione sarebbe stata colpita al volto con un bastone, con una lesione a un occhio. La Procura ha chiesto la convalida dell'arresto e la custodia cautelare in carcere.",
+    "fonti": [
+      {
+        "nome": "ANSA Liguria",
+        "url": "https://www.ansa.it/liguria/notizie/2026/12/21/stalking-e-minacce-allex-compagna-arrestato_9b2020ed-4344-4f4a-ad47-354dd3b6063c.html"
+      },
+      {
+        "nome": "La Voce di Genova",
+        "url": "https://www.lavocedigenova.it/2026/12/21/leggi-notizia/argomenti/cronaca-5/articolo/stalking-e-minacce-allex-compagna-arrestato-mentre-prende-a-calci-il-portone-di-casa.html"
+      },
+      {
+        "nome": "Liguria Notizie",
+        "url": "https://www.ligurianotizie.it/genova-minacce-e-aggressioni-allex-compagna-arrestato-un-40enne/2026/12/21/1291940/"
+      }
+    ],
+    "lat": 44.4073688,
+    "lon": 8.9339354,
+    "approssimato": true,
+    "precisione": "luogo dell'episodio non indicato (le fonti collocano nel levante cittadino solo la residenza dell'uomo): coordinate generiche sul centro di Genova, riusate dal dataset (piazza De Ferrari). Data: ANSA e La Voce di Genova indicano il 20 dicembre, Liguria Notizie il 21"
   }
 ];
