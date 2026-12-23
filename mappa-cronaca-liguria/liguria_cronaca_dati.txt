@@ -6158,5 +6158,109 @@ window.INCIDENTS_DATA = [
     "lon": 8.9339354,
     "approssimato": true,
     "precisione": "luogo dell'episodio non indicato (le fonti collocano nel levante cittadino solo la residenza dell'uomo): coordinate generiche sul centro di Genova, riusate dal dataset (piazza De Ferrari). Data: ANSA e La Voce di Genova indicano il 20 dicembre, Liguria Notizie il 21"
+  },
+  {
+    "id": "savona-piazza-del-popolo-calci-pugni-poliziotti-controllo-arrestati-29enne-38enne",
+    "comune": "Savona — piazza del Popolo (pensilina dell'autobus)",
+    "data": "20 dicembre 2026",
+    "dataISO": "2026-12-20",
+    "categoria": "violenze",
+    "titolo": "Savona, piazza del Popolo: rifiutano di farsi identificare e colpiscono i poliziotti con calci e pugni, arrestati un 29enne e un 38enne",
+    "descrizione": "La sera di domenica 20 dicembre una Volante, richiamata dalle urla di due uomini che discutevano vicino a una pensilina dell'autobus nei pressi di piazza del Popolo, è intervenuta per identificarli. I due, di 29 e 38 anni, si sono rifiutati di fornire documenti e generalità e hanno insultato, minacciato e colpito gli agenti con calci e pugni; uno ha tentato di allontanarsi salendo su un autobus in transito, ma è stato fermato con l'aiuto di un'altra pattuglia e dei Carabinieri. Un agente ha riportato lesioni con prognosi di sette giorni. I due sono stati arrestati per lesioni personali e resistenza a pubblico ufficiale; dopo il rito direttissimo il giudice ha disposto gli arresti domiciliari.",
+    "fonti": [
+      {
+        "nome": "Savonanews",
+        "url": "https://www.savonanews.it/2026/12/22/leggi-notizia/argomenti/cronaca-2/articolo/savona-si-rifiutano-di-fornire-le-proprie-generalita-e-aggrediscono-i-poliziotti-due-arresti.html"
+      },
+      {
+        "nome": "LiguriaOggi",
+        "url": "https://liguriaoggi.it/2026/12/22/savona-poliziotti-presi-a-calci-e-pugni-durante-un-controllo-due-arresti/"
+      },
+      {
+        "nome": "RedazioneNews",
+        "url": "https://www.redazionenews.it/cronaca-savonese/2026/12/22/savona-non-mostrano-i-documenti-e-aggredisco-gli-agenti-2-arresti/"
+      }
+    ],
+    "lat": 44.3082,
+    "lon": 8.4808,
+    "approssimato": true,
+    "precisione": "piazza indicata dalle fonti; geocoder non disponibile in questa sessione: coordinate riusate dal dataset sulla vicina via Paleocapa, da affinare"
+  },
+  {
+    "id": "sestri-levante-truffa-finto-carabiniere-86enne-figlia-fotografa-targa-arrestato-33enne",
+    "comune": "Sestri Levante (GE) — abitazione (via non indicata dalle fonti)",
+    "data": "21 dicembre 2026",
+    "dataISO": "2026-12-21",
+    "categoria": "altro",
+    "titolo": "Sestri Levante: finto carabiniere tenta di farsi consegnare i gioielli da un 86enne, la figlia fotografa auto e targa; arrestato un 33enne",
+    "descrizione": "Un uomo di 86 anni è stato convinto al telefono da un sedicente carabiniere a preparare i gioielli di casa per una verifica legata a una presunta rapina in gioielleria. Quando un 33enne si è presentato a ritirarli è arrivata la figlia dell'anziano, che gli ha chiesto il tesserino: l'uomo si è allontanato, ma la donna ha fotografato lui, l'auto e la targa e ha chiamato il 112. I Carabinieri hanno rintracciato la vettura e lo hanno fermato; a bordo c'era un sacchetto di monili d'oro, risultati sottratti poco prima con una truffa a una donna di 90 anni. È stato arrestato per truffa e tentata truffa aggravata.",
+    "fonti": [
+      {
+        "nome": "Genova24",
+        "url": "https://www.genova24.it/2026/12/truffa-sventata-da-figlia-che-fotografa-targa-auto-484613/"
+      },
+      {
+        "nome": "La Voce di Genova",
+        "url": "https://www.lavocedigenova.it/2026/12/22/leggi-notizia/argomenti/cronaca-5/articolo/sestri-levante-tenta-di-truffare-un-anziano-ma-la-figlia-lo-fotografa-e-lo-fa-arrestare.html"
+      },
+      {
+        "nome": "Primocanale",
+        "url": "https://www.primocanale.it/cronaca/75026-salva-padre-truffa-finto-carabinieri-fotografa-arresto.html"
+      }
+    ],
+    "lat": 44.2699,
+    "lon": 9.3957,
+    "approssimato": true,
+    "precisione": "via non indicata: punto sul centro di Sestri Levante riusato dal dataset (geocoder non disponibile in questa sessione). Data dedotta da 'ieri' nell'articolo di Genova24 del 22 dicembre; il luogo della truffa alla 90enne non è precisato"
+  },
+  {
+    "id": "ne-truffa-finto-carabiniere-92enne-gioielli-recuperati-arrestato-43enne",
+    "comune": "Ne (GE) — abitazione (via e frazione non indicate dalle fonti)",
+    "data": "21 dicembre 2026",
+    "dataISO": "2026-12-21",
+    "categoria": "altro",
+    "titolo": "Ne: finto carabiniere si fa consegnare i gioielli da una 92enne, fermato in auto con il bottino; arrestato un 43enne",
+    "descrizione": "Il 21 dicembre, dopo diverse segnalazioni di cittadini di Sestri Levante e Lavagna contattati da un sedicente carabiniere, i militari hanno individuato e seguito un'auto in leasing sospetta che si aggirava nel comune di Ne. Nel frattempo una donna di 92 anni ha chiamato per riferire di aver appena consegnato un sacchetto di gioielli a un uomo presentatosi come carabiniere, con il pretesto di confrontarli con della refurtiva. Il sacchetto è stato trovato nell'auto, guidata da un 43enne, e restituito alla donna. L'uomo è stato arrestato in serata dai Carabinieri della stazione di Lavagna, in attesa del rito direttissimo.",
+    "fonti": [
+      {
+        "nome": "La Voce di Genova",
+        "url": "https://www.lavocedigenova.it/2026/12/22/leggi-notizia/argomenti/cronaca-5/articolo/lavagna-truffa-del-finto-carabiniere-a-una-92enne-arrestato.html"
+      },
+      {
+        "nome": "Teleradiopace",
+        "url": "https://www.teleradiopace.tv/2026/12/22/truffa-del-finto-carabiniere-a-ne-arrestato-un-43enne/"
+      },
+      {
+        "nome": "GenovaQuotidiana",
+        "url": "https://genovaquotidiana.com/2026/12/22/arrestato-dai-cc-il-falso-carabiniere-che-ha-raggirato-una-92enne-truffatori-scatenati-pioggia-di-denunce-nel-genovesato/"
+      }
+    ],
+    "lat": 44.35,
+    "lon": 9.4,
+    "approssimato": true,
+    "precisione": "via e frazione non indicate: coordinate stimate manualmente sul territorio comunale di Ne (geocoder non disponibile in questa sessione), da affinare. Episodio distinto dalla truffa di Sestri Levante dello stesso giorno (arrestato e vittime diversi)"
+  },
+  {
+    "id": "genova-centro-storico-piazza-raibetta-ristorante-borsa-turista-complice-scambio-denunciato-32enne",
+    "comune": "Genova, centro storico — piazza Raibetta (ristorante)",
+    "data": "dicembre 2026 (notizia del 22 dicembre)",
+    "dataISO": "2026-12-22",
+    "categoria": "rapine",
+    "titolo": "Genova, piazza Raibetta: rubano la borsa a una turista al ristorante, il complice offre di restituirla in cambio del rilascio; denunciato un 32enne",
+    "descrizione": "Intorno a mezzogiorno due uomini sono entrati in un ristorante di piazza Raibetta e hanno afferrato la borsa di una turista che pranzava con amici. Uno è stato bloccato dai camerieri; l'altro, dopo essere fuggito, è tornato indietro, ha tolto i soldi dalla borsa e si è offerto di restituirla se avessero lasciato andare il complice. I due si sono poi liberati a spintoni e sono scappati. Il personale ha chiamato il 112 e i Falchi della Squadra Mobile hanno fermato pochi minuti dopo un 32enne, denunciato per rapina impropria.",
+    "fonti": [
+      {
+        "nome": "Genova24",
+        "url": "https://www.genova24.it/2026/12/ruba-borsa-ristorante-centro-storico-484611/"
+      },
+      {
+        "nome": "Liguria24",
+        "url": "https://www.liguria24.it/2026/12/22/ruba-una-borsa-al-ristorante-e-viene-bloccato-il-complice-la-restituisco-se-lo-lasciate-andare/887747"
+      }
+    ],
+    "lat": 44.4087984,
+    "lon": 8.9291847,
+    "approssimato": true,
+    "precisione": "giorno esatto non indicato dalle fonti: usata la data di pubblicazione (22/12/2026). Piazza indicata; geocoder non disponibile in questa sessione: coordinate riusate dal dataset sulla vicina via di Sottoripa. La fonte non chiarisce se la borsa sia stata restituita; Liguria24 riprende Genova24 (stessa redazione)"
   }
 ];
