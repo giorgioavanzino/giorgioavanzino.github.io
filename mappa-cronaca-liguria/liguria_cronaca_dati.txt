@@ -6262,5 +6262,143 @@ window.INCIDENTS_DATA = [
     "lon": 8.9291847,
     "approssimato": true,
     "precisione": "giorno esatto non indicato dalle fonti: usata la data di pubblicazione (22/12/2026). Piazza indicata; geocoder non disponibile in questa sessione: coordinate riusate dal dataset sulla vicina via di Sottoripa. La fonte non chiarisce se la borsa sia stata restituita; Liguria24 riprende Genova24 (stessa redazione)"
+  },
+  {
+    "id": "rocchetta-di-vara-torrente-gravegnola-donna-40enne-uccisa-coltellate-marito-49enne-fermato",
+    "comune": "Rocchetta di Vara (SP) — via Bertucci, presso il torrente Gravegnola (luogo del ritrovamento)",
+    "data": "probabilmente 21 dicembre 2026 (corpo ritrovato il 23 dicembre)",
+    "dataISO": "2026-12-21",
+    "categoria": "omicidi",
+    "titolo": "Rocchetta di Vara: donna di 40 anni uccisa a coltellate e gettata in un pozzo; fermato il marito 49enne, che ha ucciso anche la figlia in Abruzzo",
+    "descrizione": "Una donna di 40 anni è stata uccisa a coltellate e il corpo è stato trovato il 23 dicembre in un pozzo di prelievo idrico vicino al greto del torrente Gravegnola. A indicare il punto ai Carabinieri è stato il marito, 49 anni, residente a Borghetto di Vara, che secondo le ricostruzioni aveva trasportato il corpo in auto per alcuni chilometri. L'uomo aveva poi raggiunto Città Sant'Angelo (Pescara), dove la mattina del 23 dicembre ha ucciso in strada la figlia di 22 anni; si è quindi consegnato e ha ammesso i fatti. A suo carico era pendente un procedimento per maltrattamenti in famiglia, nato da una denuncia del febbraio 2026, con udienza preliminare fissata per il 26 gennaio 2027.",
+    "fonti": [
+      {
+        "nome": "Città della Spezia",
+        "url": "https://www.cittadellaspezia.com/2026/12/23/duplice-femminicidio-il-corpo-della-moglie-trovato-in-un-pozzo-vicino-al-torrente-a-febbraio-la-denuncia-per-maltrattamenti-687443/"
+      },
+      {
+        "nome": "ANSA Liguria",
+        "url": "https://www.ansa.it/liguria/notizie/2026/12/23/duplice-femminicidio-uccisa-a-coltellate-anche-la-moglie-delluomo_1474f3f8-4fa2-44fd-8fd7-cd7cfb757644.html"
+      },
+      {
+        "nome": "Quotidiano Nazionale",
+        "url": "https://www.quotidiano.net/cronaca/doppio-femminicidio-uccide-la-moglie-nello-spezzino-poi-ammazza-la-figlia-nel-pescarese-era-stato-denunciato-per-maltrattamenti-riqjbsih"
+      }
+    ],
+    "lat": 44.243,
+    "lon": 9.738,
+    "approssimato": true,
+    "precisione": "giorno del delitto non accertato: Quotidiano Nazionale indica 'probabilmente già lunedì' (21 dicembre), altre fonti parlano di 48 ore prima del secondo delitto. Il punto indica il luogo del ritrovamento, non quello dell'uccisione (forse l'abitazione di Borghetto di Vara, non confermato); geocoder non disponibile in questa sessione: coordinate stimate manualmente tra Brugnato e Rocchetta di Vara, da affinare. Il delitto in Abruzzo è citato solo come contesto"
+  },
+  {
+    "id": "savona-via-servettaz-supermercato-cesto-regalo-sospeso-croce-rossa-giocattoli-rubati",
+    "comune": "Savona — via Servettaz (davanti a un supermercato)",
+    "data": "22 dicembre 2026",
+    "dataISO": "2026-12-22",
+    "categoria": "altro",
+    "titolo": "Savona, via Servettaz: svuotato il cesto della Croce Rossa con i regali di Natale per i bambini in difficoltà",
+    "descrizione": "Ignoti hanno portato via i doni raccolti nel cesto della Croce Rossa davanti a un supermercato di via Servettaz, allestito per l'iniziativa 'Il regalo sospeso' a favore dei bambini di famiglie in difficoltà. Il giorno successivo la Croce Bianca di Savona ha donato nuovi giocattoli per compensare il furto. Le fonti non indicano persone identificate.",
+    "fonti": [
+      {
+        "nome": "Savonanews",
+        "url": "https://www.savonanews.it/2026/12/22/leggi-notizia/argomenti/cronaca-2/articolo/savona-rubati-i-regali-di-natale-destinati-ai-bambini-svuotato-il-cesto-della-croce-rossa.html"
+      },
+      {
+        "nome": "104 News",
+        "url": "https://www.104news.it/2026/12/22/savona-regalo-sospeso-rubati-i-giocattoli-raccolti-dalla-croce-rossa/"
+      }
+    ],
+    "lat": 44.3080251,
+    "lon": 8.4810315,
+    "approssimato": true,
+    "precisione": "via indicata dalle fonti, ma geocoder non disponibile in questa sessione: coordinate riusate dal centro di Savona, da affinare. Data indicata come 'ieri' da un articolo del 23 dicembre; orario e valore non indicati"
+  },
+  {
+    "id": "arcola-regali-natale-bambini-appesi-cancello-rubati-40-pacchetti",
+    "comune": "Arcola (SP) — cancello di un'abitazione nei pressi del municipio e della Biblioteca dei bambini",
+    "data": "dicembre 2026 (notizia del 23 dicembre)",
+    "dataISO": "2026-12-23",
+    "categoria": "altro",
+    "titolo": "Arcola: rubati circa 40 pacchetti di Natale preparati da una volontaria per i bambini del paese",
+    "descrizione": "Ignoti hanno rubato circa 40 dei 70 pacchetti regalo che una donna di 66 anni aveva preparato per i bambini del paese e lasciato all'esterno del cancello di casa, come fa ogni anno in risposta alle letterine. Alcuni incarti sono stati trovati poco lontano. Secondo Città della Spezia sono in corso accertamenti per risalire ai responsabili; nel punto non ci sono telecamere.",
+    "fonti": [
+      {
+        "nome": "Città della Spezia",
+        "url": "https://www.cittadellaspezia.com/2026/12/23/arcola-rubati-i-regali-di-natale-destinati-ai-bambini-spariti-decine-di-pacchetti-687401/"
+      },
+      {
+        "nome": "La Nazione",
+        "url": "https://lanazione.it/sarzana/cronaca/rubano-anche-i-regali-per-i-bambini-spariti-i-40-pacchetti-fatti-da-mirna-calpestati-bonta-e-sentimenti-dei-piu-piccoli-gsxs463g"
+      }
+    ],
+    "lat": 44.115,
+    "lon": 9.9056,
+    "approssimato": true,
+    "precisione": "giorno esatto del furto non indicato: usata la data di pubblicazione (23/12/2026). Via non indicata; geocoder non disponibile in questa sessione: coordinate stimate manualmente sul centro di Arcola. Le fonti descrivono in modo diverso il numero dei pacchetti (40 mancanti su 70 per La Nazione, 'decine' per Città della Spezia)"
+  },
+  {
+    "id": "genova-sestri-ponente-via-sestri-ovs-tentato-furto-250-euro-denunciata-donna",
+    "comune": "Genova, Sestri Ponente — via Sestri (negozio Ovs)",
+    "data": "dicembre 2026 (notizia del 23 dicembre)",
+    "dataISO": "2026-12-23",
+    "categoria": "altro",
+    "titolo": "Genova, Sestri Ponente: tenta di rubare merce per circa 250 euro da un negozio di via Sestri, denunciata una donna",
+    "descrizione": "Una donna è stata denunciata dalla Polizia dopo aver tentato di portare via merce per circa 250 euro dal negozio Ovs di via Sestri. L'episodio è uno dei furti e tentati furti in esercizi commerciali su cui sono intervenute le Volanti nelle ore precedenti la notizia.",
+    "fonti": [
+      {
+        "nome": "GenovaToday",
+        "url": "https://www.genovatoday.it/cronaca/genova-furti-negozi-denunce-ovs-ip-zara-minorenni.html"
+      }
+    ],
+    "lat": 44.4237,
+    "lon": 8.8525,
+    "approssimato": true,
+    "precisione": "fonte unica, non accessibile direttamente: dettagli verificati solo dall'estratto mostrato dal motore di ricerca. Giorno esatto ('nelle ultime ore') ed età della donna non disponibili: usata la data di pubblicazione. Via indicata; geocoder non disponibile in questa sessione: coordinate stimate manualmente su Sestri Ponente, da affinare"
+  },
+  {
+    "id": "genova-centro-via-xx-settembre-zara-furto-in-concorso-denunciati-due-minorenni-dicembre",
+    "comune": "Genova, centro — via XX Settembre (negozio Zara)",
+    "data": "dicembre 2026 (notizia del 23 dicembre)",
+    "dataISO": "2026-12-23",
+    "categoria": "altro",
+    "titolo": "Genova, via XX Settembre: sorpresi con merce rubata in un negozio di abbigliamento, denunciati due minorenni",
+    "descrizione": "Due minorenni sono stati denunciati per furto in concorso dopo essere stati sorpresi con merce rubata all'interno del negozio Zara di via XX Settembre. Sul posto sono intervenute le Volanti della Polizia.",
+    "fonti": [
+      {
+        "nome": "GenovaToday",
+        "url": "https://www.genovatoday.it/cronaca/genova-furti-negozi-denunce-ovs-ip-zara-minorenni.html"
+      }
+    ],
+    "lat": 44.4069962,
+    "lon": 8.935102,
+    "approssimato": true,
+    "precisione": "fonte unica, non accessibile direttamente: dettagli verificati solo dall'estratto mostrato dal motore di ricerca. Giorno esatto ('nelle ultime ore'), età precisa e valore della merce non disponibili: usata la data di pubblicazione. Via indicata, coordinate riusate da un fatto già geocodificato in via XX Settembre. Episodio distinto da quello di fine agosto 2026 nella stessa via"
+  },
+  {
+    "id": "carcare-centro-bar-violenta-lite-due-minorenni-daspo-urbano-agosto",
+    "comune": "Carcare (SV) — centro, nei pressi di un bar (nome e via non indicati dalle fonti)",
+    "data": "agosto 2026 (giorno non indicato; Daspo urbano reso noto il 23 dicembre 2026)",
+    "dataISO": "2026-08-15",
+    "categoria": "violenze",
+    "titolo": "Carcare: violenta lite tra due minorenni vicino a un bar del centro, per entrambi un anno di Daspo urbano",
+    "descrizione": "Ad agosto due minorenni, già noti alle forze dell'ordine, sono stati protagonisti di una violenta lite in centro, vicino a un bar e davanti a più persone. Sono intervenuti i Carabinieri della stazione di Carcare, che hanno segnalato l'episodio all'autorità giudiziaria. A dicembre il Questore di Savona ha emesso per entrambi un Daspo urbano: per un anno non potranno avvicinarsi al locale e alle zone circostanti.",
+    "fonti": [
+      {
+        "nome": "Savonanews",
+        "url": "https://www.savonanews.it/2026/12/23/leggi-notizia/argomenti/cronaca-2/articolo/carcare-daspo-urbano-per-due-giovanissimi-dopo-la-lite-violenta-nei-pressi-di-un-bar.html"
+      },
+      {
+        "nome": "Liguria24",
+        "url": "https://www.liguria24.it/2026/12/23/violenta-lite-in-un-bar-di-carcare-daspo-urbano-per-due-minorenni/887901"
+      },
+      {
+        "nome": "104 News",
+        "url": "https://www.104news.it/2026/12/23/carcare-lite-violenta-allesterno-di-un-bar-daspo-urbano-per-due-giovani"
+      }
+    ],
+    "lat": 44.3586,
+    "lon": 8.2906,
+    "approssimato": true,
+    "precisione": "le fonti indicano solo 'lo scorso agosto': il 15 agosto è una data convenzionale di metà mese, non il giorno reale. Locale e via non indicati; geocoder non disponibile in questa sessione: coordinate stimate manualmente sul centro di Carcare. Eventuali feriti non riportati dalle fonti"
   }
 ];
