@@ -6400,5 +6400,232 @@ window.INCIDENTS_DATA = [
     "lon": 8.2906,
     "approssimato": true,
     "precisione": "le fonti indicano solo 'lo scorso agosto': il 15 agosto è una data convenzionale di metà mese, non il giorno reale. Locale e via non indicati; geocoder non disponibile in questa sessione: coordinate stimate manualmente sul centro di Carcare. Eventuali feriti non riportati dalle fonti"
+  },
+  {
+    "id": "savona-via-maciocio-stazione-rapina-coppia-bottiglia-rotta-arrestato-25enne",
+    "comune": "Savona — via Maciocio (zona stazione ferroviaria)",
+    "data": "22 dicembre 2026 (sera)",
+    "dataISO": "2026-12-22",
+    "categoria": "rapine",
+    "titolo": "Savona, via Maciocio: minaccia una coppia con una bottiglia rotta e ruba la borsa alla donna, arrestato un 25enne",
+    "descrizione": "Un uomo ha avvicinato una coppia in via Maciocio, vicino alla stazione, ha spaccato una bottiglia di vetro e ha minacciato i due per farsi consegnare la borsa della donna. Quando il compagno ha cercato di impedirglielo, lo ha colpito con calci e pugni e si è allontanato. Le Volanti lo hanno rintracciato poco dopo in via Vittime di Brescia, dove si è opposto al controllo aggredendo gli agenti. Il 25enne è stato arrestato per rapina aggravata e portato nel carcere di Marassi; è stato anche denunciato per violenza, resistenza e oltraggio a pubblico ufficiale.",
+    "fonti": [
+      {
+        "nome": "Savonanews",
+        "url": "https://www.savonanews.it/2026/12/24/leggi-notizia/argomenti/cronaca-2/articolo/savona-li-minaccia-con-una-bottiglia-rotta-ruba-una-borsa-e-aggredisce-con-calci-e-pugni-arrestat.html"
+      },
+      {
+        "nome": "Primocanale",
+        "url": "https://www.primocanale.it/cronaca/75092-savona-rapina-coppia-stazione-arrestato-25enne.html"
+      },
+      {
+        "nome": "LiguriaDay",
+        "url": "https://liguriaday.it/2026/12/24/rapina-a-savona-vicino-alla-stazione-interviene-la-polizia-un-arresto/"
+      }
+    ],
+    "lat": 44.3069809,
+    "lon": 8.4710865,
+    "approssimato": true,
+    "precisione": "via indicata dalle fonti; geocoder non disponibile in questa sessione: coordinate riusate dalla vicina stazione ferroviaria. Eventuali lesioni della vittima e degli agenti non riportate"
+  },
+  {
+    "id": "genova-centro-storico-vico-croce-bianca-rapina-spray-peperoncino-spesa-fermato-26enne",
+    "comune": "Genova, centro storico — vico della Croce Bianca (Ghetto, Prè)",
+    "data": "23 dicembre 2026 (ore 20:30 circa)",
+    "dataISO": "2026-12-23",
+    "categoria": "rapine",
+    "titolo": "Genova, vico della Croce Bianca: rapinato con lo spray al peperoncino mentre rincasa con la spesa, fermato un 26enne",
+    "descrizione": "Un uomo che stava tornando a casa con la spesa è stato accerchiato da due persone, che gli hanno spruzzato spray al peperoncino e gli hanno portato via cellulare, portafoglio e sacchetti. È stato accompagnato in ospedale per irritazione agli occhi, in condizioni non gravi. Grazie alle telecamere di videosorveglianza la Polizia ha rintracciato poco dopo un 26enne, con gli stessi abiti ripresi nelle immagini e ancora in possesso dello spray: è stato fermato per rapina aggravata. Il complice è ricercato.",
+    "fonti": [
+      {
+        "nome": "Genova24",
+        "url": "https://www.genova24.it/2026/12/centro-storico-rapina-con-spray-peperoncino-un-fermo-484814/"
+      },
+      {
+        "nome": "GenovaQuotidiana",
+        "url": "https://genovaquotidiana.com/2026/12/24/torna-a-casa-con-la-spesa-e-viene-rapinato-con-lo-spray-al-peperoncino-fermato-un-26enne/"
+      }
+    ],
+    "lat": 44.4130493,
+    "lon": 8.9283182,
+    "approssimato": true,
+    "precisione": "data ricavata da 'ieri sera' nell'articolo del 24 dicembre. Le fonti divergono sull'età della vittima (38 o 40 anni) e sull'ospedale (San Martino o Galliera). Coordinate riusate da un fatto già geocodificato nello stesso vicolo"
+  },
+  {
+    "id": "genova-pra-piazzale-decotto-furto-auto-in-sosta-finestrini-infranti-arrestato-47enne",
+    "comune": "Genova, Prà — piazzale Bartolomeo Decotto (parcheggi vicino a un campo sportivo)",
+    "data": "23 dicembre 2026 (ore 23:10 circa)",
+    "dataISO": "2026-12-23",
+    "categoria": "altro",
+    "titolo": "Genova, piazzale Decotto: sorpreso dal proprietario a rovistare nell'auto con i finestrini infranti, arrestato un 47enne",
+    "descrizione": "Un automobilista ha sorpreso uno sconosciuto che rovistava nell'abitacolo della sua auto, parcheggiata vicino a un campo sportivo, e ha chiamato il 112. Le Volanti hanno bloccato l'uomo e accertato che i finestrini erano stati infranti. Il 47enne, già noto per precedenti, è stato arrestato per furto pluriaggravato.",
+    "fonti": [
+      {
+        "nome": "Genova24",
+        "url": "https://www.genova24.it/2026/12/furti-auto-parcheggiate-arresto-denunce-484813/"
+      },
+      {
+        "nome": "La Voce di Genova",
+        "url": "https://www.lavocedigenova.it/2026/12/24/leggi-notizia/argomenti/cronaca-5/articolo/furti-nelle-auto-in-sosta-notte-di-spaccate-a-genova-quattro-arresti-in-poche-ore.html"
+      },
+      {
+        "nome": "GenovaQuotidiana",
+        "url": "https://genovaquotidiana.com/2026/12/24/spaccano-i-vetri-delle-auto-quattro-arresti-della-polizia-di-stato-in-due-interventi-tre-giovani-sospettati-di-aver-rovistato-in-otto-vetture/"
+      }
+    ],
+    "lat": 44.4290595,
+    "lon": 8.7741918,
+    "approssimato": true,
+    "precisione": "data ricavata dal riferimento alla notte precedente negli articoli del 24 dicembre. Quartiere dedotto dal titolo di Genova24 ('tra Pra' e il Campasso'). geocoder non disponibile in questa sessione: coordinate riusate da un altro punto di Prà, non corrispondenti al piazzale"
+  },
+  {
+    "id": "genova-sampierdarena-via-del-campasso-furti-otto-auto-vetri-infranti-arrestati-tre-giovani",
+    "comune": "Genova, Sampierdarena — via del Campasso",
+    "data": "24 dicembre 2026 (ore 2 circa)",
+    "dataISO": "2026-12-24",
+    "categoria": "altro",
+    "titolo": "Genova, via del Campasso: vetri infranti e otto auto in sosta rovistate nella notte, arrestati tre giovani tra 19 e 21 anni",
+    "descrizione": "Un residente ha notato tre giovani aggirarsi tra le auto in sosta e ha sentito rumori di vetri infranti. Grazie alla sua descrizione e alle telecamere della zona la Polizia ha bloccato tre ragazzi di 19, 20 e 21 anni, che avrebbero rovistato in otto auto. Recuperati portafogli, un paio di occhiali, un orologio e altri effetti personali. I tre sono stati arrestati per furto aggravato; il 21enne è stato anche denunciato perché aveva con sé un martelletto frangivetro.",
+    "fonti": [
+      {
+        "nome": "GenovaQuotidiana",
+        "url": "https://genovaquotidiana.com/2026/12/24/spaccano-i-vetri-delle-auto-quattro-arresti-della-polizia-di-stato-in-due-interventi-tre-giovani-sospettati-di-aver-rovistato-in-otto-vetture/"
+      },
+      {
+        "nome": "Telenord",
+        "url": "https://telenord.it/genova-quattro-arresti-furti-nelle-auto-spaccio-cinque-113043"
+      },
+      {
+        "nome": "La Voce di Genova",
+        "url": "https://www.lavocedigenova.it/2026/12/24/leggi-notizia/argomenti/cronaca-5/articolo/furti-nelle-auto-in-sosta-notte-di-spaccate-a-genova-quattro-arresti-in-poche-ore.html"
+      }
+    ],
+    "lat": 44.421767,
+    "lon": 8.887702,
+    "approssimato": true,
+    "precisione": "data ricavata dal riferimento alla notte appena trascorsa negli articoli del 24 dicembre. Il titolo di Genova24 parla di denunce per i tre giovani, ma il testo e le altre fonti riportano l'arresto. geocoder non disponibile in questa sessione: coordinate riusate dalla vicina via Walter Fillak"
+  },
+  {
+    "id": "genova-corso-italia-rissa-discoteca-vigilia-natale-spray-peperoncino-due-giovani-ospedale",
+    "comune": "Genova, Medio Levante — Corso Italia (davanti a una discoteca, nome non indicato dalle fonti)",
+    "data": "24 dicembre 2026 (ore 4 circa)",
+    "dataISO": "2026-12-24",
+    "categoria": "violenze",
+    "titolo": "Genova, corso Italia: maxi rissa davanti a una discoteca con spray al peperoncino, due giovani in ospedale",
+    "descrizione": "Intorno alle 4 del mattino della vigilia di Natale diverse persone si sono affrontate a calci e pugni davanti a un locale notturno di corso Italia. Durante la rissa qualcuno ha usato spray al peperoncino: due giovani di circa 18 anni sono stati portati al San Martino per bruciore agli occhi e problemi respiratori. All'arrivo dei Carabinieri la maggior parte dei presenti si era allontanata; sono in corso indagini per identificare i partecipanti.",
+    "fonti": [
+      {
+        "nome": "Primocanale",
+        "url": "https://www.primocanale.it/cronaca/75089-genova-maxi-rissa-discoteca-corso-italia-vigilia-natale-spray-peperoncino.html"
+      },
+      {
+        "nome": "LiguriaOggi",
+        "url": "https://liguriaoggi.it/2026/12/24/genova-rissa-in-corso-italia-due-feriti-746341/"
+      },
+      {
+        "nome": "La Voce di Genova",
+        "url": "https://www.lavocedigenova.it/2026/12/24/leggi-notizia/argomenti/cronaca-5/articolo/corso-italia-maxi-rissa-fuori-dalla-discoteca-nella-notte-della-vigilia-due-ragazzi-in-ospedale.html"
+      }
+    ],
+    "lat": 44.391434,
+    "lon": 8.965829,
+    "approssimato": true,
+    "precisione": "via indicata ma non il locale né il civico: coordinate riusate da un fatto già geocodificato in corso Italia. Numero dei partecipanti non indicato; non è chiaro se i due feriti fossero coinvolti nella rissa o passanti"
+  },
+  {
+    "id": "imperia-via-parini-controllori-bus-minacciati-collo-di-bottiglia-fermato-giovane",
+    "comune": "Imperia — via Parini",
+    "data": "24 dicembre 2026 (mattina)",
+    "dataISO": "2026-12-24",
+    "categoria": "violenze",
+    "titolo": "Imperia, via Parini: due controllori degli autobus minacciati con un collo di bottiglia, i Carabinieri fermano un giovane",
+    "descrizione": "Due controllori di Riviera Trasporti in servizio in via Parini sarebbero stati minacciati da un giovane che impugnava un collo di bottiglia. Sono intervenuti i Carabinieri, che hanno fermato il giovane. L'azienda ha segnalato il ripetersi di episodi simili ai danni di autisti e controllori e ha annunciato più controlli e bodycam per i verificatori.",
+    "fonti": [
+      {
+        "nome": "Riviera24",
+        "url": "https://www.riviera24.it/2026/12/imperia-minacce-ai-controllori-di-riviera-trasporti-con-un-collo-di-bottiglia-intervengono-i-carabinieri-988389/"
+      },
+      {
+        "nome": "Sanremonews",
+        "url": "https://www.sanremonews.it/2026/12/24/leggi-notizia/argomenti/cronaca/articolo/nuova-aggressione-ai-dipendenti-di-riviera-trasporti-minacciati-due-controllori-con-un-collo-di-bot.html"
+      },
+      {
+        "nome": "Riviera Time",
+        "url": "https://www.rivieratime.news/imperia-controllori-rt-minacciati-con-un-collo-di-bottiglia-intervengono-i-carabinieri/"
+      }
+    ],
+    "lat": 43.8858,
+    "lon": 8.0297,
+    "approssimato": true,
+    "precisione": "età del giovane, linea ed eventuale arresto o denuncia non indicati dalle fonti; ricostruzione basata in larga parte sulla nota dell'azienda. geocoder non disponibile in questa sessione: coordinate generiche su Imperia, non corrispondenti a via Parini"
+  },
+  {
+    "id": "la-spezia-truffa-falso-carabiniere-coppia-anziani-300-grammi-oro-recuperati-parma",
+    "comune": "La Spezia — centro (via non indicata dalle fonti)",
+    "data": "dicembre 2026 (giorno non indicato; notizia del 24 dicembre)",
+    "dataISO": "2026-12-24",
+    "categoria": "altro",
+    "titolo": "La Spezia: falso carabiniere si fa consegnare 300 grammi d'oro da una coppia di anziani, rintracciato a Parma",
+    "descrizione": "Un uomo che si è finto carabiniere si è fatto consegnare circa 300 grammi di gioielli in oro da due coniugi anziani. Accortisi del raggiro, i due si sono rivolti alla Questura. La Squadra Mobile ha ricostruito gli spostamenti in centro e individuato l'auto usata per la fuga, bloccata a Parma con l'aiuto dei colleghi locali. L'uomo è stato riconosciuto dalle vittime e l'intera refurtiva è stata recuperata e restituita.",
+    "fonti": [
+      {
+        "nome": "Città della Spezia",
+        "url": "https://www.cittadellaspezia.com/2026/12/24/truffa-del-falso-carabiniere-a-due-anziani-caccia-allauto-fino-a-parma-recuperati-300-grammi-doro-687518/"
+      },
+      {
+        "nome": "LiguriaOggi",
+        "url": "https://liguriaoggi.it/2026/12/24/la-spezia-anziani-truffati-da-falso-carabiniere-lo-fanno-arrestare-746373/"
+      }
+    ],
+    "lat": 44.1043145,
+    "lon": 9.8213302,
+    "approssimato": true,
+    "precisione": "giorno del fatto non indicato: usata la data di pubblicazione. LiguriaOggi parla di arresto, Città della Spezia solo di presunto responsabile rintracciato. Età non indicate. Coordinate riusate da un punto del centro già geocodificato"
+  },
+  {
+    "id": "finale-ligure-borgio-verezzi-pietra-contro-ambulanza-in-servizio-vigilia",
+    "comune": "Finale Ligure (SV) — al confine con Borgio Verezzi (via non indicata dalle fonti)",
+    "data": "24 dicembre 2026 (tardo pomeriggio)",
+    "dataISO": "2026-12-24",
+    "categoria": "altro",
+    "titolo": "Finale Ligure: pietra lanciata contro un'ambulanza in servizio con un paziente a bordo, nessun ferito",
+    "descrizione": "Un'ambulanza della Croce Bianca di Finale Ligure, diretta all'ospedale Santa Corona con un paziente in codice giallo, è stata colpita da una pietra lanciata da una persona al confine tra Finale Ligure e Borgio Verezzi. Nessuna conseguenza per l'equipaggio e nessun danno al mezzo. Sono intervenute le forze dell'ordine, che secondo la Croce Bianca avrebbero già individuato il presunto responsabile.",
+    "fonti": [
+      {
+        "nome": "IVG.it",
+        "url": "https://www.ivg.it/2026/12/vigilia-di-natale-di-follia-tra-finale-e-borgio-pietra-lanciata-contro-una-ambulanza-della-croce-bianca-in-servizio/"
+      },
+      {
+        "nome": "Savonanews",
+        "url": "https://www.savonanews.it/2026/12/24/leggi-notizia/argomenti/cronaca-2/articolo/vigilia-di-natale-per-la-croce-bianca-di-finale-una-pietra-lanciata-contro-unambulanza-in-servizio.html"
+      }
+    ],
+    "lat": 44.1655,
+    "lon": 8.334,
+    "approssimato": true,
+    "precisione": "ricostruzione basata sul racconto della Croce Bianca; provvedimenti a carico del presunto responsabile non indicati. geocoder non disponibile in questa sessione: coordinate stimate manualmente nella zona di confine tra i due comuni"
+  },
+  {
+    "id": "savona-piazza-diaz-rissa-locale-centro-giovane-accoltellato-schiena-vigilia",
+    "comune": "Savona — centro, piazza Diaz (luogo del soccorso)",
+    "data": "24 dicembre 2026 (ore 23:30 circa)",
+    "dataISO": "2026-12-24",
+    "categoria": "violenze",
+    "titolo": "Savona: rissa in centro la sera della Vigilia, un giovane accoltellato alla schiena soccorso in piazza Diaz",
+    "descrizione": "Una rissa, che sarebbe nata in un locale del centro, è finita con un giovane colpito da un fendente alla schiena. Soccorso in piazza Diaz dall'automedica del 118 e dalla Croce Bianca, è stato portato in codice giallo all'ospedale San Paolo. Nello stesso ospedale è stato accompagnato un secondo ferito coinvolto nella rissa. Carabinieri e Polizia stanno ricostruendo l'accaduto; al momento non risultano arresti o denunce.",
+    "fonti": [
+      {
+        "nome": "Savonanews",
+        "url": "https://www.savonanews.it/2026/12/25/leggi-notizia/argomenti/cronaca-2/articolo/rissa-e-accoltellamento-in-pieno-centro-a-savona-un-ferito-da-un-fendente-alla-schiena-al-san-paolo.html"
+      },
+      {
+        "nome": "Il Nazionale",
+        "url": "https://www.ilnazionale.it/2026/12/25/leggi-notizia/argomenti/cronaca-6/articolo/rissa-e-accoltellamento-in-pieno-centro-a-savona-un-ferito-da-un-fendente-alla-schiena-al-san-paolo.html"
+      }
+    ],
+    "lat": 44.3082,
+    "lon": 8.4808,
+    "approssimato": true,
+    "precisione": "prime notizie, pubblicate poche ore dopo il fatto (le due testate riportano lo stesso testo): locale, età e dinamica non indicati. Piazza Diaz è il luogo del soccorso, non necessariamente della rissa. geocoder non disponibile in questa sessione: coordinate riusate dalla vicina via Paleocapa"
   }
 ];
