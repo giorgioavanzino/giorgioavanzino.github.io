@@ -6627,5 +6627,32 @@ window.INCIDENTS_DATA = [
     "lon": 8.4808,
     "approssimato": true,
     "precisione": "prime notizie, pubblicate poche ore dopo il fatto (le due testate riportano lo stesso testo): locale, età e dinamica non indicati. Piazza Diaz è il luogo del soccorso, non necessariamente della rissa. geocoder non disponibile in questa sessione: coordinate riusate dalla vicina via Paleocapa"
+  },
+  {
+    "id": "genova-sestri-ponente-via-ciro-menotti-rapina-catenina-oro-fine-luglio-arrestati-40enne-34enne",
+    "comune": "Genova, Sestri Ponente — via Ciro Menotti",
+    "data": "fine luglio 2026 (giorno non indicato; arresti resi noti il 25 dicembre 2026)",
+    "dataISO": "2026-07-31",
+    "categoria": "rapine",
+    "titolo": "Genova, Sestri Ponente: seguito mentre rincasa, bloccato contro un muro e rapinato della catenina d'oro; arrestati un 40enne e un 34enne",
+    "descrizione": "Un uomo che stava rientrando a casa è stato seguito da due persone, bloccato contro un muro e derubato della catenina d'oro strappata dal collo, riportando un trauma al polso. I due sono fuggiti su un'auto risultata rubata, poi ritrovata abbandonata in provincia di Pavia. La Squadra Mobile è risalita a due uomini di 40 e 34 anni tramite telecamere, riconoscimento fotografico e tabulati telefonici: l'ordinanza di custodia cautelare in carcere per rapina in concorso, emessa il 21 dicembre, è stata notificata nel carcere di Parma, dove erano già detenuti per altra causa.",
+    "fonti": [
+      {
+        "nome": "Primocanale",
+        "url": "https://www.primocanale.it/cronaca/75131-rapina-sestri-ponente-arrestati-due-uomini-polizia-catenina-oro.html"
+      },
+      {
+        "nome": "Liguria Notizie",
+        "url": "https://www.ligurianotizie.it/genova-rapina-sestri-ponente-arrestati-due-uomini/2026/12/25/1292261/"
+      },
+      {
+        "nome": "GenovaQuotidiana",
+        "url": "https://genovaquotidiana.com/2026/12/25/lo-seguono-fino-a-casa-e-gli-strappano-la-catenina-doro-cinque-mesi-dopo-scattano-gli-arresti-della-polizia-di-stato/"
+      }
+    ],
+    "lat": 44.425116,
+    "lon": 8.849372,
+    "approssimato": true,
+    "precisione": "le fonti indicano solo 'fine luglio': il 31 luglio è una data convenzionale, non il giorno reale. Via indicata da una sola fonte (Liguria Notizie). Età della vittima non riportata. geocoder non disponibile in questa sessione: coordinate riusate dalla zona di piazza Baracca, a Sestri Ponente, non dal punto esatto della via"
   }
 ];
