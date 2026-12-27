@@ -6654,5 +6654,24 @@ window.INCIDENTS_DATA = [
     "lon": 8.849372,
     "approssimato": true,
     "precisione": "le fonti indicano solo 'fine luglio': il 31 luglio è una data convenzionale, non il giorno reale. Via indicata da una sola fonte (Liguria Notizie). Età della vittima non riportata. geocoder non disponibile in questa sessione: coordinate riusate dalla zona di piazza Baracca, a Sestri Ponente, non dal punto esatto della via"
+  },
+  {
+    "id": "imperia-borgo-marina-via-scarincio-rapina-25enne-picchiato-denaro",
+    "comune": "Imperia, Porto Maurizio — via Scarincio (Borgo Marina)",
+    "data": "23 dicembre 2026 (pomeriggio)",
+    "dataISO": "2026-12-23",
+    "categoria": "rapine",
+    "titolo": "Imperia, Borgo Marina: 25enne picchiato e derubato del denaro in via Scarincio, aggressore in fuga",
+    "descrizione": "Un giovane di 25 anni sarebbe stato aggredito, picchiato e derubato del denaro da un uomo in via Scarincio, a Borgo Marina. L'aggressore si è poi dato alla fuga. Il ferito è stato soccorso dalla Croce Bianca e portato in codice verde all'ospedale di Imperia. Sono intervenuti i Carabinieri, che devono ricostruire l'accaduto e risalire al responsabile.",
+    "fonti": [
+      {
+        "nome": "ImperiaPost",
+        "url": "https://imperiapost.it/841209/imperia-scene-da-far-west-a-borgo-marina-25enne-aggredito-e-derubato-in-via-scarincio-intervengono-i-carabinieri"
+      }
+    ],
+    "lat": 43.8757,
+    "lon": 8.0205,
+    "approssimato": true,
+    "precisione": "prime notizie da una sola fonte, pubblicate poche ore dopo il fatto: ora esatta, cause e somma sottratta non indicate; nessun arresto o denuncia riportati. geocoder non disponibile in questa sessione: coordinate stimate manualmente nella zona di Borgo Marina, non sul punto esatto della via"
   }
 ];
