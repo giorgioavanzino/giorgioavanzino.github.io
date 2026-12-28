@@ -6673,5 +6673,89 @@ window.INCIDENTS_DATA = [
     "lon": 8.0205,
     "approssimato": true,
     "precisione": "prime notizie da una sola fonte, pubblicate poche ore dopo il fatto: ora esatta, cause e somma sottratta non indicate; nessun arresto o denuncia riportati. geocoder non disponibile in questa sessione: coordinate stimate manualmente nella zona di Borgo Marina, non sul punto esatto della via"
+  },
+  {
+    "id": "ventimiglia-eurodrink-26-dicembre-tentato-furto-alcolici-calcio-vetrata-dipendente-ferito-volto-arrestato",
+    "comune": "Ventimiglia (IM) — negozio Eurodrink, centro (nei pressi del mercato coperto)",
+    "data": "26 dicembre 2026 (intorno alle 17)",
+    "dataISO": "2026-12-26",
+    "categoria": "violenze",
+    "titolo": "Ventimiglia: tenta di rubare due bottiglie di alcolici, poi manda in frantumi la porta a vetri e ferisce un dipendente; arrestato",
+    "descrizione": "Un uomo ha tentato di portare via due bottiglie di alcolici da un negozio del centro, nascondendole nello zaino e nei pantaloni. Fermato da un dipendente, lo avrebbe spintonato e graffiato prima di allontanarsi. Tornato poco dopo sostenendo di aver perso un oggetto, ha sferrato un calcio alla porta a vetri, che è andata in frantumi: un frammento ha provocato al dipendente un taglio al volto. I Carabinieri lo hanno arrestato.",
+    "fonti": [
+      {
+        "nome": "Riviera24",
+        "url": "https://www.riviera24.it/2026/12/prova-a-rubare-alcol-in-un-negozio-ma-viene-beccato-e-da-in-escandescenza-arrestato-straniero-a-ventimiglia-988467/"
+      }
+    ],
+    "lat": 43.791779,
+    "lon": 7.607611,
+    "approssimato": true,
+    "precisione": "una sola fonte giornalistica; età dell'uomo e reati contestati non indicati, accertamenti in corso. Episodio distinto da quello del 1 ottobre 2026 nello stesso negozio. geocoder non disponibile in questa sessione: coordinate riusate da un punto del centro di Ventimiglia già presente nel dataset"
+  },
+  {
+    "id": "genova-foce-piazza-palermo-bus-linea-42-autista-amt-minacciata-di-morte-santo-stefano",
+    "comune": "Genova, Foce — autobus linea 42 Amt, piazza Palermo (fermata in cui è sceso l'aggressore)",
+    "data": "26 dicembre 2026 (intorno alle 18.15)",
+    "dataISO": "2026-12-26",
+    "categoria": "violenze",
+    "titolo": "Genova, bus della linea 42: autista Amt minacciata di morte da un giovane, finisce al pronto soccorso sotto shock",
+    "descrizione": "Un giovane salito sul bus dopo aver battuto colpi sulla parte posteriore del mezzo ha raggiunto la conducente e l'ha minacciata più volte di ucciderla alla fermata successiva. La lavoratrice ha avvisato il centro operativo, che ha attivato telecamere e audio di bordo. Accortosi di essere ripreso, il giovane è sceso in piazza Palermo, dopo aver filmato la donna e mimato il gesto di tagliarle la gola. La conducente è andata al pronto soccorso del Galliera in stato di shock. Le immagini sono state acquisite per identificare il responsabile.",
+    "fonti": [
+      {
+        "nome": "Primocanale",
+        "url": "https://www.primocanale.it/cronaca/75171-genova-minacce-di-morte-conducente-amt-linea-42-uiltrasporti.html"
+      },
+      {
+        "nome": "Genova24",
+        "url": "https://www.genova24.it/2026/12/autista-amt-minacciata-morte-484903/"
+      },
+      {
+        "nome": "ANSA Liguria",
+        "url": "https://www.ansa.it/liguria/notizie/2026/12/27/autista-amt-minacciata-di-morte-da-passeggero-a-genova_9902be76-5415-4ba6-a9c5-b2bd67832769.html"
+      }
+    ],
+    "lat": 44.3993,
+    "lon": 8.953,
+    "approssimato": true,
+    "precisione": "ricostruzione diffusa dal sindacato Uiltrasporti; la fermata di salita non è indicata, il punto si riferisce a piazza Palermo dove il giovane è sceso. Aggressore non identificato al momento delle fonti, età non riportata. Telenord scrive 'venerdì 26 dicembre', ma il 26 era sabato. geocoder non disponibile in questa sessione: coordinate stimate manualmente"
+  },
+  {
+    "id": "genova-san-fruttuoso-corso-gastaldi-forza-portiera-auto-notte-santo-stefano-arrestato-giovane",
+    "comune": "Genova, San Fruttuoso/San Martino — corso Gastaldi",
+    "data": "26 dicembre 2026 (ore 3.20)",
+    "dataISO": "2026-12-26",
+    "categoria": "altro",
+    "titolo": "Genova, corso Gastaldi: forza la portiera di un'auto in sosta mentre passa la Volante, arrestato un giovane",
+    "descrizione": "Un giovane è stato sorpreso nella notte dalla Polizia mentre apriva con un pezzo di ferro la portiera di un'auto parcheggiata in corso Gastaldi. Arrestato, è stato giudicato per direttissima: il giudice ha disposto il divieto di dimora nel comune e nella provincia di Genova.",
+    "fonti": [
+      {
+        "nome": "Primocanale",
+        "url": "https://www.primocanale.it/cronaca/75156-genova-furto-auto-corso-gastaldi-arresto-polizia.html"
+      }
+    ],
+    "lat": 44.405235,
+    "lon": 8.965378,
+    "approssimato": true,
+    "precisione": "una sola fonte; giorno non esplicitato, ricavato dall'articolo del 26 dicembre che colloca la direttissima 'questa mattina'. Età non indicata. geocoder non disponibile in questa sessione: coordinate riusate da via Barrili, all'incrocio con corso Gastaldi, civico non noto"
+  },
+  {
+    "id": "savona-auto-finestrino-infranto-rubata-cartella-scolastica-borsa-calcio-vigilia-natale",
+    "comune": "Savona — auto in sosta (via non indicata dalla fonte)",
+    "data": "notte tra il 23 e il 24 dicembre 2026",
+    "dataISO": "2026-12-24",
+    "categoria": "altro",
+    "titolo": "Savona: finestrino infranto nella notte, rubate da un'auto la cartella con i libri di scuola di una bambina e una borsa da calcio",
+    "descrizione": "Ignoti hanno rotto il finestrino laterale di un'auto in sosta e rovistato nell'abitacolo, portando via la cartella di una bambina con libri e quaderni delle elementari e la borsa da calcio del fratello. La madre ha lanciato un appello sui social per ritrovarle.",
+    "fonti": [
+      {
+        "nome": "Savonanews",
+        "url": "https://www.savonanews.it/2026/12/27/leggi-notizia/argomenti/cronaca-2/articolo/furto-in-auto-nella-notte-della-vigilia-di-natale-rubati-anche-i-libri-e-i-quaderni-di-una-bambina.html"
+      }
+    ],
+    "lat": 44.3080251,
+    "lon": 8.4810315,
+    "approssimato": true,
+    "precisione": "dettagli limitati: una sola fonte, basata sull'appello social della proprietaria; via non indicata, nessuna denuncia o intervento delle forze dell'ordine riportati. geocoder non disponibile in questa sessione: coordinate riusate da un punto generico del centro di Savona già presente nel dataset"
   }
 ];
