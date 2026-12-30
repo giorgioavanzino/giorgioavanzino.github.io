@@ -6757,5 +6757,186 @@ window.INCIDENTS_DATA = [
     "lon": 8.4810315,
     "approssimato": true,
     "precisione": "dettagli limitati: una sola fonte, basata sull'appello social della proprietaria; via non indicata, nessuna denuncia o intervento delle forze dell'ordine riportati. geocoder non disponibile in questa sessione: coordinate riusate da un punto generico del centro di Savona già presente nel dataset"
+  },
+  {
+    "id": "genova-cep-via-novella-spedizione-punitiva-pistola-clandestina-arrestato-24enne",
+    "comune": "Genova, Cep (Prà) — via Novella",
+    "data": "notte tra il 26 e il 27 dicembre 2026",
+    "dataISO": "2026-12-27",
+    "categoria": "violenze",
+    "titolo": "Genova, Cep: con la pistola in pugno sotto casa del rivale, la madre filma la scena e chiama il 112; arrestato un 24enne",
+    "descrizione": "Un 24enne si è presentato di notte in via Novella con altre due persone, a bordo di un'auto rubata, e con una pistola in mano ha minacciato di morte al citofono un rivale, che non era in casa. La madre di quest'ultimo ha ripreso la scena con il telefono e ha chiamato il 112. Le Volanti hanno rintracciato il 24enne a Bolzaneto: vicino alla sua abitazione, dietro alcuni cartoni, c'era una pistola calibro 38 con matricola abrasa e un proiettile inceppato in canna. È stato arrestato e portato in carcere a Marassi. Uno degli altri due era evaso dai domiciliari. Nessun ferito.",
+    "fonti": [
+      {
+        "nome": "Genova24",
+        "url": "https://www.genova24.it/2026/12/spedizione-punitiva-cep-via-novella-pistola-giro-del-vento-484970/"
+      },
+      {
+        "nome": "Primocanale",
+        "url": "https://www.primocanale.it/cronaca/75207-genova-cep-spedizione-punitiva-pistola-arresti-evasione-domiciliari.html"
+      },
+      {
+        "nome": "GenovaQuotidiana",
+        "url": "https://genovaquotidiana.com/2026/12/28/minacce-sotto-casa-con-una-pistola-ma-il-rivale-non-ce-la-madre-filma-tutto-dalla-finestra-e-lui-finisce-in-manette/"
+      }
+    ],
+    "lat": 44.4304504,
+    "lon": 8.7655354,
+    "approssimato": true,
+    "precisione": "fonti discordanti sul numero degli arresti: Primocanale ne indica due (il 24enne e l'uomo evaso dai domiciliari), Genova24 e GenovaQuotidiana solo quello del 24enne. Movente (una contesa sentimentale) ancora da chiarire. geocoder non disponibile in questa sessione: coordinate riusate da un punto del Cep già presente nel dataset, civico non noto"
+  },
+  {
+    "id": "genova-san-quirico-chiede-soldi-picchia-madre-figlia-17enne-coltello-sorella-arrestato-45enne",
+    "comune": "Genova, San Quirico (Valpolcevera) — abitazione privata (via non indicata dalle fonti)",
+    "data": "sera del 28 dicembre 2026",
+    "dataISO": "2026-12-28",
+    "categoria": "violenze",
+    "titolo": "Genova, San Quirico: chiede soldi alla madre e la picchia, colpita anche la figlia 17enne; arrestato un 45enne",
+    "descrizione": "Rientrato a casa ubriaco, un 45enne ha preteso denaro dalla madre e l'ha colpita con schiaffi, tirandole i capelli. La figlia 17enne dell'uomo, intervenuta in difesa della nonna, è stata a sua volta picchiata; la sorella, accorsa in aiuto, è stata minacciata con un coltello. Le Volanti lo hanno arrestato per maltrattamenti in famiglia e portato in carcere a Marassi. Era già stato ammonito dal questore per i comportamenti verso la madre.",
+    "fonti": [
+      {
+        "nome": "Primocanale",
+        "url": "https://www.primocanale.it/cronaca/75249-genova-val-polcevera-maltrattamenti-madre-figlia-arrestato.html"
+      },
+      {
+        "nome": "La Voce di Genova",
+        "url": "https://www.lavocedigenova.it/2026/12/29/leggi-notizia/argomenti/cronaca-5/articolo/san-quirico-torna-a-casa-ubriaco-e-aggredisce-la-madre-e-la-figlia-di-17-anni-arrestato.html"
+      },
+      {
+        "nome": "GenovaQuotidiana",
+        "url": "https://genovaquotidiana.com/2026/12/29/chiede-soldi-alla-madre-poi-la-aggredisce-interviene-la-figlia-17enne-e-viene-picchiata-anche-lei/"
+      }
+    ],
+    "lat": 44.478,
+    "lon": 8.902,
+    "approssimato": true,
+    "precisione": "via non indicata; età della madre discordante tra le fonti (66 o 59 anni), quindi omessa. geocoder non disponibile in questa sessione: coordinate stimate manualmente sul quartiere di San Quirico"
+  },
+  {
+    "id": "genova-pontedecimo-via-gallino-bus-linea-7-calcio-sportello-autista-lite-ritardo",
+    "comune": "Genova, Pontedecimo — via Gallino (autobus linea 7 Amt)",
+    "data": "28 dicembre 2026 (ore 19.20 circa)",
+    "dataISO": "2026-12-28",
+    "categoria": "altro",
+    "titolo": "Genova, Pontedecimo: lite sul bus della linea 7 per il ritardo, calcio allo sportello dell'autista; interviene la Polizia",
+    "descrizione": "Una discussione per il ritardo dell'autobus è degenerata in lite tra una passeggera di circa 40 anni e il conducente. Secondo l'autista, la donna lo avrebbe insultato e avrebbe sferrato un calcio allo sportello della postazione di guida; la passeggera sostiene invece di essere stata insultata per prima. Le Volanti hanno identificato entrambi e raccolto le testimonianze dei passeggeri. Nessuna denuncia al momento della notizia.",
+    "fonti": [
+      {
+        "nome": "La Voce di Genova",
+        "url": "https://www.lavocedigenova.it/2026/12/29/leggi-notizia/argomenti/cronaca-5/articolo/pontedecimo-ancora-liti-sui-bus-passeggera-prende-a-calci-lo-sportello-dellautista.html"
+      },
+      {
+        "nome": "LiguriaOggi",
+        "url": "https://liguriaoggi.it/2026/12/29/genova-a-pontedecimo-insulti-sullautobus-e-calci-alla-porta/"
+      },
+      {
+        "nome": "GenovaToday (letta solo in anteprima di ricerca)",
+        "url": "https://www.genovatoday.it/cronaca/genova-lite-bus-donna-danneggia-sportello-autista-ritardo-autobus.html"
+      }
+    ],
+    "lat": 44.49415,
+    "lon": 8.9015648,
+    "approssimato": true,
+    "precisione": "versioni contrapposte delle due persone coinvolte; l'assenza di denunce è riportata da GenovaToday, consultata solo indirettamente. geocoder non disponibile in questa sessione: coordinate riusate da via Isocorte, a Pontedecimo"
+  },
+  {
+    "id": "genova-estorsione-rapina-ex-cliente-preparatore-atletico-pestaggi-coltello-arrestato-39enne",
+    "comune": "Genova — luoghi delle aggressioni non indicati dalle fonti",
+    "data": "agosto 2026 (rapina; estorsioni da luglio 2025 a settembre 2026, arresto reso noto il 28 dicembre 2026)",
+    "dataISO": "2026-08-15",
+    "categoria": "rapine",
+    "titolo": "Genova: estorsioni per quasi 250mila euro, pestaggi e rapina del telefono a un ex cliente; arrestato un preparatore atletico di 39 anni",
+    "descrizione": "Un preparatore atletico di 39 anni è accusato di aver costretto con minacce e violenze un ex cliente di 35 anni a consegnargli quasi 250mila euro tra contanti e bonifici, fino a indurlo a vendere casa. Nell'agosto 2026 lo avrebbe aggredito, con lesioni guaribili in 15 giorni, sottraendogli con la forza lo smartphone; tra ottobre e dicembre sarebbero seguiti altri pestaggi, anche con un coltello, e il ricovero in ospedale che ha portato alla denuncia. I Carabinieri lo hanno arrestato su ordinanza del gip per estorsione e rapina.",
+    "fonti": [
+      {
+        "nome": "La Voce di Genova",
+        "url": "https://www.lavocedigenova.it/2026/12/28/leggi-notizia/argomenti/cronaca-5/articolo/perseguita-ed-estorce-quasi-250mila-euro-a-un-ex-cliente-arrestato-un-personal-trainer-di-39-anni.html"
+      },
+      {
+        "nome": "ANSA Liguria",
+        "url": "https://www.ansa.it/liguria/notizie/2026/12/28/picchia-ed-estorce-quasi-250.000-euro-a-preparatore-atletico-arrestato_a857f29d-644a-4ba7-b22b-b4aa3b39d5fb.html"
+      },
+      {
+        "nome": "Primocanale",
+        "url": "https://www.primocanale.it/cronaca/75206-sotto-casa-cep-pistola-minacce-arresto.html"
+      }
+    ],
+    "lat": 44.4073688,
+    "lon": 8.9339354,
+    "approssimato": true,
+    "precisione": "vicenda protratta nel tempo: la data è quella della rapina dello smartphone, di cui la fonte indica solo il mese (agosto 2026); il giorno 15 è convenzionale. Somma variabile tra le fonti (250-260mila euro). Luoghi delle aggressioni non indicati. geocoder non disponibile in questa sessione: coordinate riusate da un punto generico del centro di Genova"
+  },
+  {
+    "id": "savona-colpisce-compagna-litigio-documenti-senza-microchip-denunciato-49enne",
+    "comune": "Savona — abitazione (via non indicata dalle fonti)",
+    "data": "tra il 21 e il 27 dicembre 2026 (giorno non indicato)",
+    "dataISO": "2026-12-27",
+    "categoria": "violenze",
+    "titolo": "Savona: colpisce la compagna durante un litigio, denunciato un 49enne",
+    "descrizione": "Durante un litigio in casa un 49enne ha colpito la compagna, provocandole contusioni; la donna è stata soccorsa dal 118. I Carabinieri della Sezione radiomobile lo hanno denunciato per lesioni personali aggravate e possesso di documenti falsi: aveva due carte d'identità a suo nome prive di microchip, sequestrate.",
+    "fonti": [
+      {
+        "nome": "Savonanews",
+        "url": "https://www.savonanews.it/2026/12/28/leggi-notizia/argomenti/cronaca-2/articolo/savona-colpisce-la-compagna-durante-un-litigio-denunciato-un-49enne.html"
+      },
+      {
+        "nome": "LiguriaOggi",
+        "url": "https://liguriaoggi.it/2026/12/28/savona-aggredisce-la-compagna-dopo-una-lite-denunciato/"
+      }
+    ],
+    "lat": 44.3080251,
+    "lon": 8.4810315,
+    "approssimato": true,
+    "precisione": "giorno non indicato: il fatto rientra nel bilancio dei Carabinieri per la settimana 21-27 dicembre, di cui è usata convenzionalmente l'ultima data. LiguriaOggi non precisa il comune nel testo. geocoder non disponibile in questa sessione: coordinate riusate da un punto generico del centro di Savona"
+  },
+  {
+    "id": "savona-negozio-tentato-furto-alimentari-alcolici-150-euro-forbici-denunciato-36enne",
+    "comune": "Savona — negozio (nome e via non indicati dalle fonti)",
+    "data": "tra il 21 e il 27 dicembre 2026 (giorno non indicato)",
+    "dataISO": "2026-12-27",
+    "categoria": "altro",
+    "titolo": "Savona: tenta di rubare cibo e alcolici per 150 euro in un negozio, aveva con sé un paio di forbici; denunciato un 36enne",
+    "descrizione": "Un 36enne ha tentato di portare via da un negozio generi alimentari e alcolici per circa 150 euro. Controllato dai Carabinieri della Sezione radiomobile, aveva con sé un paio di forbici lunghe 15 centimetri e una pipetta con residui di crack. È stato denunciato per tentato furto e porto abusivo di oggetti atti a offendere e segnalato alla Prefettura.",
+    "fonti": [
+      {
+        "nome": "Savonanews",
+        "url": "https://www.savonanews.it/2026/12/28/leggi-notizia/argomenti/cronaca-2/articolo/savona-tenta-di-rubare-cibo-e-alcolici-in-un-negozio-denunciato-un-36enne.html"
+      },
+      {
+        "nome": "Albenga Corsara",
+        "url": "https://www.albengacorsara.it/2026/12/28/carabinieri-savonese-bilancio-21-27-dicembre-2026"
+      }
+    ],
+    "lat": 44.3080251,
+    "lon": 8.4810315,
+    "approssimato": true,
+    "precisione": "giorno non indicato: il fatto rientra nel bilancio dei Carabinieri per la settimana 21-27 dicembre, di cui è usata convenzionalmente l'ultima data. geocoder non disponibile in questa sessione: coordinate riusate da un punto generico del centro di Savona"
+  },
+  {
+    "id": "celle-ligure-stalking-ex-fidanzata-rifiuta-braccialetto-elettronico-carcere-47enne",
+    "comune": "Celle Ligure (SV) — via non indicata dalle fonti",
+    "data": "tra il 21 e il 27 dicembre 2026 (arresto; condotte contestate dall'estate 2026)",
+    "dataISO": "2026-12-27",
+    "categoria": "violenze",
+    "titolo": "Celle Ligure: indagato per stalking verso l'ex fidanzata rifiuta il braccialetto elettronico, in carcere un 47enne",
+    "descrizione": "Un 47enne indagato per atti persecutori nei confronti dell'ex fidanzata, iniziati secondo l'accusa la scorsa estate, ha rifiutato di indossare il braccialetto elettronico disposto insieme al divieto di avvicinamento. Il Tribunale di Savona ha sostituito la misura con la custodia cautelare in carcere, eseguita dai Carabinieri di Celle Ligure: l'uomo è stato portato a Marassi.",
+    "fonti": [
+      {
+        "nome": "Savonanews",
+        "url": "https://www.savonanews.it/2026/12/28/leggi-notizia/argomenti/cronaca-2/articolo/celle-rifiuta-il-braccialetto-elettronico-in-carcere-un-47enne-accusato-di-stalking-nei-confronti.html"
+      },
+      {
+        "nome": "LiguriaOggi",
+        "url": "https://liguriaoggi.it/2026/12/28/celle-ligure-perseguita-lex-fidanzata-e-rifiuta-il-braccialetto-elettronico-un-uomo-in-carcere/"
+      },
+      {
+        "nome": "Albenga Corsara",
+        "url": "https://www.albengacorsara.it/2026/12/28/carabinieri-savonese-bilancio-21-27-dicembre-2026"
+      }
+    ],
+    "lat": 44.342,
+    "lon": 8.546,
+    "approssimato": true,
+    "precisione": "le fonti non datano i singoli episodi di stalking: in loro assenza è usata l'ultima data della settimana 21-27 dicembre, a cui si riferisce il bilancio dei Carabinieri che include l'arresto. Dettagli limitati sulle condotte. geocoder non disponibile in questa sessione: coordinate stimate sul centro di Celle Ligure"
   }
 ];
