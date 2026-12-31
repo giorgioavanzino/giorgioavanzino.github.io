@@ -6938,5 +6938,151 @@ window.INCIDENTS_DATA = [
     "lon": 8.546,
     "approssimato": true,
     "precisione": "le fonti non datano i singoli episodi di stalking: in loro assenza è usata l'ultima data della settimana 21-27 dicembre, a cui si riferisce il bilancio dei Carabinieri che include l'arresto. Dettagli limitati sulle condotte. geocoder non disponibile in questa sessione: coordinate stimate sul centro di Celle Ligure"
+  },
+  {
+    "id": "genova-certosa-via-canepari-accoltellato-gamba-calci-pugni-agenti-arrestato-22enne",
+    "comune": "Genova, Certosa — via Canepari",
+    "data": "29 dicembre 2026, ore 23.30 circa",
+    "dataISO": "2026-12-29",
+    "categoria": "violenze",
+    "titolo": "Genova, via Canepari: accoltellato a una gamba in strada, soccorso in codice rosso; arrestato un 22enne",
+    "descrizione": "Poco prima delle 23.30 un giovane è stato ferito con una coltellata a una gamba in via Canepari e trasportato in codice rosso all'ospedale Villa Scassi. Le volanti hanno rintracciato poco dopo un 22enne che lanciava sassi da una ringhiera e che aveva con sé un coltello con presunte tracce di sangue. Durante il controllo avrebbe colpito gli agenti con calci e pugni. Secondo la Polizia l'aggressione sarebbe avvenuta senza un motivo apparente. È stato arrestato per lesioni aggravate, resistenza e lesioni a pubblico ufficiale e portato a Marassi in attesa della convalida.",
+    "fonti": [
+      {
+        "nome": "Telenord",
+        "url": "https://telenord.it/genova-accoltella-uomo-aggredisce-agenti-arrestato-22enne-113224"
+      },
+      {
+        "nome": "GenovaQuotidiana",
+        "url": "https://genovaquotidiana.com/2026/12/30/ferito-a-coltellate-in-via-canepari-la-polizia-di-stato-arresta-un-22enne-durante-il-controllo-ha-preso-a-calci-e-pugni-gli-agenti/"
+      },
+      {
+        "nome": "LiguriaOggi",
+        "url": "https://liguriaoggi.it/2026/12/30/genova-paura-a-certosa-giovane-accoltellato-per-strada-in-codice-rosso-allospedale/"
+      }
+    ],
+    "lat": 44.4304678,
+    "lon": 8.8932534,
+    "approssimato": false,
+    "precisione": "via indicata dalle fonti, geocodificata con OpenStreetMap Nominatim (numero civico non indicato). Età della vittima non indicata; referto medico non ancora disponibile alla pubblicazione degli articoli"
+  },
+  {
+    "id": "genova-certosa-via-mansueto-truffa-finto-carabiniere-cassetta-sicurezza-gioielli-40mila-euro",
+    "comune": "Genova, Certosa — via Mansueto (abitazione)",
+    "data": "29 dicembre 2026, mattina",
+    "dataISO": "2026-12-29",
+    "categoria": "altro",
+    "titolo": "Genova, Certosa: finti carabinieri convincono un'anziana a ritirare i gioielli dalla banca, bottino da circa 40mila euro",
+    "descrizione": "Una pensionata residente in via Mansueto è stata contattata al telefono da una sedicente marescialla dei carabinieri, che le ha parlato di una rapina commessa con l'auto del nipote e di verifiche sui gioielli di casa. Due uomini, anch'essi finti militari, si sono poi presentati da lei e l'hanno convinta a recarsi in banca per la sua cassetta di sicurezza. I preziosi sottratti valgono circa 40mila euro. La donna ha sporto denuncia: indaga la Squadra Mobile, che ha acquisito i filmati della banca e del palazzo.",
+    "fonti": [
+      {
+        "nome": "La Voce di Genova",
+        "url": "https://www.lavocedigenova.it/2026/12/30/leggi-notizia/argomenti/cronaca-5/articolo/rivarolo-ancora-una-truffa-del-finto-carabiniere-anziana-derubata-di-gioielli-per-40mila-euro.html"
+      },
+      {
+        "nome": "LiguriaOggi",
+        "url": "https://liguriaoggi.it/2026/12/30/genova-truffa-finto-carabiniere-certosa-indagini-in-corso-747305/"
+      },
+      {
+        "nome": "Liguria24",
+        "url": "https://www.liguria24.it/2026/12/30/maxi-truffa-a-certosa-anziana-consegna-i-gioielli-di-famiglia-a-un-finto-carabiniere/888681"
+      }
+    ],
+    "lat": 44.431074,
+    "lon": 8.8975168,
+    "approssimato": false,
+    "precisione": "via indicata da La Voce di Genova, geocodificata con OpenStreetMap Nominatim (numero civico non indicato). Fonti discordanti sull'età (79 anni per La Voce di Genova, 89 per Liguria24) e in parte sul pretesto: trattate come un unico episodio per coincidenza di quartiere, giorni e modalità, ma non è escluso che siano due casi distinti"
+  },
+  {
+    "id": "millesimo-truffa-finto-carabiniere-85enne-gioielli-recuperati-arrestato-25enne",
+    "comune": "Millesimo (SV) — abitazione (via non indicata dalle fonti)",
+    "data": "29 dicembre 2026",
+    "dataISO": "2026-12-29",
+    "categoria": "altro",
+    "titolo": "Millesimo: finto carabiniere si fa consegnare i gioielli da un 85enne, rintracciato poco dopo con il bottino; arrestato un 25enne",
+    "descrizione": "Un uomo di 85 anni è stato convinto al telefono da un sedicente carabiniere a consegnare i propri gioielli a un \"collega\", con il pretesto di cercarvi impronte legate a un'indagine sui furti in abitazione. Dopo la consegna si è insospettito e ha chiamato il 112, fornendo una descrizione. I Carabinieri di Millesimo e di Cairo Montenotte hanno rintracciato un 25enne con tutti i preziosi nello zaino, poi restituiti. L'arresto per truffa è stato convalidato e sono stati disposti i domiciliari nel comune di residenza.",
+    "fonti": [
+      {
+        "nome": "Savonanews",
+        "url": "https://www.savonanews.it/2026/12/30/leggi-notizia/argomenti/cronaca-2/articolo/finto-carabiniere-raggira-un-85enne-a-millesimo-arrestato-dopo-la-consegna-dei-gioielli.html"
+      },
+      {
+        "nome": "Albenga Corsara",
+        "url": "https://www.albengacorsara.it/2026/12/30/millesimo-arresto-truffa-finto-carabiniere-29-dicembre-2026"
+      },
+      {
+        "nome": "Telenord",
+        "url": "https://telenord.it/savona-falso-carabiniere-si-fa-consegnare-gioielli-anziano-113243"
+      }
+    ],
+    "lat": 44.3634774,
+    "lon": 8.2068991,
+    "approssimato": true,
+    "precisione": "via non indicata dalle fonti: punto convenzionale su piazza Italia, nel centro di Millesimo (OpenStreetMap Nominatim)"
+  },
+  {
+    "id": "genova-sampierdarena-largo-gozzano-furto-sede-associazione-hockey-festivita-natalizie",
+    "comune": "Genova, Sampierdarena — largo Pietro Gozzano (sede di un'associazione sportiva)",
+    "data": "festività natalizie, dicembre 2026 (giorno non indicato; notizia del 30 dicembre)",
+    "dataISO": "2026-12-30",
+    "categoria": "altro",
+    "titolo": "Genova, Sampierdarena: forzato l'ingresso e svaligiata la sede di un'associazione di hockey che offre sport gratuito ai ragazzi",
+    "descrizione": "Durante le festività natalizie ignoti hanno forzato l'ingresso della sede di un'associazione di hockey in largo Pietro Gozzano, portando via quanto trovato all'interno. L'associazione offre percorsi sportivi gratuiti ai ragazzi del quartiere e aveva inaugurato i locali a settembre. I responsabili hanno sporto denuncia; secondo l'associazione le forze dell'ordine stanno acquisendo le immagini della telecamera davanti all'ingresso.",
+    "fonti": [
+      {
+        "nome": "Primocanale",
+        "url": "https://www.primocanale.it/cronaca/75272-genova-sampierdarena-furto-sede-bad-lake-hockey.html"
+      }
+    ],
+    "lat": 44.4104643,
+    "lon": 8.8957537,
+    "approssimato": false,
+    "precisione": "giorno del furto non indicato: usata la data di pubblicazione. Fonte unica, che non specifica gli oggetti rubati né il valore. Largo geocodificato con OpenStreetMap Nominatim"
+  },
+  {
+    "id": "sanremo-ospedale-borea-pronto-soccorso-infermiera-pugno-volto-arrestato-21enne",
+    "comune": "Sanremo (IM) — ospedale Borea, Pronto Soccorso",
+    "data": "notte tra 29 e 30 dicembre 2026 (data dedotta)",
+    "dataISO": "2026-12-30",
+    "categoria": "violenze",
+    "titolo": "Sanremo: infermiera colpita con un pugno al volto mentre medica un paziente al Pronto Soccorso, arrestato un 21enne",
+    "descrizione": "Un 21enne in stato di ubriachezza, arrivato al Pronto Soccorso dell'ospedale Borea con una profonda ferita alla bocca, ha colpito al volto con un pugno l'infermiera che lo stava medicando, senza un motivo apparente. Il personale sanitario lo ha bloccato e ha chiamato i Carabinieri, che lo hanno arrestato in flagranza. La donna ha una prognosi iniziale di 15 giorni. Al giovane sono contestate violenza e lesioni a personale sanitario e resistenza a pubblico ufficiale; dopo la convalida gli è stato vietato di tornare in provincia di Imperia.",
+    "fonti": [
+      {
+        "nome": "Sanremonews",
+        "url": "https://www.sanremonews.it/2026/12/30/leggi-notizia/argomenti/cronaca/articolo/aspettare-sanremo-21enne-francese-aggredisce-uninfermiera-al-pronto-soccorso-del-borea.html"
+      },
+      {
+        "nome": "ArtesTV",
+        "url": "https://www.artestv.it/violenza-al-pronto-soccorso-di-sanremo-infermiera-colpita-con-un-pugno-al-volto-arrestato-un-21enne-francese/"
+      }
+    ],
+    "lat": 43.8233264,
+    "lon": 7.7795817,
+    "approssimato": false,
+    "precisione": "Pronto Soccorso geocodificato con OpenStreetMap Nominatim. Le fonti, del 30 dicembre, indicano solo 'nella notte': data dedotta; poiché l'arresto risulta già convalidato, il fatto potrebbe risalire alla notte precedente"
+  },
+  {
+    "id": "imperia-argine-sinistro-via-spontone-giovane-aggredito-rapinato-ricerche-in-corso",
+    "comune": "Imperia, Oneglia — Argine Sinistro, tra la stazione e via Spontone",
+    "data": "30 dicembre 2026, tarda mattinata",
+    "dataISO": "2026-12-30",
+    "categoria": "rapine",
+    "titolo": "Imperia, Argine Sinistro: giovane aggredito e rapinato in tarda mattinata, ricerche in corso",
+    "descrizione": "Un giovane sarebbe stato aggredito e rapinato nella tarda mattinata sull'Argine Sinistro, tra la stazione e via Spontone. Soccorso dai volontari della Croce Oro, è stato portato al pronto soccorso di Imperia per accertamenti. I Carabinieri hanno avviato le ricerche del presunto autore; l'episodio potrebbe essere stato ripreso dalle telecamere della zona.",
+    "fonti": [
+      {
+        "nome": "La Voce di Imperia",
+        "url": "https://www.lavocediimperia.it/2026/12/30/leggi-notizia/argomenti/cronaca-6/articolo/imperia-giovane-aggredito-e-rapinato-allargine-sinistro.html"
+      },
+      {
+        "nome": "ImperiaPost",
+        "url": "https://imperiapost.it/841619/imperia-tensione-sullargine-sinistro-giovane-aggredito-e-derubato-sul-posto-carabinieri-e-croce-oro"
+      }
+    ],
+    "lat": 43.8920256,
+    "lon": 8.0354196,
+    "approssimato": false,
+    "precisione": "tratto stradale indicato dalle fonti, geocodificato con OpenStreetMap Nominatim (punto esatto non precisato). Dettagli limitati: età, refurtiva e lesioni non indicate; le fonti parlano di episodio presunto, con accertamenti in corso"
   }
 ];
