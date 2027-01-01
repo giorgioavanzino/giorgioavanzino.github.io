@@ -337,7 +337,7 @@ addEventListener('contextmenu',e=>e.preventDefault());
 function mk(c,x,face,cpu){return{c,x,y:0,vx:0,vy:0,face,cpu,hp:c.hp,max:c.hp,meter:0,move:null,t:0,hit:false,stun:0,downT:0,block:false,crouch:false,pose:null,ai:{t:0,in:{},act:null},combo:0,flash:0}}
 function startMove(f,name){
  if(name==='wave'){
-  if(f.meter>=100&&!f.cpu&&f.c.spr===1){f.meter=0;f.ora=360;freeze=30;banner='MODALITÀ ORA!';bannerT=40;sfx('super');return}
+  if(f.meter>=100&&!f.cpu&&f.c.spr===1){f.meter=0;f.ora=360;f.cambio=64;freeze=64;banner='MODALITÀ ORA!';bannerT=90;sfx('super');return}
   if(f.meter>=100){f.meter=0;f.superNext=true;freeze=30;banner='SUPER '+f.c.sp.replace(/!$/,'').toUpperCase()+'!';bannerT=40;sfx('super');const p=!f.cpu&&PERSONALI[f.c.spr];if(p)banner=p.n}
   else if(shots.some(s=>s.o===f))return;
  }
@@ -429,7 +429,7 @@ function step(){
  if(bannerT>0)bannerT--;
  if(shake>0)shake--;
  if(state==='menu')return;
- if(freeze>0){freeze--;return}
+ if(freeze>0){freeze--;for(const f of fighters)if(f.cambio)f.cambio--;return}
  const [a,b]=fighters;
  if(state==='intro'){if(bannerT>100)return void bannerT;if(bannerT===45){banner='COMBATTI!';sfx('fight');say('Combatti!')}if(bannerT===0)state='fight';return}
  if(state==='fight'){
@@ -523,14 +523,18 @@ function spriteKey(f){
  if(f.vx)return tick%20<10?'walk':'idle2';
  return 'idle';
 }
+/* Giorgio in Modalità ORA!: senza giacca, maniche arrotolate (le pose che mancano restano quelle normali) */
+const SPRM={"idle": ["img/ora/idle.webp", 97], "idle2": ["img/ora/idle2.webp", 92], "walk": ["img/ora/walk.webp", 89], "block": ["img/ora/block.webp", 103], "crouch": ["img/ora/crouch.webp", 82], "jump": ["img/ora/jump.webp", 105], "jump2": ["img/ora/jump2.webp", 157], "fly": ["img/ora/fly.webp", 132], "jab": ["img/ora/jab.webp", 124], "jab1": ["img/ora/jab1.webp", 113], "cross": ["img/ora/cross.webp", 128], "cross1": ["img/ora/cross1.webp", 143], "up": ["img/ora/up.webp", 90], "up1": ["img/ora/up1.webp", 92], "up2": ["img/ora/up2.webp", 99], "midk": ["img/ora/midk.webp", 92], "high": ["img/ora/high.webp", 94], "high2": ["img/ora/high2.webp", 98], "low": ["img/ora/low.webp", 171], "low1": ["img/ora/low1.webp", 119], "low2": ["img/ora/low2.webp", 108], "hit": ["img/ora/hit.webp", 114], "hit2": ["img/ora/hit2.webp", 69], "fall": ["img/ora/fall.webp", 116], "knee": ["img/ora/knee.webp", 98]};for(const k in SPRM){const i=new Image();i.dataset.s=SPRM[k][0];SPRM[k][0]=i}
+/* Transizione: si toglie la giacca (8 fotogrammi) */
+const SPRT=[["img/giacca/0.webp", 97], ["img/giacca/1.webp", 92], ["img/giacca/2.webp", 101], ["img/giacca/3.webp", 120], ["img/giacca/4.webp", 112], ["img/giacca/5.webp", 204], ["img/giacca/6.webp", 66], ["img/giacca/7.webp", 100]];for(const v of SPRT){const i=new Image();i.dataset.s=v[0];v[0]=i}
 function drawSprite(f){
- const k=spriteKey(f),set=[SPR,SPR2,SPR3,SPR4,SPR5,SPR6,SPR7,SPR8,SPR9,SPR10,SPR11,SPR12,SPR13,SPR14,SPR15,SPR16][f.c.spr-1],[im0,ax,left]=set[k],im=f.face<0&&left?left:im0;
+ const k=spriteKey(f),set=[SPR,SPR2,SPR3,SPR4,SPR5,SPR6,SPR7,SPR8,SPR9,SPR10,SPR11,SPR12,SPR13,SPR14,SPR15,SPR16][f.c.spr-1],[im0,ax,left]=f.cambio?SPRT[Math.min(7,(64-f.cambio)>>3)]:f.ora&&f.c.spr===1&&SPRM[k]||set[k],im=f.face<0&&left?left:im0;
  g.fillStyle='#0006';g.beginPath();g.ellipse(f.x,GY+3,k==='ko'?52:30,6,0,0,7);g.fill();
  if(!im.complete||!im.width)return;
  const breathe=k==='idle'?1+Math.sin(tick/12)*.008:1;
- if(f.ora)auraOra(f);
- g.save();g.translate(f.x,GY+3-f.y);g.scale(f.face*(f.ora?1.1:1),breathe*(f.ora?1.1:1));
- if(f.ora){g.shadowColor='#ffd84d';g.shadowBlur=30}
+ if(f.ora&&!f.cambio)auraOra(f);
+ g.save();g.translate(f.x,GY+3-f.y);g.scale(f.face,breathe);
+ if(f.ora&&!f.cambio){g.shadowColor='#ffd84d';g.shadowBlur=30}
  if(f.flash>2)g.filter='brightness(2.2)';
  g.drawImage(im,-ax/3,-im.height/3,im.width/3,im.height/3);g.restore();
 }
@@ -1240,6 +1244,7 @@ function immaginiTappa(){
  const a=CHARS[chosen],b=CHARS[STAGES[done].c],l=[];
  for(const c of [a,b])for(const v of Object.values(SET()[c.spr-1]))l.push(v[0]);
  if(BG[b.n])l.push(BG[b.n]);
+ if(a.spr===1)l.push(...Object.values(SPRM).map(v=>v[0]),...SPRT.map(v=>v[0]));
  return l;
 }
 function carica(im){
