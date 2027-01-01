@@ -575,50 +575,50 @@ function campana(x,base,w,h,col){
  g.setLineDash([]);g.beginPath();g.moveTo(x-w/2-5,base);g.lineTo(x+w/2+5,base);g.stroke();
 }
 function datiShot(s){
- const y=GY-s.y,d=Math.sign(s.vx),sup=s.r>20,w=(sup?150:74)*(1+Math.sin(tick*.4)*.04),h=(sup?112:40)*(1+Math.sin(tick*.3)*.07),base=y+(sup?34:20);
- for(let i=1;i<=(sup?3:2);i++){g.globalAlpha=.3/i;campana(s.x-d*i*(sup?20:14),base,w,h,'#39d98a')}
- g.globalAlpha=1;campana(s.x,base,w,h,'#fff');
- for(let i=0;i<(sup?26:10);i++){
-  const u=Math.sin(i*12.9)*2.4,k=(i*.37+tick*.03)%1,px=s.x+u*w/6,py=base-Math.exp(-u*u/2)*h*k-3;
-  g.fillStyle=DATI[i%5];g.strokeStyle='#071426';g.lineWidth=1;g.beginPath();g.arc(px,py,sup?3:2.2,0,7);g.fill();g.stroke();
- }
- g.font='900 '+(sup?15:11)+'px monospace';g.textAlign='center';g.textBaseline='middle';g.lineWidth=2.5;g.strokeStyle='#071426';
- const t=sup?'\u03bc \u00b1 3\u03c3':'\u03bc';g.strokeText(t,s.x,base-h-10);g.fillStyle='#fff';g.fillText(t,s.x,base-h-10);
+ const d=Math.sign(s.vx),sup=s.r>20;s.t0=s.t0??tick;
+ const t=tick-s.t0,im=EFF.dati[t<4?0:t<8?1:(t>>2)%2?2:1],h=sup?132:60,w=h*im.width/im.height;
+ g.save();g.translate(s.x,GY+6);g.scale(d,1);g.drawImage(im,-w*.7,-h,w,h);g.restore();
+ /* la curva di Gauss sopra l'effetto */
+ const cx=s.x-d*w*.19,base=GY+2,top=h*.86,sig=w*.11;
+ g.save();g.lineCap='round';
+ const path=()=>{g.beginPath();for(let k=-32;k<=32;k++){const u=k/10;g[k>-32?'lineTo':'moveTo'](cx+u*sig,base-Math.exp(-u*u/2)*top)}};
+ for(const [lw,c] of [[5,'#071426'],[2.5,'#fff']]){path();g.strokeStyle=c;g.lineWidth=lw;g.stroke()}
+ g.setLineDash([3,4]);g.lineWidth=1.2;for(const u of [-1,0,1]){g.beginPath();g.moveTo(cx+u*sig,base);g.lineTo(cx+u*sig,base-Math.exp(-u*u/2)*top);g.stroke()}
+ g.setLineDash([]);g.font='900 '+(sup?16:11)+'px monospace';g.textAlign='center';g.textBaseline='middle';g.lineWidth=3;g.strokeStyle='#071426';g.fillStyle='#fff';
+ const txt=sup?'\u03bc \u00b1 3\u03c3':'\u03bc';g.strokeText(txt,cx,base-top-12);g.fillText(txt,cx,base-top-12);g.restore();
 }
 /* super di Lubiano: Spending Review, carica con la motosega */
 function motosega(s){
- const d=Math.sign(s.vx),jx=(Math.random()-.5)*3,jy=(Math.random()-.5)*3;
- g.save();g.translate(s.x-d*24+jx,GY-s.y+jy);g.scale(d*1.15,1.15);g.lineJoin='round';g.lineCap='round';
- const box=(x,y,w,h,r,c)=>{g.fillStyle=c;g.strokeStyle='#14101f';g.lineWidth=2;g.beginPath();g.roundRect(x,y,w,h,r);g.fill();g.stroke()};
- box(2,-9,72,18,9,'#cfd6de');
- g.fillStyle='#fff';g.strokeStyle='#14101f';g.lineWidth=1.2;for(let i=0;i<9;i++){const x=6+(i*8+tick*4)%66;for(const v of [-1,1]){g.beginPath();g.moveTo(x,v*9);g.lineTo(x+4,v*17);g.lineTo(x+7,v*9);g.closePath();g.fill();g.stroke()}}
- g.strokeStyle='#14101f';g.lineWidth=5;g.beginPath();g.moveTo(-24,-12);g.quadraticCurveTo(-8,-34,6,-12);g.stroke();
- box(-34,-13,42,28,6,'#ffd23f');box(-46,-6,14,18,4,'#2b2f36');
- g.fillStyle='#d61f26';g.fillRect(-26,-3,24,7);
- g.restore();
- g.strokeStyle='#ffd23f';g.lineWidth=2;for(let i=0;i<7;i++){const a=tick*1.7+i*2.3,x=s.x+d*(44+(i*7+tick*5)%22),y=GY-s.y+Math.sin(a)*18;g.beginPath();g.moveTo(x,y);g.lineTo(x+d*7,y+Math.sin(a)*6);g.stroke()}
- g.fillStyle='#fff9';for(let i=0;i<4;i++){const t=(tick/20+i/4)%1;g.beginPath();g.arc(s.x-d*(70+t*30),GY-s.y-8-t*26,3+t*6,0,7);g.globalAlpha=1-t;g.fill()}g.globalAlpha=1;
+ const d=Math.sign(s.vx),im=EFF.sega[(tick>>2)%4],w=168,h=w*im.height/im.width;
+ g.save();g.translate(s.x+(Math.random()-.5)*3,GY-s.y+(Math.random()-.5)*3);g.scale(d,1);g.rotate(.14);
+ g.drawImage(im,-w*.6,-h*.55,w,h);g.restore();
 }
 /* super di Carravieri: Rigenerazione Urbana, palazzi nuovi che spuntano in fila */
 function palazziShot(s){
- const d=Math.sign(s.vx),C=['#e8a13d','#c9553f','#f1cf63','#e58f86','#d97b34'];
- s.t0=s.t0??tick;const passo=30,fatti=Math.abs(s.x-s.x0)/passo;
- g.save();g.beginPath();g.rect(-20,-60,W+40,GY+64);g.clip();
- for(let i=Math.max(0,Math.floor(fatti)-4);i<=Math.floor(fatti)+1;i++){
-  const x=s.x0+d*i*passo,age=fatti-i,up=age<0?Math.max(0,1+age):age>2.6?Math.max(0,1-(age-2.6)/1.6):1;
-  const h=(62+(i*37%46))*Math.min(1,up*1.15),w=28,top=GY+3-h,k=((i%5)+5)%5;
-  if(h<3)continue;
-  g.fillStyle=C[k];g.strokeStyle='#2a1a14';g.lineWidth=1.8;g.fillRect(x-w/2,top,w,h);g.strokeRect(x-w/2,top,w,h);
-  g.fillStyle='#8f3b2a';g.beginPath();g.moveTo(x-w/2-3,top);g.lineTo(x,top-11);g.lineTo(x+w/2+3,top);g.closePath();g.fill();g.stroke();
-  for(let y=top+7;y<GY-12;y+=17)for(const o of [-8,3]){g.fillStyle='#2f6b46';g.fillRect(x+o-2,y,9,10);g.fillStyle='#fff3b0';g.fillRect(x+o,y+1,5,8)}
-  if(age<.8){g.fillStyle='#d9c7a8cc';for(let j=0;j<5;j++){g.beginPath();g.arc(x-18+j*9,GY-1-Math.abs(Math.sin(tick*.4+j))*8,5+j%2*3,0,7);g.fill()}}
+ const d=Math.sign(s.vx);
+ const passo=50,fatti=Math.abs(s.x-s.x0)/passo;
+ g.save();g.beginPath();g.rect(-40,-60,W+80,GY+72);g.clip();
+ for(let i=Math.max(0,Math.floor(fatti)-3);i<=Math.floor(fatti);i++){
+  const age=fatti-i,up=age<.9?.35+age*.72:age>2?Math.max(0,1-(age-2)/1.2):1;
+  const im=EFF.casa[i%3],h=im.height*.47,w=im.width*.47;
+  if(up>0)g.drawImage(im,s.x0+d*i*passo-w/2,GY+12-h*up,w,h);
  }
  g.restore();
 }
+/* super di Ferro: Onda di Cambiamento, una mareggiata che travolge il nemico */
+function ondaShot(s){
+ const d=Math.sign(s.vx);s.t0=s.t0??tick;
+ const t=tick-s.t0,i=s.cd>100?3:t<5?0:t<10?1:(t>>2)%2?2:1,im=EFF.onda[i];
+ const h=128,w=h*im.width/im.height;
+ g.save();g.globalAlpha=Math.max(0,Math.min(1,(W+40-(d>0?s.x:W-s.x))/90));
+ g.translate(s.x,GY+6);g.scale(d,1);g.drawImage(im,-w*.74,-h,w,h);g.restore();
+}
+/* effetti disegnati con Google Flow */
+const EFF=Object.fromEntries(Object.entries({"onda": ["img/fx/0.webp", "img/fx/1.webp", "img/fx/2.webp", "img/fx/3.webp"], "dati": ["img/fx/4.webp", "img/fx/5.webp", "img/fx/6.webp", "img/fx/7.webp"], "sega": ["img/fx/8.webp", "img/fx/9.webp", "img/fx/10.webp", "img/fx/11.webp"], "casa": ["img/fx/12.webp", "img/fx/13.webp", "img/fx/14.webp"]}).map(([k,v])=>[k,v.map(u=>{const i=new Image();i.src=u;return i})]));
 const PERSONALI={15:{n:'RIGENERAZIONE URBANA!',draw:palazziShot,y:50,r:32,v:5.5,hits:1,dmg:34,su:9,stamp:'RIQUALIFICATO!',col:'#f1cf63'},
  16:{n:'SPENDING REVIEW!',draw:motosega,y:58,r:28,v:4.2,segue:80,stamp:'TAGLIATO!',col:'#ffd23f'},
  13:{n:'RAFFICA DI DATI!',draw:datiShot,y:66,r:26,v:7,stamp:'p < 0,05',col:'#5ff2e0'},
- 14:{n:'GIOVANI IN FUGA!',draw:trolleyShot,y:48,r:30,v:6.5,stamp:'VALIGIE!',col:'#ffd21f'}};
+ 14:{n:'ONDA DI CAMBIAMENTO!',draw:ondaShot,y:44,r:36,v:6,hits:1,dmg:34,su:10,stamp:'SI CAMBIA!',col:'#56ccf2'}};
 function mioHit(s){
  const m=s.mio;
  for(let i=0;i<14;i++)parts.push({x:s.x,y:GY-s.y,vx:(Math.random()-.5)*6,vy:(Math.random()-.65)*5,l:24,blob:2+Math.random()*3,col:i%3?m.col:'#fff'});
