@@ -43,6 +43,8 @@ canvas{display:block}
 #scheda em{font-style:normal;font-size:12px;opacity:.75;text-transform:uppercase}
 #scheda h2{font-size:22px;font-style:italic;font-weight:900;color:#ffd23f;line-height:1.1}
 #scheda span{font-size:13px;font-weight:700}
+#scheda .hd h2.tema{font-size:30px;margin:1px 0 3px}
+#scheda .hd span.fase{font-size:15px;font-weight:800}
 #scheda .big{font-size:17px;line-height:1.35}
 #scheda ul,#scheda ol{padding-left:20px;font-size:15px;line-height:1.45}
 #scheda ol{font-size:12px}
@@ -58,6 +60,7 @@ canvas{display:block}
 #scheda .lig{font-size:13px;line-height:1.35;background:#2a2140;border-left:3px solid #ffd23f;padding:4px 8px;border-radius:4px;text-align:left}
 @media (max-height:360px){#scheda .lig{font-size:11.5px}#scheda .big{font-size:13px;margin-top:0;margin-bottom:0}}
 #scheda div.lig{width:100%;max-width:560px;margin:0 auto;box-sizing:border-box}
+@media (max-height:360px){#scheda .hd h2.tema{font-size:24px;margin:0}#scheda .hd span.fase{font-size:13px}}
 @media (max-height:360px){#scheda .hd img{width:46px;height:46px}#scheda .hd h2{font-size:19px;margin:0}#scheda div.lig{font-size:11px}#scheda .src{font-size:10.5px;margin:0}#scheda .moves{margin:0}}
 /* notiziario a scorrimento, tra la leva e i tasti */
 #tg{position:absolute;left:162px;right:184px;bottom:4px;height:24px;display:flex;align-items:stretch;background:#0c0818e6;border:1px solid #ffd23f;border-radius:5px;overflow:hidden;z-index:3;visibility:hidden;pointer-events:none}
@@ -1188,7 +1191,7 @@ const closeCard=()=>{$('scheda').style.display='none'};
 const face=k=>`<img alt="" src="${HEADS[CHARS[STAGES[k].c].head].src}">`;
 function cardProblem(){
  const k=done,S=STAGES[k];
- showCard(`<div class="hd">${face(k)}<div><em>${num(k)} · ${S.t}</em><h2>${CHARS[S.c].n}</h2></div></div><p class="big">${S.p}</p><div class="lig"><b>In Liguria</b>${LIGURIA[k].map((d,n)=>`<div>${n+1}. ${d[1]} · ${[].concat(d[2]).map(k=>link(k)).join(', ')}</div>`).join('')}</div>${fonti(S)}`,
+ showCard(`<div class="hd">${face(k)}<div><em>${num(k)} · contro ${who(k)}</em><h2 class="tema">${S.t}</h2><span class="fase">Il problema${CHARS[S.c].n===S.t?'':': '+CHARS[S.c].n}</span></div></div><p class="big">${S.p}</p><div class="lig"><b>In Liguria</b>${LIGURIA[k].map((d,n)=>`<div>${n+1}. ${d[1]} · ${[].concat(d[2]).map(k=>link(k)).join(', ')}</div>`).join('')}</div>${fonti(S)}`,
   [['COMBATTI!',()=>{closeCard();startStage()}],['Menu',()=>showMenu(),1]]);
 }
 const GIOCO=location.origin+location.pathname;
@@ -1201,7 +1204,7 @@ async function condividi(msg){
 }
 function cardProposal(){
  const k=done-1,S=STAGES[k],last=done>=STAGES.length;
- showCard(`<div class="hd">${face(k)}<div><em>${who(k)} è ${who(k)==='La Scornucopia'?'sconfitta':'sconfitto'}</em><h2>La proposta di ORA!</h2><span>${S.t}</span></div></div><ul>${S.o.map(x=>`<li>${x}</li>`).join('')}</ul>${fonti(S)}<p class="src" id="shmsg"></p>`,
+ showCard(`<div class="hd">${face(k)}<div><em>${num(k)} · ${who(k)} ${who(k)==='La Scornucopia'?'sconfitta':'sconfitto'}</em><h2 class="tema">${S.t}</h2><span class="fase">La proposta di ORA!</span></div></div><ul>${S.o.map(x=>`<li>${x}</li>`).join('')}</ul>${fonti(S)}<p class="src" id="shmsg"></p>`,
   [[last?'IL RIEPILOGO':'PROSSIMA TAPPA',last?cardFinal:cardProblem],['CONDIVIDI',()=>condividi(`Ho sconfitto il problema "${S.t}" in Rimetti in moto la Liguria 🥊\nLa proposta di ORA!: ${S.o[0]}\nProva tu: ${GIOCO}`),1],['Menu',()=>showMenu(),1]]);
 }
 function cardLost(){
