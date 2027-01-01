@@ -70,6 +70,7 @@ canvas{display:block}
 #top{bottom:31px;gap:5px}
 #top button{font-size:11px;padding:2px 8px;border-radius:6px}
 #app.portrait #tg{left:8px;right:8px}
+@media (hover:none){#app.portrait #tg{height:30px}#app.portrait #tg span{font-size:14px}}
 #scheda .logo.ang{position:absolute;right:10px;top:10px;width:52px;height:52px;border-radius:10px}
 @media (max-height:360px){#scheda .logo.ang{width:40px;height:40px}}
 @media (max-width:520px){#scheda .logo.ang{width:40px;height:40px}}
@@ -1301,6 +1302,9 @@ function resize(){
  const app=$('app'),portrait=innerHeight>innerWidth;app.classList.toggle('portrait',portrait);
  const w=$('stage').clientWidth,h=$('stage').clientHeight,s=Math.min(w/W,h/H);
  cv.style.width=W*s+'px';cv.style.height=H*s+'px';
+ // in verticale sul telefono la striscia sta subito sotto il gioco
+ const giu=portrait&&!matchMedia('(hover:hover) and (pointer:fine)').matches,tg=$('tg');
+ tg.style.top=giu?cv.offsetTop+H*s+6+'px':'';tg.style.bottom=giu?'auto':'';
 }
 addEventListener('resize',resize);
 function boot(d){if(d){chosen=CHARS[d.chosen]?d.chosen:chosen;level=d.level??level}buildMenu();resize();
