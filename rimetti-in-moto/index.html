@@ -337,8 +337,8 @@ addEventListener('contextmenu',e=>e.preventDefault());
 function mk(c,x,face,cpu){return{c,x,y:0,vx:0,vy:0,face,cpu,hp:c.hp,max:c.hp,meter:0,move:null,t:0,hit:false,stun:0,downT:0,block:false,crouch:false,pose:null,ai:{t:0,in:{},act:null},combo:0,flash:0}}
 function startMove(f,name){
  if(name==='wave'){
-  if(f.meter>=100&&!f.cpu&&f.c.spr===1){f.meter=0;f.ora=360;f.cambio=64;freeze=64;banner='MODALITÀ ORA!';bannerT=90;sfx('super');return}
-  if(f.meter>=100){f.meter=0;f.superNext=true;freeze=30;banner='SUPER '+f.c.sp.replace(/!$/,'').toUpperCase()+'!';bannerT=40;sfx('super');const p=!f.cpu&&PERSONALI[f.c.spr];if(p)banner=p.n}
+  if(f.meter>=100&&!f.cpu&&f.c.spr===1){f.meter=0;f.ora=360;f.cambio=64;freeze=64;f.vx=0;f.flash=0;f.block=false;f.crouch=false;shots=shots.filter(s=>s.o===f);banner='ORA! SI FA SUL SERIO!';bannerT=90;sfx('super');return}
+  if(f.meter>=100){f.meter=0;f.superNext=true;freeze=Math.max(freeze,30);banner='SUPER '+f.c.sp.replace(/!$/,'').toUpperCase()+'!';bannerT=40;sfx('super');const p=!f.cpu&&PERSONALI[f.c.spr];if(p)banner=p.n}
   else if(shots.some(s=>s.o===f))return;
  }
  f.move=name;f.t=0;f.hit=false;
@@ -381,7 +381,7 @@ function cpuInput(f,o){
  return[a.in,btn];
 }
 function damage(v,att,m,dmg,x,y){
- if(v.downT>0||v.hp<=0)return false;
+ if(v.cambio||v.downT>0||v.hp<=0)return false;
  const blocked=v.block&&v.y===0&&!(m.h==='low'&&!v.crouch)&&!(m.h==='over'&&v.crouch);
  const d=dmg*(att.ora?1.5:1)*att.c.pow*(blocked?(m.proj?.18:.08):1)*(att.cpu?[.65,.85,1][level]:1);
  v.hp=Math.max(0,v.hp-d);
@@ -429,7 +429,8 @@ function step(){
  if(bannerT>0)bannerT--;
  if(shake>0)shake--;
  if(state==='menu')return;
- if(freeze>0){freeze--;for(const f of fighters)if(f.cambio)f.cambio--;return}
+ for(const f of fighters)if(f.cambio)f.cambio--;
+ if(freeze>0){freeze--;return}
  const [a,b]=fighters;
  if(state==='intro'){if(bannerT>100)return void bannerT;if(bannerT===45){banner='COMBATTI!';sfx('fight');say('Combatti!')}if(bannerT===0)state='fight';return}
  if(state==='fight'){
@@ -523,7 +524,7 @@ function spriteKey(f){
  if(f.vx)return tick%20<10?'walk':'idle2';
  return 'idle';
 }
-/* Giorgio in Modalità ORA!: senza giacca, maniche arrotolate (le pose che mancano restano quelle normali) */
+/* Giorgio in modalità "ORA! SI FA SUL SERIO!": senza giacca, maniche arrotolate (le pose che mancano restano quelle normali) */
 const SPRM={"idle": ["img/ora/idle.webp", 97], "idle2": ["img/ora/idle2.webp", 92], "walk": ["img/ora/walk.webp", 89], "block": ["img/ora/block.webp", 103], "crouch": ["img/ora/crouch.webp", 82], "jump": ["img/ora/jump.webp", 105], "jump2": ["img/ora/jump2.webp", 157], "fly": ["img/ora/fly.webp", 132], "jab": ["img/ora/jab.webp", 124], "jab1": ["img/ora/jab1.webp", 113], "cross": ["img/ora/cross.webp", 128], "cross1": ["img/ora/cross1.webp", 143], "up": ["img/ora/up.webp", 90], "up1": ["img/ora/up1.webp", 92], "up2": ["img/ora/up2.webp", 99], "midk": ["img/ora/midk.webp", 92], "high": ["img/ora/high.webp", 94], "high2": ["img/ora/high2.webp", 98], "low": ["img/ora/low.webp", 171], "low1": ["img/ora/low1.webp", 119], "low2": ["img/ora/low2.webp", 108], "hit": ["img/ora/hit.webp", 114], "hit2": ["img/ora/hit2.webp", 69], "fall": ["img/ora/fall.webp", 116], "knee": ["img/ora/knee.webp", 98]};for(const k in SPRM){const i=new Image();i.dataset.s=SPRM[k][0];SPRM[k][0]=i}
 /* Transizione: si toglie la giacca (8 fotogrammi) */
 const SPRT=[["img/giacca/0.webp", 97], ["img/giacca/1.webp", 92], ["img/giacca/2.webp", 101], ["img/giacca/3.webp", 120], ["img/giacca/4.webp", 112], ["img/giacca/5.webp", 204], ["img/giacca/6.webp", 66], ["img/giacca/7.webp", 100]];for(const v of SPRT){const i=new Image();i.dataset.s=v[0];v[0]=i}
@@ -1049,7 +1050,7 @@ function draw(){
  notiziario(!!fighters&&state!=='menu'&&!vs);
  for(const id of ['pad','bP','bC','bF','bS','top'])$(id).style.visibility=vs?'hidden':'';
  if(vs){versus();return}
- if(fighters){hud();if(bannerT>0)text(banner,240,100,banner.length>16?20:30,'#ffd23f')}
+ if(fighters){hud();if(bannerT>0)text(banner,240,100,banner.startsWith('ORA!')?28:banner.length>16?20:30,'#ffd23f')}
 }
 
 /* ---------- dati sulla Liguria: tre per tappa, uno per round, solo fonti ufficiali ---------- */
@@ -1125,8 +1126,8 @@ const MOSSE=[
  {n:'Montante Svedese',col:'#ffd23f',stamp:'PATTO EQUO!',draw(t){for(let i=0;i<5;i++)moneta(-8,12-i*6,9,t*.05);for(let i=0;i<3;i++)moneta(9,12-i*6,9,t*.05+1);shape([[2,-16],[18,-10],[15,6],[2,16],[-11,6],[-14,-10]],'rgba(26,95,180,.85)','#ffd23f',2.5);g.fillStyle='#ffd23f';g.fillRect(-1,-13,5,26);g.fillRect(-11,-4,27,5)}},
  {n:'Taglio del Cuneo',col:'#cfd8e6',stamp:'TAGLIATO!',draw(t){const a=.16+Math.abs(Math.sin(t*.3))*.45;for(const d of [1,-1]){g.save();g.rotate(a*d);shape([[-2,-4*d],[28,-1*d],[-2,3*d]],'#e8edf5');ring(-13,7*d,6,'#c0392b',4);g.strokeStyle='#8a93a6';g.lineWidth=4;g.beginPath();g.moveTo(-2,0);g.lineTo(-9,5*d);g.stroke();g.restore()}blob(0,0,3,'#55607a')}},
  {n:'Campanella delle 18',col:'#ffb020',stamp:'TEMPO PIENO!',draw(t){for(let i=0;i<3;i++){const q=(t*.8+i*9)%27;g.strokeStyle=`rgba(255,210,63,${1-q/27})`;g.lineWidth=2.5;g.beginPath();g.arc(2,0,14+q,-.8,.8);g.stroke()}g.rotate(Math.sin(t*.5)*.4);shape([[-13,9],[-9,-8],[-4,-14],[4,-14],[9,-8],[13,9]],'#ffc533');box(-15,8,30,5,'#e9a81c');blob(0,17,4,'#8a5a00');word('18',0,-1,11,'#fff')}},
- {n:'Chiavi in Mano',col:'#7fd1ff',stamp:'CHIAVI TUE!',draw(t){g.rotate(t*.16);ring(0,0,9,'#d9b56a',4);for(let i=0;i<3;i++){g.save();g.rotate(i*2.1);box(8,-2.5,18,5,'#f0c14b');box(21,2,3,6,'#f0c14b');box(16,2,3,4,'#f0c14b');ring(9,0,4,'#f0c14b',3);g.restore()}}},
- {n:'Visita Garantita',col:'#4ee08a',stamp:'RIMBORSATO!',draw(t){g.rotate(Math.sin(t*.2)*.15);box(-14,-15,28,30,'#fbf8ee');box(-14,-15,28,8,'#1f9d55');for(const x of [-7,7])box(x-1.5,-19,3,7,'#c9ced6');g.fillStyle='#1f9d55';g.fillRect(-3,-4,6,16);g.fillRect(-8,1,16,6)}},
+ {n:'Chiavi in Mano',col:'#7fd1ff',stamp:'SI AFFITTA!',draw(t){g.rotate(t*.16);ring(0,0,9,'#d9b56a',4);for(let i=0;i<3;i++){g.save();g.rotate(i*2.1);box(8,-2.5,18,5,'#f0c14b');box(21,2,3,6,'#f0c14b');box(16,2,3,4,'#f0c14b');ring(9,0,4,'#f0c14b',3);g.restore()}}},
+ {n:'Camici in Campo',col:'#4ee08a',stamp:'RINFORZI!',draw(t){g.rotate(Math.sin(t*.2)*.15);box(-8,-18,16,8,'#1f9d55');box(-4,-15,8,5,'#fbf8ee');box(-16,-11,32,26,'#fbf8ee');g.fillStyle='#1f9d55';g.fillRect(-3,-4,6,16);g.fillRect(-8,1,16,6)}},
  {n:'Liberalizzazioni',col:'#ff9a4d',stamp:'CONCORRENZA!',draw(t){const o=.35+Math.abs(Math.sin(t*.18))*.6;box(-13,-18,26,36,'#ffe9a8','#5c3b12');shape([[-13,-18],[-13+26*(1-o),-18-5*o],[-13+26*(1-o),18+5*o],[-13,18]],'#a8642f','#4a2a12');blob(-15+26*(1-o),0,2,'#ffd23f');for(let i=0;i<3;i++){g.fillStyle='#fff3c4';g.fillRect(16+i*5,-8+i*7,9,2.5)}}},
  {n:'Chiusura del Ciclo',col:'#7ac943',stamp:'RECUPERATO!',draw(t){g.rotate(t*.2);for(let i=0;i<3;i++){g.save();g.rotate(i*2.094);g.strokeStyle='#4ea52a';g.lineWidth=6;g.beginPath();g.arc(0,0,15,.15,1.6);g.stroke();shape([[0,9],[-9,16],[1,22]],'#4ea52a','#17101f',1);g.restore()}g.rotate(-t*.2);shape([[2,-10],[-6,2],[0,2],[-3,11],[7,-2],[1,-2]],'#ffe03f')}},
  {n:'Un Clic e Fatto',col:'#c9a2ff',stamp:'FATTO!',draw(t){for(let i=2;i>=0;i--){g.save();g.translate(-8-i*6,-4+i*5+Math.sin(t*.3+i)*2);box(-10,-8,20,16,'#e3b15c');box(-10,-11,9,4,'#e3b15c');g.restore()}shape([[0,-14],[0,12],[6,7],[10,16],[15,13],[11,5],[18,4]],'#fff');for(let i=0;i<4;i++){g.save();g.rotate(i*1.57+t*.1);g.fillStyle='#c9a2ff';g.fillRect(19,-1.5,7,3);g.restore()}}},
@@ -1158,7 +1159,7 @@ const STAGES=[
  {c:3,t:'Bonus e tasse',p:"La pressione fiscale è al 41,4%, contro il 39,8% della media UE (2023). Chi lavora porta a casa poco più di metà di quanto costa all'azienda, spesso meno.",o:["Taglio strutturale del cuneo fiscale", "Una sola IRPEF progressiva, con scaglioni adeguati all'inflazione", "Via gradualmente l'IRAP", "Coperture da bonus inefficaci, rendite, consumi e immobili"],f:[['Tassazione e Fiscalità','tassazione-e-fiscalita'],['Spesa Pubblica','spesa-pubblica']],x:'programma 10+1 proposte'},
  {c:4,t:'Scuola',p:"Il 9,8% dei giovani tra 18 e 24 anni ha lasciato presto gli studi (2024). Le possibilità di un ragazzo dipendono ancora troppo da reddito e luogo di nascita.",o:["Nido garantito e scuola obbligatoria dai 3 anni", "Ciclo unico di 12 anni, scuola aperta fino alle 18", "Docenti valutati e premiati", "Università quasi gratuita per chi è in pari con gli esami"],f:[['Istruzione','istruzione']],x:'programma 10+1 proposte'},
  {c:5,t:'Casa',p:"9,6 milioni di case sono vuote o non abitate da residenti (2023). Intanto nelle città dove servono mancano case in affitto e studentati.",o:["Più studentati nelle sedi universitarie", "Case popolari vuote riqualificate ed edilizia sociale", "Tempi certi per riavere la casa in caso di morosità", "Stesso fisco per affitti brevi e lunghi"],f:[['Crisi Abitativa','crisi-abitativa']],x:'programma 10+1 proposte'},
- {c:11,t:'Sanità',p:"Per una visita si rischia di aspettare mesi o di pagarla di tasca propria. Nel 2023 oltre il 7% degli italiani ha rinunciato a cure necessarie.",o:["Se il pubblico sfora i tempi, vai dal privato e lo Stato rimborsa", "Risorse legate ai risultati", "Medici e infermieri valorizzati", "Cure a casa per i più fragili"],f:[['Salute e Servizi Sanitari','salute-e-servizi-sanitari']],x:'programma 10+1 proposte'},
+ {c:11,t:'Sanità',p:"Per una visita si rischia di aspettare mesi o di pagarla di tasca propria. Nel 2023 oltre il 7% degli italiani ha rinunciato a cure necessarie.",o:["Più medici e infermieri, pagati meglio", "Risorse legate ai risultati", "Meno burocrazia per chi cura", "Cure a casa per i più fragili"],f:[['Salute e Servizi Sanitari','salute-e-servizi-sanitari']],x:'programma 10+1 proposte'},
  {c:6,t:'Innovazione e rendite',p:"In Italia investiamo in startup un quarto di Francia e Germania, e concessioni e numeri chiusi proteggono le rendite.",o:["Una sola società europea per le startup, invece di 27 regole diverse", "Fisco stabile per chi investe e capitale pubblico che attira quello privato", "Regole chiare per sperimentare l'IA, con formazione per imprese e PA", "Gare per le spiagge, taxi e notai aperti al mercato"],f:[['Sviluppo Economico e Industria','sviluppo-economico-e-politica-industriale'],['Infrastrutture e Mobilità','infrastrutture-trasporti-e-mobilita']],x:'programma 10+1 proposte'},
  {c:7,t:'Energia e Rifiuti',p:"Dipendiamo dal gas importato. In Liguria raccolta e trasporto dell'indifferenziato costano il 44% più della media italiana.",o:["Nucleare nel mix e rinnovabili senza sussidi, per bollette più basse", "Gestori dei rifiuti più grandi, scelti con gara", "Termovalorizzatore vicino a Genova, con differenziata e riciclo"],f:[['Energia e Ambiente','energia-ambiente-e-sostenibilita']],x:'programma 10+1 proposte · comunicato ORA! Liguria (dati ISPRA 2024)'},
  {c:8,t:'Stato',p:"Il primo grado di un processo civile dura 540 giorni, contro 239 in Europa. Senza tempi certi, chi subisce un torto non è tutelato.",o:["Processo civile unico, con un solo giudice", "Sezioni specializzate per le imprese", "Niente documenti che lo Stato ha già", "Pratiche online e scadenze obbligatorie"],f:[['Giustizia','giustizia']],x:'programma 10+1 proposte'},
