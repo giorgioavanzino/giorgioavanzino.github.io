@@ -7084,5 +7084,124 @@ window.INCIDENTS_DATA = [
     "lon": 8.0354196,
     "approssimato": false,
     "precisione": "tratto stradale indicato dalle fonti, geocodificato con OpenStreetMap Nominatim (punto esatto non precisato). Dettagli limitati: età, refurtiva e lesioni non indicate; le fonti parlano di episodio presunto, con accertamenti in corso"
+  },
+  {
+    "id": "sanremo-bussana-donna-inseguita-auto-ex-compagno-stalking-sera-natale-arrestato-40enne",
+    "comune": "Sanremo (IM) — zona di Bussana",
+    "data": "25 dicembre 2026, sera",
+    "dataISO": "2026-12-25",
+    "categoria": "violenze",
+    "titolo": "Sanremo, Bussana: inseguita in auto dall'ex compagno la sera di Natale chiama il 112, arrestato un 40enne",
+    "descrizione": "Una donna di 40 anni ha chiamato il 112 riferendo di essere inseguita in auto dall'ex compagno. I Carabinieri hanno intercettato i due veicoli nella zona di Bussana e hanno arrestato l'uomo, suo coetaneo, in flagranza per atti persecutori. La donna lo aveva già denunciato più volte. Il 40enne è stato portato in carcere a disposizione dell'autorità giudiziaria, in attesa dell'udienza di convalida.",
+    "fonti": [
+      {
+        "nome": "Il Nazionale",
+        "url": "https://www.ilnazionale.it/2026/12/27/leggi-notizia/argomenti/cronaca-6/articolo/sanremo-donna-inseguita-in-auto-dallex-compagno-scatta-il-codice-rosso-40enne-arrestato-dai-cara.html"
+      }
+    ],
+    "lat": 43.8250754,
+    "lon": 7.8377939,
+    "approssimato": true,
+    "precisione": "fonte del 27 dicembre, che indica 'la serata di Natale' senza orario né via: punto sul centro di Bussana, geocodificato con OpenStreetMap Nominatim. Esito della convalida non noto"
+  },
+  {
+    "id": "savona-centro-commerciale-gabbiano-molesta-clienti-aggredisce-carabinieri-arrestato-22enne",
+    "comune": "Savona — centro commerciale Il Gabbiano",
+    "data": "30 dicembre 2026",
+    "dataISO": "2026-12-30",
+    "categoria": "violenze",
+    "titolo": "Savona, centro commerciale Il Gabbiano: molesta i clienti e aggredisce i Carabinieri, arrestato un 22enne",
+    "descrizione": "Un 22enne in stato di alterazione da alcol molestava i clienti del centro commerciale; il personale di vigilanza, in difficoltà nel contenerlo, ha chiamato il 112. All'arrivo della pattuglia della Sezione Radiomobile il giovane ha prima minacciato e poi aggredito fisicamente i militari, che lo hanno bloccato e arrestato per resistenza a pubblico ufficiale. Il 31 dicembre, con rito direttissimo, l'arresto è stato convalidato e l'indagato rinviato a giudizio.",
+    "fonti": [
+      {
+        "nome": "Savonanews",
+        "url": "https://www.savonanews.it/2026/12/31/leggi-notizia/argomenti/cronaca-2/articolo/savona-ubriaco-molesta-i-clienti-al-gabbiano-e-aggredisce-i-carabinieri-arrestato-22enne.html"
+      },
+      {
+        "nome": "Albenga Corsara",
+        "url": "https://www.albengacorsara.it/2026/12/31/savona-arresto-resistenza-pubblico-ufficiale-centro-commerciale-gabbiano-30-dicembre-2026"
+      }
+    ],
+    "lat": 44.3131424,
+    "lon": 8.4719668,
+    "approssimato": false,
+    "precisione": "centro commerciale geocodificato con OpenStreetMap Nominatim. Le fonti non indicano l'orario né riferiscono di feriti"
+  },
+  {
+    "id": "genova-san-teodoro-via-milano-vetro-infranto-tombino-furto-veicolo-arrestato-33enne",
+    "comune": "Genova, San Teodoro — via Milano",
+    "data": "31 dicembre 2026, ore 00:30 circa",
+    "dataISO": "2026-12-31",
+    "categoria": "altro",
+    "titolo": "Genova, via Milano: infrange con un tombino il vetro di un veicolo in sosta e rovista all'interno, arrestato un 33enne",
+    "descrizione": "Un uomo di 33 anni ha infranto con un tombino il vetro posteriore di un veicolo in sosta e ha rovistato all'interno; secondo Primocanale puntava a scatoloni di caffè custoditi in un mezzo commerciale. Su segnalazione è intervenuta una Volante, che lo ha bloccato mentre si allontanava. Le telecamere di videosorveglianza hanno ripreso la scena. È stato arrestato per furto aggravato, con giudizio per direttissima previsto in mattinata; il proprietario del veicolo ha sporto denuncia.",
+    "fonti": [
+      {
+        "nome": "Primocanale",
+        "url": "https://www.primocanale.it/cronaca/75307-sfonda-lunotto-furgone-tombino-rubare-caffe-arrestato.html"
+      },
+      {
+        "nome": "Liguria Notizie",
+        "url": "https://www.ligurianotizie.it/furti-genova-due-arresti-via-milano-lungobisagno/2026/12/31/1293311/"
+      },
+      {
+        "nome": "LiguriaOggi",
+        "url": "https://liguriaoggi.it/2026/12/31/genova-furti-nelle-auto-in-via-milano-fermato-il-ladro/"
+      }
+    ],
+    "lat": 44.4120532,
+    "lon": 8.9089619,
+    "approssimato": false,
+    "precisione": "via geocodificata con OpenStreetMap Nominatim, civico non indicato. Le fonti divergono sul veicolo (auto o mezzo commerciale) e non chiariscono se qualcosa sia stato effettivamente portato via"
+  },
+  {
+    "id": "genova-lungobisagno-istria-macelleria-saracinesca-forzata-100-euro-arrestato-sul-bus-58enne",
+    "comune": "Genova, Val Bisagno — Lungobisagno d'Istria (macelleria)",
+    "data": "31 dicembre 2026, ore 01:00 circa",
+    "dataISO": "2026-12-31",
+    "categoria": "altro",
+    "titolo": "Genova, Lungobisagno: forza la saracinesca di una macelleria e ruba 100 euro, arrestato un 58enne appena salito sul bus",
+    "descrizione": "Scattato l'allarme di una macelleria, gli agenti delle Volanti hanno notato un uomo salire su un autobus fermo alla fermata e lo hanno controllato. Le immagini di videosorveglianza mostravano una persona con lo stesso abbigliamento che pochi minuti prima aveva forzato la saracinesca e preso 100 euro dal fondo cassa. Nello zaino aveva attrezzi da scasso. L'uomo, 58 anni, è stato arrestato per furto aggravato, con giudizio per direttissima previsto in mattinata.",
+    "fonti": [
+      {
+        "nome": "Primocanale",
+        "url": "https://www.primocanale.it/cronaca/75308-forza-saracinesca-macelleria-ruba-100-euro-arrestato.html"
+      },
+      {
+        "nome": "Liguria Notizie",
+        "url": "https://www.ligurianotizie.it/furti-genova-due-arresti-via-milano-lungobisagno/2026/12/31/1293311/"
+      },
+      {
+        "nome": "LiguriaOggi",
+        "url": "https://liguriaoggi.it/2026/12/31/genova-furto-in-negozio-via-lungobisagno-fermato-ladro-747385/"
+      }
+    ],
+    "lat": 44.4286302,
+    "lon": 8.9557064,
+    "approssimato": true,
+    "precisione": "civico non indicato: punto su un tratto del Lungobisagno Istria (Staglieno) geocodificato con OpenStreetMap Nominatim. Il tratto 'Istria' è ricavato da una didascalia di Primocanale, mentre LiguriaOggi colloca il fatto nel quartiere di Molassana: posizione indicativa"
+  },
+  {
+    "id": "genova-marassi-bar-furto-notturno-fondo-cassa-31-dicembre",
+    "comune": "Genova, Marassi — bar (nome e via non indicati dalle fonti)",
+    "data": "notte tra 30 e 31 dicembre 2026 (data dedotta)",
+    "dataISO": "2026-12-31",
+    "categoria": "altro",
+    "titolo": "Genova, Marassi: furto notturno in un bar, rubato il fondo cassa",
+    "descrizione": "Ignoti si sono introdotti durante la notte in un bar di Marassi e hanno portato via il fondo cassa; l'ammontare non è stato ancora quantificato. I Carabinieri hanno avviato le indagini e stanno verificando la presenza di telecamere nella zona.",
+    "fonti": [
+      {
+        "nome": "GenovaToday",
+        "url": "https://www.genovatoday.it/cronaca/furti-sestri-ponente-marassi.html"
+      },
+      {
+        "nome": "GenovaQuotidiana",
+        "url": "https://genovaquotidiana.com/2026/12/31/furto-nella-notte-in-un-bar-di-marassi-rubato-il-fondo-cassa/"
+      }
+    ],
+    "lat": 44.4169913,
+    "lon": 8.956335,
+    "approssimato": true,
+    "precisione": "dettagli limitati: via, orario e modalità d'ingresso non indicati; data dedotta dagli articoli del 31 dicembre. Punto sul centro del quartiere, geocodificato con OpenStreetMap Nominatim. GenovaToday letta solo in anteprima, dettagli verificati su GenovaQuotidiana"
   }
 ];
