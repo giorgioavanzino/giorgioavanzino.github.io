@@ -1105,7 +1105,7 @@ function notiziario(on){
  const tr=el.querySelector('.tr'),uno=LIGURIA[t].map(x=>`<span>${x[0]}</span>`).join('');
  tr.style.animation='none';tr.innerHTML=uno+uno;
  const meta=tr.scrollWidth/2;void tr.offsetWidth;
- tr.style.animation=`tg ${meta/55}s linear infinite`;
+ tr.style.animation=`tg ${meta/55/(+document.documentElement.style.getPropertyValue('--kt')||1)}s linear infinite`;
 }
 
 /* ---------- mosse di Avanzino: una per tappa, ispirata alla proposta ---------- */
@@ -1407,6 +1407,23 @@ window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?
  a.style.cssText='position:absolute;right:10px;top:8px;z-index:2;color:#fff;font:700 12px system-ui,sans-serif;background:#000a;border-radius:14px;padding:6px 12px;text-decoration:none';
  a.onclick=e=>{e.preventDefault();intro()};
  document.getElementById('copertina')?.appendChild(a);
+})();
+</script>
+<style>/* solo computer (mouse): testi più grandi */
+.pc #menu>*{zoom:var(--k)}
+.pc #scheda>.box{zoom:var(--ks)}
+.pc #scheda>.logo.ang{zoom:var(--kt)}
+.pc #top{zoom:var(--kt);bottom:31px}
+.pc #tg{zoom:var(--kt)}
+.pc #scheda img[alt=Attestato]{zoom:calc(1 / var(--ks))}
+</style>
+<script>
+(()=>{
+ const pc=matchMedia('(hover:hover) and (pointer:fine)'),r=document.documentElement;
+ const k=(w,h,max)=>Math.max(1,Math.min(max,innerWidth/w,innerHeight/h)).toFixed(2);
+ const adatta=()=>{r.classList.toggle('pc',pc.matches);if(!pc.matches){r.style.removeProperty('--kt');return}
+  r.style.setProperty('--k',k(760,440,2.2));r.style.setProperty('--ks',k(760,500,2));r.style.setProperty('--kt',k(760,440,1.9))};
+ addEventListener('resize',adatta);adatta();
 })();
 </script>
 </body>
