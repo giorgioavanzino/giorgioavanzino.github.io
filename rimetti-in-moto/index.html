@@ -34,6 +34,11 @@ canvas{display:block}
 .row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
 .opt{padding:6px 14px}
 .sel{border-color:#ffcc33;background:#4a3a12}
+#pausa{position:absolute;inset:0;z-index:5;background:#0d0b14cc;display:none;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+#pausa h2{margin:0 0 6px;font-size:34px;font-style:italic;font-weight:900;color:#ffd23f}
+#pausa button{font:inherit;cursor:pointer;color:#fff;border-radius:10px;padding:10px 22px;min-width:190px;background:#221d33;border:2px solid #5a4f80}
+#pausa button.main{background:#c0392b;border-color:#ff8a7a;font-weight:900}
+#bAudio{position:fixed;left:8px;top:8px;z-index:1001;width:42px;height:42px;padding:0;font-size:20px;line-height:1;cursor:pointer;color:#fff;background:#221d33e6;border:2px solid #ffd23f;border-radius:10px}
 #top{position:absolute;left:50%;transform:translateX(-50%);bottom:6px;display:flex;gap:8px;z-index:4}
 #top button{white-space:nowrap;background:#0008;border:1px solid #fff6;color:#fff;border-radius:8px;padding:4px 10px;font-size:13px}
 #scheda{position:absolute;inset:0;z-index:6;background:#0d0b14f7;display:none;flex-direction:column;align-items:center;justify-content:safe center;overflow:auto;touch-action:pan-y;padding:10px 12px}
@@ -121,7 +126,8 @@ p{font-size:12px;opacity:.8;text-align:center;max-width:460px;line-height:1.5}
   <div id="stage"><canvas id="c" width="1440" height="810"></canvas></div>
   <div id="pad"><span style="left:61px;top:4px">▲</span><span style="left:61px;bottom:4px">▼</span><span style="left:7px;top:56px">◀</span><span style="right:7px;top:56px">▶</span><div id="knob"></div></div>
   <div id="btns"><div class="b" id="bF">FORTE</div><div class="b" id="bP">PUGNO</div><div class="b" id="bS">SPEC.</div><div class="b" id="bC">CALCIO</div></div>
-  <div id="top"><button id="bMenu">Menu</button><button id="bSnd">Audio sì</button><button id="bMus">Musica sì</button><button id="bFull">Schermo intero</button></div>
+  <div id="pausa"><h2>IN PAUSA</h2><button id="bRiprendi" class="main">RIPRENDI</button><button id="bEsci">Torna al menu</button></div>
+  <div id="top"><button id="bPausa">❚❚ Pausa</button><button id="bMenu">Menu</button><button id="bSnd">Audio sì</button><button id="bMus">Musica sì</button><button id="bFull">Schermo intero</button></div>
   <div id="tg" aria-live="off"><b><img alt="" style="height:22px;width:22px;border-radius:3px;margin:0 5px 0 -4px">IN LIGURIA</b><div class="w"><div class="tr"></div></div></div>
   <div id="scheda"></div>
   <div id="menu">
@@ -298,7 +304,7 @@ function playStep(tr,n,t,sd){
 }
 function musicTick(){
  if(!AC||!NZ)return;
- const want=!musicOn||muted||document.hidden?null:state==='menu'?'menu':state==='end'?null:'fight';
+ const want=!musicOn||muted||inPausa||document.hidden?null:state==='menu'?'menu':state==='end'?null:'fight';
  if(!MUS){
   MUS=AC.createGain();MUS.connect(AC.destination);
 
@@ -425,7 +431,19 @@ function update(f,o){
  }
  f.x=Math.max(20,Math.min(W-20,f.x));
 }
+let inPausa=false;
+function pausa(v){
+ v=v&&state!=='menu';if(v===inPausa)return;inPausa=v;
+ $('pausa').style.display=v?'flex':'none';$('tg').querySelector('.tr').style.animationPlayState=v?'paused':'';
+ for(const k in queue)queue[k]=0;for(const k in keys)keys[k]=0;
+}
+$('bPausa').onclick=()=>pausa(!inPausa);
+$('bRiprendi').onclick=()=>pausa(false);
+$('bEsci').onclick=()=>showMenu();
+addEventListener('keydown',e=>{if((e.key==='p'||e.key==='P'||e.key==='Escape')&&!e.repeat)pausa(!inPausa)});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&(state==='fight'||state==='intro'))pausa(true)});
 function step(){
+ if(inPausa)return;
  tick++;
  for(const p of parts){p.x+=p.vx;p.y+=p.vy;if(p.grav)p.vy+=p.grav;p.l--}
  parts=parts.filter(p=>p.l>0);
@@ -1286,14 +1304,24 @@ function newRound(){
  shots=[];parts=[];timer=60;state='intro';banner='ROUND '+round;bannerT=round===1?210:100;for(const k in queue)queue[k]=0;
 }
 function newMatch(){const o=ladder[0]===chosen?{...CHARS[chosen],n:'Sosia',fx:'#ff6a4d'}:CHARS[ladder[0]];fighters=[mk(CHARS[chosen],150,1,false),mk(o,330,-1,true)];wins=[0,0];round=1;newRound()}
-function showMenu(msg){closeCard();buildMenu();state='menu';$('msg').textContent=msg||'';$('menu').style.display='flex'}
+function showMenu(msg){pausa(false);closeCard();buildMenu();state='menu';$('msg').textContent=msg||'';$('menu').style.display='flex'}
 $('go').onclick=()=>{if(done>=STAGES.length){sfx('ui');cardFinal();return}sfx('ui');precarica();cardProblem()};
 $('bAiuto').onclick=()=>{if($('aiuto').classList.toggle('on'))$('aiuto').scrollIntoView({block:'nearest'})};
 $('reset').onclick=()=>{done=0;save();tempo=null;saveTempo();buildMenu()};
 $('bMenu').onclick=()=>showMenu();
 $('bMus').onclick=()=>{musicOn=!musicOn;$('bMus').textContent=musicOn?'Musica sì':'Musica no';try{localStorage.setItem('rap-musica',musicOn?1:0)}catch(e){}};
 try{if(localStorage.getItem('rap-musica')==='0'){musicOn=false;$('bMus').textContent='Musica no'}}catch(e){}
-$('bSnd').onclick=()=>{muted=!muted;$('bSnd').textContent=muted?'Audio no':'Audio sì';if(muted&&window.speechSynthesis)speechSynthesis.cancel()};
+// audio: lo stesso interruttore nella barra di gioco e, fuori dal combattimento, in alto a sinistra
+const bAudio=document.createElement('button');bAudio.id='bAudio';bAudio.type='button';document.body.appendChild(bAudio);
+function setMuto(v){
+ muted=v;$('bSnd').textContent=v?'Audio no':'Audio sì';bAudio.textContent=v?'🔇':'🔊';bAudio.setAttribute('aria-label',v?'Attiva audio':'Disattiva audio');
+ if(v&&window.speechSynthesis)speechSynthesis.cancel();
+ try{localStorage.setItem('rap-muto',v?1:0)}catch(e){}
+}
+$('bSnd').onclick=bAudio.onclick=()=>setMuto(!muted);
+let muto0=false;try{muto0=localStorage.getItem('rap-muto')==='1'}catch(e){}
+setMuto(muto0);
+setInterval(()=>{bAudio.style.display=state==='menu'||inPausa||getComputedStyle($('top')).visibility==='hidden'?'':'none'},100);
 $('bFull').onclick=()=>{const d=document.documentElement;try{const p=document.fullscreenElement?document.exitFullscreen():d.requestFullscreen();p.then(()=>screen.orientation?.lock?.('landscape').catch(()=>{})).catch(()=>{})}catch(e){}};
 if(!document.documentElement.requestFullscreen)$('bFull').style.display='none';
 function buildMenu(){
