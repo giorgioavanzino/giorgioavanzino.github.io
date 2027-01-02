@@ -1,2 +1,2 @@
-0.13
-02/01/2027 - Scarpe nere per Giorgio.
+0.14
+02/01/2027 - Voci registrate (anche annuncio dei round).
