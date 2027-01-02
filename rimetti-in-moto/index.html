@@ -1044,11 +1044,13 @@ function step(){
   if(a.hp<=0||b.hp<=0||timer<=0){
    const pa=a.hp/a.max,pb=b.hp/b.max,w=pa===pb?-1:pa>pb?0:1;
    if(w>=0)wins[w]++;
-   banner=(a.hp<=0||b.hp<=0)?'K.O.!':'TEMPO!';bannerT=150;state='end';a.vince=w===0&&!!VITT[a.c.spr];if(a.vince)bannerT=250;sfx('ko');say(banner==='K.O.!'?'Kappa o!':'Tempo!');
+   banner=(a.hp<=0||b.hp<=0)?'K.O.!':'TEMPO!';bannerT=150;state='end';a.vince=w===0&&!!VITT[a.c.spr];if(a.vince||w===1)bannerT=250;sfx('ko');say(banner==='K.O.!'?'Kappa o!':'Tempo!');
   }
  }else if(state==='end'){
-  const posa=a.vince,quando=posa?160:70;
-  if(posa&&bannerT<=170&&(a.posa||a.y<=0)){a.posa=(a.posa||0)+1;a.ora=0;a.cambio=0;a.vx=0}
+  const persa=b.hp/b.max>a.hp/a.max;
+  if(persa&&bannerT<=190&&(b.ride||b.y<=0)){b.ride=(b.ride||0)+1;b.vx=0}
+  const posa=a.vince||persa,quando=posa?160:70;
+  if(a.vince&&bannerT<=170&&(a.posa||a.y<=0)){a.posa=(a.posa||0)+1;a.ora=0;a.cambio=0;a.vx=0}
   if(bannerT===quando)banner=(a.hp/a.max>b.hp/b.max)?'VINCE '+(a.c.a||a.c.n).toUpperCase():b.hp/b.max>a.hp/a.max?'VINCE '+(b.c.a||b.c.n).toUpperCase():'PARITÀ';if(bannerT===quando)say(banner==='PARITÀ'?'Parità':'Vince '+banner.slice(6).toLowerCase());
   if(bannerT===0){
    if(wins[0]>=2){done++;save();saveTempo();if(done>=STAGES.length){eroe=chosen;try{localStorage.setItem('rap-eroe',eroe)}catch(e){}}cardProposal()}
@@ -1111,6 +1113,17 @@ const SPRM={"idle": ["img/ora/idle.webp", 97], "idle2": ["img/ora/idle2.webp", 9
 const SPRT=[["img/giacca/0.webp", 97], ["img/giacca/1.webp", 92], ["img/giacca/2.webp", 101], ["img/giacca/3.webp", 120], ["img/giacca/4.webp", 112], ["img/giacca/5.webp", 204], ["img/giacca/6.webp", 66], ["img/giacca/7.webp", 100]];for(const v of SPRT){const i=new Image();i.dataset.s=v[0];v[0]=i}
 /* posa di vittoria a fine round (Giorgio, Maccario, Ferro, Carravieri e Lubiano) */
 const VITT={1:[["img/vittoria/0.webp",71],["img/vittoria/1.webp",65],["img/vittoria/2.webp",70]],13:[["img/vittoria/3.webp",86],["img/vittoria/4.webp",76],["img/vittoria/5.webp",75]],14:[["img/vittoria/6.webp",83],["img/vittoria/7.webp",80],["img/vittoria/8.webp",87]],15:[["img/vittoria/9.webp",67],["img/vittoria/10.webp",76],["img/vittoria/11.webp",74]],16:[["img/vittoria/12.webp",72],["img/vittoria/13.webp",78],["img/vittoria/14.webp",86]]};for(const v of Object.values(VITT).flat()){const i=new Image();i.src=v[0];v[0]=i}
+/* esultanza del nemico che vince il round: passo avanti, saltello e frase (per spr) */
+const GRIDO={2:'IL CONTO LO PAGHI TU!',3:'VETO!',4:'OGGI BONUS, DOMANI TASSE!',5:'RIMANDATO A SETTEMBRE!',6:'QUI NON SI AFFITTA!',7:'QUI NON ENTRA NESSUNO!',8:'E LA BOLLETTA SALE!',9:'MANCA UN DOCUMENTO!',10:'SITO IN TILT, RITENTA!',11:'UNA MIMOSA E VIA!',12:'RIPROVI TRA SEI MESI!'};
+function esulta(f){
+ const t=f.ride,k=1-Math.pow(1-Math.min(1,t/34),3),vicino=Math.abs(fighters[0].x-f.x);
+ let salto=0,sx=1,sy=1,rot=0,dx=0;
+ if(t>34){const u=(t-34)%26,h=Math.sin(Math.PI*Math.min(1,u/18));salto=h*13;
+  if(u>=18){const q=Math.sin(Math.PI*(u-18)/8);sx=1+.09*q;sy=1-.09*q}else{sx=1-.03*h;sy=1+.04*h}
+  rot=Math.sin(t/4.2)*.045;dx=Math.sin(t*1.9)*1.2}
+ if(t>34&&(t-34)%26===19){g.fillStyle='#e8d2b0aa';for(let i=-3;i<=3;i++){if(!i)continue;g.beginPath();g.ellipse(i*14,-2,7,3,0,0,7);g.fill()}}
+ g.translate(dx+Math.max(0,Math.min(22,vicino-90))*k,-salto);g.rotate(rot);g.scale(sx,sy);
+}
 function drawSprite(f){
  const k=spriteKey(f),set=[SPR,SPR2,SPR3,SPR4,SPR5,SPR6,SPR7,SPR8,SPR9,SPR10,SPR11,SPR12,SPR13,SPR14,SPR15,SPR16][f.c.spr-1],[im0,ax,left]=f.posa?VITT[f.c.spr][f.posa>50?2:f.posa>22?1:0]:f.cambio?SPRT[Math.min(7,(64-f.cambio)>>3)]:f.ora&&f.c.spr===1&&SPRM[k]||set[k],im=!f.posa&&f.face<0&&left?left:im0;
  g.fillStyle='#0006';g.beginPath();g.ellipse(f.x,GY+3,k==='ko'?52:30,6,0,0,7);g.fill();
@@ -1120,6 +1133,7 @@ function drawSprite(f){
  g.save();g.translate(f.x,GY+3-f.y);g.scale(f.posa?1:f.face,breathe);
  if(f.ora&&!f.cambio){g.shadowColor='#ffd84d';g.shadowBlur=30}
  if(f.flash>2)g.filter='brightness(2.2)';
+ if(f.ride)esulta(f);
  g.drawImage(im,-ax/3,-im.height/3,im.width/3,im.height/3);g.restore();
 }
 function auraOra(f){
@@ -1633,7 +1647,8 @@ function draw(){
  notiziario(!!fighters&&state!=='menu'&&!vs);
  for(const id of ['pad','bP','bC','bF','bS','top'])$(id).style.visibility=vs?'hidden':'';
  if(vs){versus();return}
- if(fighters){hud();if(bannerT>0)text(banner,240,100,banner.startsWith('ORA!')?28:banner.length>16?20:30,'#ffd23f')}
+ if(fighters){hud();if(bannerT>0)text(banner,240,100,banner.startsWith('ORA!')?28:banner.length>16?20:30,'#ffd23f')
+  if(state==='end'&&fighters[1].ride>20&&banner.startsWith('VINCE'))text(GRIDO[fighters[1].c.spr]||'',240,130,18,'#fff')}
 }
 
 /* ---------- dati sulla Liguria: tre per tappa, uno per round, solo fonti ufficiali ---------- */
@@ -1904,7 +1919,7 @@ $('bMenu').onclick=()=>showMenu();
 $('bMus').onclick=()=>{musicOn=!musicOn;$('bMus').textContent=musicOn?'Musica sì':'Musica no';try{localStorage.setItem('rap-musica',musicOn?1:0)}catch(e){}};
 try{if(localStorage.getItem('rap-musica')==='0'){musicOn=false;$('bMus').textContent='Musica no'}}catch(e){}
 // audio: lo stesso interruttore nella barra di gioco e, fuori dal combattimento, in alto a sinistra
-const VERSIONE='0.5',DATAVER='02/01/2027';
+const VERSIONE='0.6',DATAVER='02/01/2027';
 const vEl=document.createElement('div');vEl.id='versione';vEl.textContent='v'+VERSIONE+' · '+DATAVER;document.body.appendChild(vEl);
 const bAudio=document.createElement('button');bAudio.id='bAudio';bAudio.type='button';document.body.appendChild(bAudio);
 function setMuto(v){

@@ -1,2 +1,2 @@
-0.5
-02/01/2027 - Posa di vittoria a fine round per i cinque personaggi giocabili.
+0.6
+02/01/2027 - I nemici esultano e lanciano una frase quando vincono il round.
