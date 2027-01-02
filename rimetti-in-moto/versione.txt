@@ -1,2 +1,2 @@
-0.14
-02/01/2027 - Voci registrate (anche annuncio dei round).
+0.15
+02/01/2027 - Schermata VS giallo e nero, solo al primo round e piu lunga; personaggi alla stessa altezza.

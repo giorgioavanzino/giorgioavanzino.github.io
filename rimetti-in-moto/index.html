@@ -1337,7 +1337,7 @@ function hud(){
 const HEAD_L={};
 // figure intere per la schermata prima del combattimento (stesso indice dei ritratti)
 const FULL=["img/figure/0.webp", "img/figure/1.webp", "img/figure/2.webp", "img/figure/3.webp", "img/figure/4.webp", "img/figure/5.webp", "img/figure/6.webp", "img/figure/7.webp", "img/figure/8.webp", "img/figure/9.webp", "img/figure/10.webp", "img/figure/11.webp", "img/figure/12.webp", "img/figure/13.webp", "img/figure/14.webp", "img/figure/15.webp"].map(u=>{const i=new Image();i.src=u;return i});
-function figure(k,x,by,left){const im=FULL[k];if(!(im.complete&&im.width))return;const r=Math.min(156/im.width,152/im.height),w=im.width*r,h=im.height*r;g.save();g.translate(x,by);if(left)g.scale(-1,1);g.drawImage(im,-w/2,-h,w,h);g.restore()}
+function figure(k,x,by,left){const im=FULL[k];if(!(im.complete&&im.width))return;const r=Math.min(190/im.width,152/im.height),w=im.width*r,h=im.height*r;g.save();g.translate(x,by);if(left)g.scale(-1,1);g.drawImage(im,-w/2,-h,w,h);g.restore()}
 // disegna il ritratto; a destra viene specchiato, così i due si guardano
 function portrait(head,x,y,hh,left){
  const l=left&&HEAD_L[head],im=l||HEADS[head];if(!(im.complete&&im.width))return;
@@ -1361,8 +1361,11 @@ function menuMap(){
  el.innerHTML=`<svg viewBox="-10 -10 ${ITALY_W+20} 1020">`+Object.entries(ITALY).map(([n,d])=>`<path d="${d}" fill="${n===r||r==='Tutta Italia'?c.fx:'#2e3a63'}" stroke="${n===r?'#fff':'#8fa0d8'}" stroke-width="${n===r?9:4}"${n===r?' class="lit" style="filter:drop-shadow(0 0 14px '+c.fx+')"':''}/>`).join('')+`</svg><b style="color:${c.fx}">${r||''}</b>`;
 }
 function versus(){
- const gr=g.createLinearGradient(0,0,W,H);gr.addColorStop(0,'#8e1b12');gr.addColorStop(.5,'#160d22');gr.addColorStop(1,'#123a7a');g.fillStyle=gr;g.fillRect(0,0,W,H);
- fighters.forEach((f,i)=>{const x=i?378:102;figure(f.c.head,x,188,i===1);const nm=f.c.a||f.c.n;text(nm.toUpperCase(),x,202,Math.min(22,280/nm.length),'#fff');if(f.c.a)text(f.c.n,x,216,11,'#ffd23f');if(f.c.ruolo)text(f.c.ruolo,x,218,11,'#ffd23f')});
+ /* sfondo giallo e nero, diviso in diagonale */
+ const meta=(c1,c2,pts)=>{const gr=g.createLinearGradient(0,0,0,H);gr.addColorStop(0,c1);gr.addColorStop(1,c2);g.fillStyle=gr;g.beginPath();pts.forEach(([x,y],k)=>k?g.lineTo(x,y):g.moveTo(x,y));g.closePath();g.fill()};
+ meta('#ffd23f','#e89c00',[[0,0],[274,0],[206,H],[0,H]]);meta('#2a2a36','#08080c',[[274,0],[W,0],[W,H],[206,H]]);
+ g.strokeStyle='#fff';g.lineWidth=4;g.beginPath();g.moveTo(274,0);g.lineTo(206,H);g.stroke();
+ fighters.forEach((f,i)=>{const x=i?378:102;figure(f.c.head,x,188,i===1);const nm=f.c.a||f.c.n;text(nm.toUpperCase(),x,202,Math.min(22,280/nm.length),'#fff');if(f.c.a)text(f.c.n,x,216,11,'#ffd23f');if(f.c.ruolo)text(f.c.ruolo,x,218,11,i?'#ffd23f':'#fff')});
  text('VS',240,128,54,'#ffd23f');text(stageN+1<total?'TAPPA '+(stageN+1)+' DI '+(total-1):'SFIDA FINALE',240,28,14,'#fff');
 }
 /* mossa speciale "Bilancio ai Raggi X": lente, raggio e pagine */
@@ -1687,7 +1690,7 @@ function draw(){
  }
  for(const p of parts){if(p.stamp){stamp(p);continue}if(p.blob){g.fillStyle=p.col;g.beginPath();g.arc(p.x,p.y,p.blob*Math.min(1,p.l/10),0,7);g.fill();continue}g.fillStyle=p.col;g.fillRect(p.x-2,p.y-2,p.w||4,p.h||4)}
  g.restore();
- const vs=!!fighters&&state==='intro'&&bannerT>100;
+ const vs=!!fighters&&state==='intro'&&round===1&&bannerT>100;
  notiziario(!!fighters&&state!=='menu'&&!vs);
  for(const id of ['pad','bP','bC','bF','bS','top'])$(id).style.visibility=vs?'hidden':'';
  if(vs){versus();return}
@@ -1952,7 +1955,7 @@ function avviaTappa(){
 function newRound(){
  const [a,b]=fighters,m=[a.meter,b.meter];
  fighters=[mk(a.c,150,1,false),mk(b.c,330,-1,true)];fighters[0].meter=m[0];fighters[1].meter=m[1];
- shots=[];parts=[];timer=60;state='intro';banner='ROUND '+round;bannerT=round===1?210:120;for(const k in queue)queue[k]=0;
+ shots=[];parts=[];timer=60;state='intro';banner='ROUND '+round;bannerT=round===1?310:120;for(const k in queue)queue[k]=0;
 }
 function newMatch(){const o=ladder[0]===chosen?{...CHARS[chosen],n:'Sosia',fx:'#ff6a4d'}:CHARS[ladder[0]];fighters=[mk(CHARS[chosen],150,1,false),mk(o,330,-1,true)];wins=[0,0];round=1;newRound()}
 function showMenu(msg){pausa(false);closeCard();buildMenu();state='menu';$('msg').textContent=msg||'';$('menu').style.display='flex'}
@@ -1963,7 +1966,7 @@ $('bMenu').onclick=()=>showMenu();
 $('bMus').onclick=()=>{musicOn=!musicOn;$('bMus').textContent=musicOn?'Musica sì':'Musica no';try{localStorage.setItem('rap-musica',musicOn?1:0)}catch(e){}};
 try{if(localStorage.getItem('rap-musica')==='0'){musicOn=false;$('bMus').textContent='Musica no'}}catch(e){}
 // audio: lo stesso interruttore nella barra di gioco e, fuori dal combattimento, in alto a sinistra
-const VERSIONE='0.14',DATAVER='02/01/2027';
+const VERSIONE='0.15',DATAVER='02/01/2027';
 const vEl=document.createElement('div');vEl.id='versione';vEl.textContent='v'+VERSIONE+' · '+DATAVER;document.body.appendChild(vEl);
 const bAudio=document.createElement('button');bAudio.id='bAudio';bAudio.type='button';document.body.appendChild(bAudio);
 function setMuto(v){
