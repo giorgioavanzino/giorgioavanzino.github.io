@@ -1,0 +1,2 @@
+0.4
+02/01/2027 - Titolo in stile arcade e nemici sistemati nell'intro in verticale.
