@@ -1939,7 +1939,7 @@ $('bMenu').onclick=()=>showMenu();
 $('bMus').onclick=()=>{musicOn=!musicOn;$('bMus').textContent=musicOn?'Musica sì':'Musica no';try{localStorage.setItem('rap-musica',musicOn?1:0)}catch(e){}};
 try{if(localStorage.getItem('rap-musica')==='0'){musicOn=false;$('bMus').textContent='Musica no'}}catch(e){}
 // audio: lo stesso interruttore nella barra di gioco e, fuori dal combattimento, in alto a sinistra
-const VERSIONE='0.12',DATAVER='02/01/2027';
+const VERSIONE='0.13',DATAVER='02/01/2027';
 const vEl=document.createElement('div');vEl.id='versione';vEl.textContent='v'+VERSIONE+' · '+DATAVER;document.body.appendChild(vEl);
 const bAudio=document.createElement('button');bAudio.id='bAudio';bAudio.type='button';document.body.appendChild(bAudio);
 function setMuto(v){
