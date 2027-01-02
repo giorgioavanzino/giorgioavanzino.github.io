@@ -1,2 +1,2 @@
-0.6
-02/01/2027 - I nemici esultano e lanciano una frase quando vincono il round.
+0.7
+02/01/2027 - Menu con il titolo arcade e la citta sullo sfondo.
