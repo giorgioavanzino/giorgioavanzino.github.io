@@ -1,2 +1,2 @@
-0.4
-02/01/2027 - Titolo in stile arcade e nemici sistemati nell'intro in verticale.
+0.5
+02/01/2027 - Posa di vittoria a fine round per i cinque personaggi giocabili.
