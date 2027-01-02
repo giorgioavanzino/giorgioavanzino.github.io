@@ -7203,5 +7203,36 @@ window.INCIDENTS_DATA = [
     "lon": 8.956335,
     "approssimato": true,
     "precisione": "dettagli limitati: via, orario e modalità d'ingresso non indicati; data dedotta dagli articoli del 31 dicembre. Punto sul centro del quartiere, geocodificato con OpenStreetMap Nominatim. GenovaToday letta solo in anteprima, dettagli verificati su GenovaQuotidiana"
+  },
+  {
+    "id": "genova-centro-storico-rissa-petardi-capodanno-dieci-persone-coltelli-ferito-torace",
+    "comune": "Genova, centro storico — vicoli (punto esatto non indicato dalle fonti), zona via Balbi",
+    "data": "1 gennaio 2027 (notte di Capodanno, poco dopo mezzanotte)",
+    "dataISO": "2027-01-01",
+    "categoria": "violenze",
+    "titolo": "Genova, centro storico: petardi esplosi vicino a un gruppo di amici, rissa tra almeno dieci persone con coltelli; un ferito al torace",
+    "descrizione": "Nella notte di Capodanno alcuni petardi fatti esplodere troppo vicino a un gruppo di amici hanno scatenato una rissa nei vicoli. Secondo la Polizia vi hanno partecipato almeno dieci persone, alcune armate di coltello, poi fuggite. Un uomo ferito al torace è stato portato all'ospedale San Martino, in condizioni non gravi. Un ragazzo è stato fermato poco distante: è in corso la verifica del suo effettivo coinvolgimento.",
+    "fonti": [
+      {
+        "nome": "ANSA Liguria",
+        "url": "https://www.ansa.it/liguria/notizie/2027/01/01/petardi-troppo-vicino-a-gruppo-amici-fa-scoppiare-rissa-un-ferito_53afd759-c882-435c-848d-845d27a39800.html"
+      },
+      {
+        "nome": "Genova24",
+        "url": "https://www.genova24.it/2027/01/feriti-botti-genova-rissa-485311/"
+      },
+      {
+        "nome": "Primocanale",
+        "url": "https://www.primocanale.it/cronaca/75327-notte-capodanno-genova-rissa-coltelli-minorenni-ubriachi-via-balbi.html"
+      },
+      {
+        "nome": "Telenord",
+        "url": "https://telenord.it/genova-centro-storico-petardo-esploso-vicino-gruppo-amici-113304"
+      }
+    ],
+    "lat": 44.4146,
+    "lon": 8.9264,
+    "approssimato": true,
+    "precisione": "le fonti indicano solo 'vicoli del centro storico': punto stimato manualmente in via Balbi, dove è stata rintracciata una delle persone coinvolte, non necessariamente il luogo della rissa (geocoder Nominatim via Chrome non raggiungibile in questa sessione). Fonti discordanti sui feriti: Primocanale indica un solo ferito, al torace e alla schiena, rintracciato in via Balbi; Genova24 distingue il ferito al torace da un secondo ferito trovato in via Balbi. Età non indicate"
   }
 ];
